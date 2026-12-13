@@ -1,0 +1,264 @@
+{
+  "pair": [
+    {
+      "key": {
+        "entity": "Mereford domestic",
+        "currency": "GBP",
+        "unit": "GBP",
+        "plan": "P-MAR",
+        "model": "parallel-equal-1",
+        "policy": "unchanged",
+        "loan": [
+          100000000,
+          500,
+          100
+        ],
+        "deposits": [
+          80000000,
+          200,
+          50
+        ],
+        "free": 20000000,
+        "family": "up100",
+        "origin": "2026-03-31",
+        "close": "2026-12-31",
+        "months": [
+          "2027-01",
+          "2027-02",
+          "2027-03",
+          "2027-04",
+          "2027-05",
+          "2027-06",
+          "2027-07",
+          "2027-08",
+          "2027-09",
+          "2027-10",
+          "2027-11",
+          "2027-12"
+        ],
+        "measure": "earned NII"
+      },
+      "role": "base",
+      "gbp": 2970000
+    },
+    {
+      "key": {
+        "entity": "Mereford domestic",
+        "currency": "GBP",
+        "unit": "GBP",
+        "plan": "P-MAR",
+        "model": "parallel-equal-1",
+        "policy": "unchanged",
+        "loan": [
+          100000000,
+          500,
+          100
+        ],
+        "deposits": [
+          80000000,
+          200,
+          50
+        ],
+        "free": 20000000,
+        "family": "up100",
+        "origin": "2026-03-31",
+        "close": "2026-12-31",
+        "months": [
+          "2027-01",
+          "2027-02",
+          "2027-03",
+          "2027-04",
+          "2027-05",
+          "2027-06",
+          "2027-07",
+          "2027-08",
+          "2027-09",
+          "2027-10",
+          "2027-11",
+          "2027-12"
+        ],
+        "measure": "earned NII"
+      },
+      "role": "shock",
+      "gbp": 3570000
+    }
+  ],
+  "difference": 600000,
+  "rejects": {
+    "rolling": {
+      "row": {
+        "key": {
+          "entity": "Mereford domestic",
+          "currency": "GBP",
+          "unit": "GBP",
+          "plan": "P-MAR",
+          "model": "parallel-equal-1",
+          "policy": "unchanged",
+          "loan": [
+            100000000,
+            500,
+            100
+          ],
+          "deposits": [
+            80000000,
+            200,
+            50
+          ],
+          "free": 20000000,
+          "family": "up100",
+          "origin": "2026-03-31",
+          "close": "2026-12-31",
+          "months": [
+            "2026-01",
+            "2026-02",
+            "2026-03",
+            "2026-04",
+            "2026-05",
+            "2026-06",
+            "2026-07",
+            "2026-08",
+            "2026-09",
+            "2026-10",
+            "2026-11",
+            "2026-12"
+          ],
+          "measure": "earned NII"
+        },
+        "role": "base",
+        "gbp": 3540000
+      },
+      "unsafe": 30000,
+      "reason": "basis mismatch"
+    },
+    "origin_forward": {
+      "row": {
+        "key": {
+          "entity": "Mereford domestic",
+          "currency": "GBP",
+          "unit": "GBP",
+          "plan": "P-MAR",
+          "model": "parallel-equal-1",
+          "policy": "unchanged",
+          "loan": [
+            100000000,
+            500,
+            100
+          ],
+          "deposits": [
+            80000000,
+            200,
+            50
+          ],
+          "free": 20000000,
+          "family": "up100",
+          "origin": "2026-03-31",
+          "close": "2026-12-31",
+          "months": [
+            "2026-04",
+            "2026-05",
+            "2026-06",
+            "2026-07",
+            "2026-08",
+            "2026-09",
+            "2026-10",
+            "2026-11",
+            "2026-12",
+            "2027-01",
+            "2027-02",
+            "2027-03"
+          ],
+          "measure": "earned NII"
+        },
+        "role": "base",
+        "gbp": 3510000
+      },
+      "unsafe": 60000,
+      "reason": "basis mismatch"
+    }
+  },
+  "variant": [
+    {
+      "key": {
+        "entity": "Mereford domestic",
+        "currency": "GBP",
+        "unit": "GBP",
+        "plan": "P-MAR",
+        "model": "parallel-equal-2",
+        "policy": "unchanged",
+        "loan": [
+          100000000,
+          500,
+          100
+        ],
+        "deposits": [
+          80000000,
+          200,
+          75
+        ],
+        "free": 20000000,
+        "family": "up100",
+        "origin": "2026-03-31",
+        "close": "2026-12-31",
+        "months": [
+          "2027-01",
+          "2027-02",
+          "2027-03",
+          "2027-04",
+          "2027-05",
+          "2027-06",
+          "2027-07",
+          "2027-08",
+          "2027-09",
+          "2027-10",
+          "2027-11",
+          "2027-12"
+        ],
+        "measure": "earned NII"
+      },
+      "role": "base",
+      "gbp": 2970000
+    },
+    {
+      "key": {
+        "entity": "Mereford domestic",
+        "currency": "GBP",
+        "unit": "GBP",
+        "plan": "P-MAR",
+        "model": "parallel-equal-2",
+        "policy": "unchanged",
+        "loan": [
+          100000000,
+          500,
+          100
+        ],
+        "deposits": [
+          80000000,
+          200,
+          75
+        ],
+        "free": 20000000,
+        "family": "up100",
+        "origin": "2026-03-31",
+        "close": "2026-12-31",
+        "months": [
+          "2027-01",
+          "2027-02",
+          "2027-03",
+          "2027-04",
+          "2027-05",
+          "2027-06",
+          "2027-07",
+          "2027-08",
+          "2027-09",
+          "2027-10",
+          "2027-11",
+          "2027-12"
+        ],
+        "measure": "earned NII"
+      },
+      "role": "shock",
+      "gbp": 3370000
+    }
+  ],
+  "variant_difference": 400000
+}

@@ -1,0 +1,7 @@
+{
+ "version":"V11.1","entity":"Fenwick","currency":"GBP","unit":"million",
+ "origin":"2027-03-31","closes":["2027-04-30","2027-05-31","2027-06-30"],
+ "eligible_history":[["2026-12-31",96],["2027-01-31",98],["2027-02-28",99],["2027-03-31",100]],
+ "cash":8,"equity":18,"savings":90,"limit":4,"reserve":5,
+ "collections":[6,11,3],"saving_flows":[-2,-7,3],"penalty":3
+}

@@ -1,0 +1,269 @@
+{
+  "id": "C18.1",
+  "as_of_date": "2026-12-12",
+  "unit": "GBP",
+  "opening_principal": 3650000,
+  "repayment_amount": 1460000,
+  "payment_day": 186,
+  "year_days": 365,
+  "base_loan_bp": 600,
+  "base_savings_bp": 200,
+  "loan_shock_bp": 100,
+  "savings_offer_bp": 75,
+  "discount_factors": {
+    "base_y1": "96/100",
+    "base_y2": "92/100",
+    "shock_y1": "95/100",
+    "shock_y2": "90/100"
+  },
+  "replacement_regimes": {
+    "runoff_internal": {
+      "label": "Field End internal run-off (Ch 17)",
+      "replacement_asset_bp_base": 0,
+      "replacement_asset_bp_shock": 0,
+      "replacement_funding_bp_base": 0,
+      "replacement_funding_bp_shock": 0,
+      "replacement_amount": 0,
+      "funding_source": "Extinguished internal savings (balance sheet shrinks to 2,190,000)"
+    },
+    "constant_retail": {
+      "label": "Constant balance sheet — like-for-like retail replacement",
+      "replacement_asset_bp_base": 600,
+      "replacement_asset_bp_shock": 700,
+      "replacement_funding_bp_base": 200,
+      "replacement_funding_bp_shock": 275,
+      "replacement_amount": 1460000,
+      "funding_source": "New retail savings deposits replacing extinguished internal savings on day 186"
+    },
+    "constant_wholesale_fixed": {
+      "label": "Constant balance sheet — fixed-quote mortgage + wholesale money-market funding",
+      "replacement_asset_bp_base": 550,
+      "replacement_asset_bp_shock": 550,
+      "replacement_funding_bp_base": 350,
+      "replacement_funding_bp_shock": 450,
+      "replacement_amount": 1460000,
+      "funding_source": "Wholesale money-market funding (+100 bp pass-through) funding a pre-committed fixed mortgage"
+    },
+    "management_plan_growth": {
+      "label": "Dynamic management plan — replacement plus net mortgage growth funded by fixed term deposits",
+      "replacement_asset_bp_base": 600,
+      "replacement_asset_bp_shock": 700,
+      "replacement_funding_bp_base": 200,
+      "replacement_funding_bp_shock": 275,
+      "replacement_amount": 1460000,
+      "growth_amount": 730000,
+      "growth_asset_bp_base": 625,
+      "growth_asset_bp_shock": 725,
+      "growth_funding_bp_base": 400,
+      "growth_funding_bp_shock": 400,
+      "funding_source": "Retail replacement plus 730,000 net new mortgages funded by fixed-rate term deposits on day 186"
+    }
+  },
+  "crosswalk_fields": [
+    "legal_entity",
+    "jurisdiction",
+    "population",
+    "currency",
+    "vintage",
+    "measurement_date",
+    "earnings_horizon",
+    "shock_paths",
+    "behavioural_assumptions",
+    "margins",
+    "replacement",
+    "discounting",
+    "sign",
+    "units",
+    "authority",
+    "effective_version"
+  ],
+  "frameworks": {
+    "basel_srp31_srp98_2026": {
+      "status": "EFFECTIVE_INTERNATIONAL_STANDARD",
+      "legal_entity": "Internationally active banking group (consolidated)",
+      "jurisdiction": "International (BCBS — requires national transposition)",
+      "population": "All banking-book rate-sensitive assets, liabilities and off-balance-sheet items",
+      "currency": "Material currencies (>=5% of banking book assets or liabilities) separately",
+      "vintage": "BCBS July 2024 shock recalibration (d578 / SRP31 & SRP98)",
+      "measurement_date": "Reporting reference date (quarter-end or year-end)",
+      "earnings_horizon": "12 months typical (1–3 years in SRP98 internal guidance)",
+      "shock_paths": "Six standardised scenarios; GBP +275/425/250 bp, EUR +225/350/200 bp, INR +325/475/225 bp",
+      "behavioural_assumptions": "Conditional prepayment, early redemption and NMD core/non-core with 5-year max average core NMD cap",
+      "margins": "Commercial margins included or excluded consistently across cash flows and discount curve (SRP31.94)",
+      "replacement": "Run-off for EVE; constant or dynamic per internal earnings guidance (SRP98.52–55)",
+      "discounting": "Risk-free zero curve (or risk-free plus spread if commercial margins included) for EVE; undiscounted for NII",
+      "sign": "Negative value denotes decline in EVE or NII; outlier threshold 15% of Tier 1 capital for EVE",
+      "units": "Reporting currency millions and % of Tier 1 capital",
+      "authority": "Basel Committee on Banking Supervision (non-binding until nationally enacted)",
+      "effective_version": "Published 16 July 2024; effective 1 January 2026"
+    },
+    "basel_p2_consult_2026_11": {
+      "status": "CONSULTATION_NOT_EFFECTIVE",
+      "legal_entity": "Internationally active banking group (proposed scope)",
+      "jurisdiction": "International (BCBS consultative document — NOT binding law)",
+      "population": "Banking book including embedded gains/losses in amortised-cost securities and earnings indicators",
+      "currency": "Material currencies with enhanced cross-bank supervisory information",
+      "vintage": "BCBS Consultative Document — Additional Pillar 2 guidance on IRRBB (9 November 2026)",
+      "measurement_date": "Proposed periodic supervisory monitoring reference dates",
+      "earnings_horizon": "Short- and medium-term earnings indicators (proposed)",
+      "shock_paths": "Multi-scenario non-parallel shocks and combined stress analysis (proposed)",
+      "behavioural_assumptions": "Heightened model risk governance, backtesting and validation of NMDs, prepayments and vendor data",
+      "margins": "Explicit treatment of embedded securities gains/losses alongside earnings indicators",
+      "replacement": "Proposed alignment of internal planning and supervisory information",
+      "discounting": "Consistent with SRP31/SRP98; replaces SRP98 application guidance if finalised",
+      "sign": "Proposed standardised supervisory information sign convention",
+      "units": "Reporting currency millions and capital ratios (proposed)",
+      "authority": "BCBS consultation — comments open until 9 February 2027; NOT effective requirement",
+      "effective_version": "Consultative draft 9 November 2026 (comment deadline 9 February 2027)"
+    },
+    "eu_2024_856": {
+      "status": "EFFECTIVE_BINDING_EU_REGULATION",
+      "legal_entity": "EU CRD credit institution (individual and consolidated per CRD Art 98(5))",
+      "jurisdiction": "European Union (directly applicable Delegated Regulation)",
+      "population": "Non-trading book activities under Directive 2013/36/EU",
+      "currency": "Each currency representing >=5% of non-trading book assets or liabilities",
+      "vintage": "Commission Delegated Regulation (EU) 2024/856 & EBA/GL/2022/14",
+      "measurement_date": "Quarterly supervisory reporting reference date",
+      "earnings_horizon": "1-year (12-month) horizon for NII Supervisory Outlier Test (Art 4)",
+      "shock_paths": "6 scenarios for EVE SOT (15% Tier 1); 2 parallel shocks (+/-200 bp EUR) for NII SOT (5% Tier 1, Art 5)",
+      "behavioural_assumptions": "EBA/GL/2022/14 paras 110–111: 5-year weighted-average NMD repricing cap per currency (core + non-core); EBA/REP/2026/02 heatmap is supervisory analysis",
+      "margins": "Commercial margins and spread components INCLUDED in NII SOT (Art 4(4))",
+      "replacement": "Constant balance sheet (like-for-like volume/tenor replacement) for NII SOT; run-off for EVE SOT",
+      "discounting": "Risk-free curve for EVE SOT; undiscounted periodic accrual for NII SOT",
+      "sign": "Large decline >15% Tier 1 (EVE) or >5% Tier 1 (NII)",
+      "units": "EUR (or reporting currency) and % of Tier 1 capital",
+      "authority": "European Commission / EBA / Competent Authority under CRD",
+      "effective_version": "Adopted 1 Dec 2023; published OJ 24 Apr 2024; in force 14 May 2024; EBA/GL/2022/14 from 30 Jun / 31 Dec 2023"
+    },
+    "rbi_alm_2025": {
+      "status": "EFFECTIVE_LOCAL_DIRECTIONS_WITH_DEFERRED_IRRBB_CIRCULAR",
+      "legal_entity": "Scheduled Commercial Bank in India (excluding RRBs/LABs per scope)",
+      "jurisdiction": "India (Reserve Bank of India)",
+      "population": "Global banking-book Rate Sensitive Assets (RSA), Rate Sensitive Liabilities (RSL) and OBS items",
+      "currency": "INR domestic book and material foreign currencies separately",
+      "vintage": "RBI (Commercial Banks - ALM) Directions, 2025 (RBI/DOR/2025-26/163); 2023 IRRBB Circular (RBI/2022-23/180) deferred commencement",
+      "measurement_date": "Monthly / quarterly ALM close date",
+      "earnings_horizon": "1-year Traditional Gap Analysis (TGA / SIRS) earnings-at-risk",
+      "shock_paths": "Board/ALCO approved gap shocks for TGA/DGA; 2023 IRRBB circular preparatory INR shocks 250/300/400 bp (commencement to be communicated)",
+      "behavioural_assumptions": "Board-approved behavioural studies for CASA core/volatile split and prepayment/early withdrawal",
+      "margins": "Contractual coupon/yield rates for TGA/DGA; commercial margin treatment aligned in preparatory IRRBB",
+      "replacement": "Static gap buckets by earlier of maturity or repricing date (TGA); contractual/behavioural duration (DGA)",
+      "discounting": "Modified duration weighting for DGA/MVE; undiscounted bucketed gap for TGA",
+      "sign": "Positive gap (RSA > RSL) gains when rates rise; negative gap loses when rates rise",
+      "units": "INR crores / INR millions and % of Capital Funds / NII",
+      "authority": "Reserve Bank of India (Department of Regulation)",
+      "effective_version": "ALM Directions 2025 issued 28 Nov 2025 (effective at issue); IRRBB Circular 17 Feb 2023 commencement pending"
+    },
+    "internal_field_end": {
+      "status": "INTERNAL_MANAGEMENT_POLICY",
+      "legal_entity": "Field End Building Society (synthetic domestic UK retail entity)",
+      "jurisdiction": "United Kingdom (synthetic internal committee policy — NOT a regulatory return)",
+      "population": "Projected mortgage and retail savings book (3,650,000 opening)",
+      "currency": "GBP",
+      "vintage": "F17.1 management pricing pack",
+      "measurement_date": "Day 1 opening of forecast year (1 April 2026)",
+      "earnings_horizon": "365 days (Year 1) plus 2-year discounted value check",
+      "shock_paths": "Immediate +100 bp mortgage reset; +75 bp savings offer",
+      "behavioural_assumptions": "Deterministic day-186 internal mortgage repayment of 1,460,000 funded from own savings",
+      "margins": "Full contractual coupons (6% mortgages, 2% savings) included",
+      "replacement": "Internal run-off (no replacement of extinguished 1,460,000)",
+      "discounting": "Stipulated 2-year factors (base 0.96/0.92; shocked 0.95/0.90)",
+      "sign": "Positive value denotes earnings gain or economic-value increase for the bank",
+      "units": "Exact GBP",
+      "authority": "Field End ALCO Chair & Pricing Committee",
+      "effective_version": "Internal policy F17.1 (synthetic)"
+    }
+  },
+  "eba_nmd_cases": {
+    "eu_sub_eur_compliant": {
+      "currency": "EUR",
+      "cap_years": 5,
+      "buckets": [
+        {"segment": "Retail core transactional", "balance": 60000000, "repricing_years": 7, "category": "core"},
+        {"segment": "Retail non-core savings", "balance": 40000000, "repricing_years": 1, "category": "non_core"}
+      ]
+    },
+    "uk_parent_gbp_breach": {
+      "currency": "GBP",
+      "cap_years": 5,
+      "buckets": [
+        {"segment": "Retail core current", "balance": 70000000, "repricing_years": 7, "category": "core"},
+        {"segment": "Retail instant access", "balance": 30000000, "repricing_years": 1, "category": "non_core"}
+      ]
+    }
+  },
+  "inr_book": {
+    "entity": "Mereford India Commercial Bank (synthetic)",
+    "currency": "INR",
+    "unit": "INR millions",
+    "shock_bp": 250,
+    "positions": [
+      {"id": "IN-L1", "side": "asset", "product": "Floating corporate loan (EBLR)", "principal": 400, "coupon_bp": 900, "repricing_days": 90, "maturity_days": 1825, "tga_bucket": "29d_3m", "mod_duration": "0.24"},
+      {"id": "IN-L2", "side": "asset", "product": "Floating housing loan (RLLR)", "principal": 300, "coupon_bp": 850, "repricing_days": 60, "maturity_days": 3650, "tga_bucket": "29d_3m", "mod_duration": "0.16"},
+      {"id": "IN-L3", "side": "asset", "product": "Fixed SME term loan", "principal": 200, "coupon_bp": 1000, "repricing_days": 730, "maturity_days": 730, "tga_bucket": "1y_3y", "mod_duration": "1.82"},
+      {"id": "IN-L4", "side": "asset", "product": "Fixed sovereign G-Sec HTM", "principal": 100, "coupon_bp": 700, "repricing_days": 1460, "maturity_days": 1460, "tga_bucket": "3y_5y", "mod_duration": "3.55"},
+      {"id": "IN-D1", "side": "liability", "product": "CASA volatile portion (30%)", "principal": 180, "coupon_bp": 300, "repricing_days": 14, "maturity_days": 14, "tga_bucket": "1d_28d", "mod_duration": "0.04"},
+      {"id": "IN-D2", "side": "liability", "product": "CASA core behavioural (70%)", "principal": 420, "coupon_bp": 300, "repricing_days": 1460, "maturity_days": 1460, "tga_bucket": "3y_5y", "mod_duration": "3.60"},
+      {"id": "IN-D3", "side": "liability", "product": "Short retail term deposit", "principal": 200, "coupon_bp": 650, "repricing_days": 180, "maturity_days": 180, "tga_bucket": "3m_6m", "mod_duration": "0.48"},
+      {"id": "IN-D4", "side": "liability", "product": "Long retail term deposit", "principal": 120, "coupon_bp": 700, "repricing_days": 540, "maturity_days": 540, "tga_bucket": "1y_3y", "mod_duration": "1.40"}
+    ],
+    "equity_residual": 80,
+    "capital_funds": 110,
+    "plan_growth_lending": 100,
+    "plan_growth_coupon_bp": 920,
+    "plan_growth_deposit": 100,
+    "plan_growth_deposit_bp": 680
+  },
+  "cross_border_group": {
+    "fx_gbp_per_eur": "85/100",
+    "uk_parent": {
+      "entity": "Mereford UK Bank",
+      "currency": "GBP",
+      "tier1_capital": 50000000,
+      "internal_100bp_dnii": 1200000,
+      "basel_275bp_dnii": 3300000,
+      "basel_275bp_deve": -4125000,
+      "jurisdiction": "UK"
+    },
+    "eu_subsidiary": {
+      "entity": "Mereford Europe SA",
+      "currency": "EUR",
+      "tier1_capital": 40000000,
+      "eu_200bp_dnii": -1800000,
+      "basel_225bp_dnii": -2025000,
+      "eu_200bp_deve": -5200000,
+      "basel_225bp_deve": -5850000,
+      "jurisdiction": "EU"
+    }
+  },
+  "assessments": {
+    "reg_a": {
+      "opening_principal": 3650000,
+      "repayment_amount": 1095000,
+      "payment_day": 146,
+      "savings_offer_bp": 60,
+      "replacement_asset_bp_base": 600,
+      "replacement_asset_bp_shock": 700,
+      "replacement_funding_bp_base": 200,
+      "replacement_funding_bp_shock": 260,
+      "alt_funding_bp_base": 350,
+      "alt_funding_bp_shock": 450,
+      "alt_asset_bp_base": 550,
+      "alt_asset_bp_shock": 550
+    },
+    "reg_b": {
+      "opening_principal": 3650000,
+      "repayment_amount": 1095000,
+      "payment_day": 220,
+      "savings_offer_bp": 80,
+      "replacement_asset_bp_base": 600,
+      "replacement_asset_bp_shock": 700,
+      "replacement_funding_bp_base": 200,
+      "replacement_funding_bp_shock": 280,
+      "alt_funding_bp_base": 350,
+      "alt_funding_bp_shock": 450,
+      "alt_asset_bp_base": 550,
+      "alt_asset_bp_shock": 550
+    }
+  }
+}

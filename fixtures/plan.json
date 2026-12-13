@@ -1,0 +1,1 @@
+{"origin_at":"2026-03-31T18:00Z","plan":"P1","entity_id":"D1","currency":"GBP","balance_policy":"maintain","baseline_id":"flat","curve_set":"zeroChange-v1","scenario_set":"parallel-v1","snapshots":{"2026-12-31":100,"2027-03-31":120},"shocks_bp":{"up":100,"down":-100},"risk_months":[6,12],"betas":{"M1":40,"M2":50}}

@@ -1,0 +1,38 @@
+[
+  {
+    "audience": "treasury",
+    "content_hash": "23d4b8690a698c8d3872f91a0ba788ce302815afa47c925ce2545b118f4868fd",
+    "cube_id": "C2",
+    "extract_id": "X2",
+    "served_id": "Q-treasury-chart",
+    "view_name": "chart",
+    "workbook": "W2"
+  },
+  {
+    "audience": "treasury",
+    "content_hash": "580c77861851b74e46d5026ec34da105db5f1703c71a2f46d180fb34311ab8cc",
+    "cube_id": "C1",
+    "extract_id": "X1",
+    "served_id": "Q-treasury-commentary",
+    "view_name": "commentary",
+    "workbook": "W1"
+  },
+  {
+    "audience": "executive",
+    "content_hash": "23d4b8690a698c8d3872f91a0ba788ce302815afa47c925ce2545b118f4868fd",
+    "cube_id": "C2",
+    "extract_id": "X2",
+    "served_id": "Q-executive-chart",
+    "view_name": "chart",
+    "workbook": "W2"
+  },
+  {
+    "audience": "executive",
+    "content_hash": "bdeb21230d8c1c056aa8ce6912212ac425881b2d7c14792d215d3b181087c6fe",
+    "cube_id": "C2",
+    "extract_id": "X2",
+    "served_id": "Q-executive-commentary",
+    "view_name": "commentary",
+    "workbook": "W2"
+  }
+]

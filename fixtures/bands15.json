@@ -1,0 +1,173 @@
+{
+  "entity": "Quay",
+  "currency": "GBP",
+  "target": "monthly accrued NII",
+  "lead": "next calendar month",
+  "issued_cut": "17:00 UTC",
+  "available": "12:00 UTC",
+  "nominal": 80,
+  "prior_absolute_errors": [
+    0,
+    500,
+    500,
+    1000,
+    1000,
+    1200,
+    1500,
+    1800,
+    1900,
+    2000,
+    2000,
+    2200,
+    2300,
+    2400,
+    2500,
+    2500,
+    3000,
+    3200,
+    3500,
+    4000
+  ],
+  "cards": [
+    {
+      "month": "2028-01",
+      "issued": "2027-12-31",
+      "centre": 20000
+    },
+    {
+      "month": "2028-02",
+      "issued": "2028-01-31",
+      "centre": 21000
+    },
+    {
+      "month": "2028-03",
+      "issued": "2028-02-29",
+      "centre": 19000
+    },
+    {
+      "month": "2028-04",
+      "issued": "2028-03-31",
+      "centre": 22000
+    },
+    {
+      "month": "2028-05",
+      "issued": "2028-04-30",
+      "centre": 20000
+    },
+    {
+      "month": "2028-06",
+      "issued": "2028-05-31",
+      "centre": 23000
+    },
+    {
+      "month": "2028-07",
+      "issued": "2028-06-30",
+      "centre": 21000
+    },
+    {
+      "month": "2028-08",
+      "issued": "2028-07-31",
+      "centre": 24000
+    },
+    {
+      "month": "2028-09",
+      "issued": "2028-08-31",
+      "centre": 22000
+    },
+    {
+      "month": "2028-10",
+      "issued": "2028-09-30",
+      "centre": 25000
+    },
+    {
+      "month": "2028-11",
+      "issued": "2028-10-31",
+      "centre": 23000
+    },
+    {
+      "month": "2028-12",
+      "issued": "2028-11-30",
+      "centre": 26000
+    }
+  ],
+  "releases": [
+    {
+      "month": "2028-01",
+      "release": "2028-02-05",
+      "value": 20000,
+      "version": 1
+    },
+    {
+      "month": "2028-02",
+      "release": "2028-03-05",
+      "value": 20000,
+      "version": 1
+    },
+    {
+      "month": "2028-03",
+      "release": "2028-04-05",
+      "value": 21000,
+      "version": 1
+    },
+    {
+      "month": "2028-04",
+      "release": "2028-05-05",
+      "value": 22500,
+      "version": 1
+    },
+    {
+      "month": "2028-05",
+      "release": "2028-06-05",
+      "value": 18500,
+      "version": 1
+    },
+    {
+      "month": "2028-06",
+      "release": "2028-07-05",
+      "value": 24000,
+      "version": 1
+    },
+    {
+      "month": "2028-07",
+      "release": "2028-08-05",
+      "value": 19000,
+      "version": 1
+    },
+    {
+      "month": "2028-08",
+      "release": "2028-09-05",
+      "value": 25500,
+      "version": 1
+    },
+    {
+      "month": "2028-09",
+      "release": "2028-10-05",
+      "value": 19500,
+      "version": 1
+    },
+    {
+      "month": "2028-10",
+      "release": "2028-11-05",
+      "value": 21000,
+      "version": 1
+    },
+    {
+      "month": "2028-11",
+      "release": "2029-01-12",
+      "value": 26500,
+      "version": 1
+    },
+    {
+      "month": "2028-12",
+      "release": "2029-01-05",
+      "value": 25500,
+      "version": 1
+    },
+    {
+      "month": "2028-10",
+      "release": "2029-01-20",
+      "value": 23800,
+      "version": 2
+    }
+  ]
+}

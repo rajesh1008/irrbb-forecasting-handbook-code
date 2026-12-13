@@ -1,0 +1,5 @@
+## Investigation two · Build Z {#policy-z}
+
+After Chapters 6–9 allow 45 minutes with a blank worksheet, calculator and optional offline Python. Close the answers and generated evidence. Use GBP millions, annual rates and four equal quarters from April 2027. A floating £100 million loan earns 5% until September ends. Ordinary savings of 80 cost 2% and other funding of 20 costs zero. Hold unused cash at zero. In the static book lend the full receipt at 4.80% from October and keep all savings ordinary. In the dynamic book draw 50 in October and a further 20 in January. Both remain outstanding at 4.80%. Transfer 16 of ordinary savings to the 3% product in October and another 8 in January. No other flows.
+
+Show principal and two annual checks under the same rate sheet. Test the claim that weaker market rates explain the difference. Now raise loan and premium rates by one percentage point and ordinary savings by half a point. Report both changes without adding policies. A file contains only 16 and 8 under amount. Decide what to release if the signed instruction defining the transfers is withdrawn. Defend the first quarter that could distinguish the meanings.

@@ -1,0 +1,3 @@
+# O · Changed loan defence
+
+Allow 20 minutes after feedback on N. Use a calculator. The annual dates are 31 March 2027, 2028 and 2029. The opening short instrument costs £96 for £100 after a year. The long one costs £99.30 for receipts of £5 then £105. On a £150 loan at 4%, repay £30 at the first anniversary with the annual interest, and the remainder plus annual interest at the second. The replacement rate is 4% just after first payment. Refer a replacement gain of at least £1.50 to the chair. An extract reports £37 paid and £123.76 still due. Defend a disposition, reconcile the total and identify the evidence needed before using that extract.

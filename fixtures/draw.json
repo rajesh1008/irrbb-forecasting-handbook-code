@@ -1,0 +1,3 @@
+{"case":"P1-timing","origin":"2026-03-31T18:00Z","entity":"D1","currency":"GBP",
+ "event":{"id":"DRAW-20","boundary":9,"loan":20000000,"deposit":16000000,"other":4000000},
+ "new_response_bp":75}

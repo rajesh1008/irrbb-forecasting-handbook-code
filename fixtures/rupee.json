@@ -1,0 +1,6 @@
+{
+ "case":"R","use":"management","unit":"INR","origin":"2026-03-31T17:00:00+05:30","projection":"2027-03-31",
+ "loans":1000000000,"initial":400000000,"deposit":800000000,"free":200000000,
+ "loan_bp":800,"deposit_bp":500,"rise":100,"pass_bp":75,
+ "lock":6,"checks":[[6,-1250000],[12,500000]]
+}

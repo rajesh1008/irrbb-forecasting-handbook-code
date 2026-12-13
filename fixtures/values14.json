@@ -1,0 +1,9 @@
+{
+ "model":"V14.2","entity":"Rowan","currency":"GBP","plan":"December-A",
+ "curve":"G17","known_at":"2027-12-31T17:00:00Z","origin":"2027-12-31",
+ "dates":["2027-12-31","2028-12-31","2029-12-31","2030-12-31","2031-12-31"],
+ "prices_pence":[100,96,90,84,78],"principal":100000,
+ "loan_coupon":6000,"funding_coupon":4000,"funding_end":3,
+ "terms":{"standard":3,"extended":4},
+ "scenarios":{"lower_price":-1,"unchanged":0,"higher_price":1}
+}

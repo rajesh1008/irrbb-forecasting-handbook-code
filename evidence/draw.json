@@ -1,0 +1,879 @@
+{
+  "9": {
+    "rows": [
+      {
+        "month": "2026-04",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-05",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-06",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-07",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-08",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-09",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-10",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-11",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-12",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-01",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": {
+          "id": "DRAW-20",
+          "boundary": 9,
+          "loan": 20000000,
+          "deposit": 16000000,
+          "other": 4000000
+        },
+        "earning": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "close": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "base": "340000",
+        "up": "400000",
+        "delta": "60000"
+      },
+      {
+        "month": "2027-02",
+        "prior": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "close": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "base": "340000",
+        "up": "400000",
+        "delta": "60000"
+      },
+      {
+        "month": "2027-03",
+        "prior": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "close": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "base": "340000",
+        "up": "400000",
+        "delta": "60000"
+      }
+    ],
+    "totals": {
+      "base": "3570000",
+      "up": "4200000",
+      "delta": "630000"
+    }
+  },
+  "11": {
+    "rows": [
+      {
+        "month": "2026-04",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-05",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-06",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-07",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-08",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-09",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-10",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-11",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-12",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-01",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-02",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-03",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": {
+          "id": "DRAW-20",
+          "boundary": 11,
+          "loan": 20000000,
+          "deposit": 16000000,
+          "other": 4000000
+        },
+        "earning": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "close": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "base": "340000",
+        "up": "400000",
+        "delta": "60000"
+      }
+    ],
+    "totals": {
+      "base": "10370000/3",
+      "up": "12200000/3",
+      "delta": "610000"
+    }
+  },
+  "12": {
+    "rows": [
+      {
+        "month": "2026-04",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-05",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-06",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-07",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-08",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-09",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-10",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-11",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2026-12",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-01",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-02",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": null,
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      },
+      {
+        "month": "2027-03",
+        "prior": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "event": {
+          "id": "DRAW-20",
+          "boundary": 12,
+          "loan": 20000000,
+          "deposit": 16000000,
+          "other": 4000000
+        },
+        "earning": {
+          "loan": 100000000,
+          "deposit": 80000000,
+          "other": 20000000
+        },
+        "close": {
+          "loan": 120000000,
+          "deposit": 96000000,
+          "other": 24000000
+        },
+        "base": "850000/3",
+        "up": "1000000/3",
+        "delta": "50000"
+      }
+    ],
+    "totals": {
+      "base": "3400000",
+      "up": "4000000",
+      "delta": "600000"
+    }
+  },
+  "bridge": {
+    "levels": [
+      {
+        "base": "3400000",
+        "up": "4000000",
+        "delta": "600000"
+      },
+      {
+        "base": "3400000",
+        "up": "3800000",
+        "delta": "400000"
+      },
+      {
+        "base": "3570000",
+        "up": "4200000",
+        "delta": "630000"
+      },
+      {
+        "base": "3570000",
+        "up": "3990000",
+        "delta": "420000"
+      }
+    ],
+    "change": "-180000",
+    "volume": "30000",
+    "response": "-200000",
+    "interaction": "-10000",
+    "volume_first": [
+      "30000",
+      "-210000"
+    ],
+    "response_first": [
+      "-200000",
+      "20000"
+    ],
+    "average_volume": "25000",
+    "average_response": "-205000"
+  },
+  "duplicate": "single draw only",
+  "gap": "funding"
+}

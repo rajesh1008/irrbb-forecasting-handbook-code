@@ -1,0 +1,153 @@
+{
+  "360": {
+    "days": 93,
+    "opening": "8000",
+    "earned": "364000",
+    "invoice": "372000",
+    "daily_pence": 37200000,
+    "invoice_pence": 37200000
+  },
+  "365": {
+    "days": 93,
+    "opening": "576000/73",
+    "earned": "26208000/73",
+    "invoice": "26784000/73",
+    "daily_pence": 36690453,
+    "invoice_pence": 36690411
+  },
+  "funded": {
+    "prior_expense": "8000/3",
+    "quarter_expense": "364000/3",
+    "prior_net": "16000/3",
+    "quarter_net": "728000/3"
+  },
+  "following": {
+    "due": "2026-11-03",
+    "reset": "2026-11-03",
+    "first": "132000",
+    "second": "140000",
+    "total": "272000"
+  },
+  "modified": {
+    "due": "2026-10-30",
+    "reset": "2026-10-30",
+    "first": "116000",
+    "second": "160000",
+    "total": "276000"
+  },
+  "payment_only": {
+    "due": "2026-11-03",
+    "reset": "2026-10-31",
+    "first": "120000",
+    "second": "155000",
+    "total": "275000"
+  },
+  "pence": {
+    "first_three": [
+      394521,
+      394520,
+      394521
+    ],
+    "posted": 36690411,
+    "daily_excess": 42,
+    "restart_errors_after_days": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      14,
+      16,
+      18,
+      21,
+      23,
+      25,
+      27,
+      29,
+      32,
+      34,
+      36,
+      38,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      54,
+      56,
+      58,
+      60,
+      63,
+      65,
+      67,
+      69,
+      71,
+      74,
+      76,
+      78,
+      80,
+      82,
+      85,
+      87,
+      89,
+      91
+    ]
+  },
+  "observation": {
+    "own_calendar": "2026-10-30",
+    "payment_calendar": "2026-10-29"
+  },
+  "overlap": {
+    "total": "287000",
+    "invalid_dates": {
+      "2026-10-31": 2,
+      "2026-11-01": 2,
+      "2026-11-02": 2
+    }
+  },
+  "gap": {
+    "total": "260000",
+    "invalid_dates": {
+      "2026-10-31": 0,
+      "2026-11-01": 0,
+      "2026-11-02": 0
+    }
+  },
+  "states": {
+    "09:59": {
+      "state": "unfixed",
+      "coupon_bp": null
+    },
+    "10:01": {
+      "state": "await publication",
+      "coupon_bp": null
+    },
+    "10:05": {
+      "state": "await feed",
+      "coupon_bp": null
+    },
+    "10:10": {
+      "state": "await validation",
+      "coupon_bp": null
+    },
+    "10:12": {
+      "state": "confirmed",
+      "coupon_bp": 500
+    }
+  },
+  "shock_loan_only": {
+    "08:59": "92000",
+    "09:01": "0"
+  },
+  "late_funds": {
+    "hold": "unreconciled funding"
+  },
+  "tie": {
+    "hold": "sequence required"
+  },
+  "advance": {
+    "hold": "advance payment requires separate terms"
+  }
+}

@@ -1,0 +1,11 @@
+<!doctype html><html lang='en-GB'><meta charset='utf-8'><title>Small Treasury Offline Dashboard · Ch 28</title>
+<style>body{font:16px/1.5 system-ui;margin:auto;padding:1.2em;max-width:58rem;color:#123354}table{border-collapse:collapse;width:100%;margin:1em 0}th,td{border:1px solid #ccd;padding:.4em .6em;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#022E8D;color:#fff}</style>
+<h1>Small Treasury Offline Viewer (3 Views)</h1>
+<p>Replaces BI Server for a small treasury while retaining identical SQL/Cube measure definitions. Visual caching, server-side SSO, and live Tableau REST permissions remain untested offline.</p>
+<h2>View 1 · Rollups by Origin and Balance Policy</h2><table><thead><tr><th>Cube</th><th>Origin</th><th>Policy</th><th>Delta NII (£)</th></tr></thead><tbody>
+<tr><td>C20-JUN-RUN</td><td>2026-06-30T18:00:00Z</td><td>runoff</td><td>+8,500</td></tr>
+<tr><td>C20-MAR-CON</td><td>2026-03-31T18:00:00Z</td><td>constant</td><td>+9,125</td></tr>
+<tr><td>C20-MAR-RUN</td><td>2026-03-31T18:00:00Z</td><td>runoff</td><td>+7,325</td></tr>
+</tbody></table><h2>View 2 · UK Visible NIM (Ratio of Sums)</h2>
+<p>Visible NII £4,600,000 / Visible Assets £120,000,000 = <strong>3.8333%</strong></p>
+<h2>View 3 · Policy Divergence Audit</h2><p>Constant minus Run-off on March origin: <strong>+£1,800</strong> (exact match to Chapter 18).</p></html>

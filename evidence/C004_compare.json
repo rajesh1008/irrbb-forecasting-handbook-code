@@ -1,0 +1,10 @@
+{
+  "parent_sha256": "adcd31d4e99c27655b08ec3f8dd0f7bc7f0fd8295f206c2d2f3b088cd42d25c0",
+  "C003_saved": 23266,
+  "C003_recount": 23263,
+  "C004_added": 7707,
+  "C004_total": 30970,
+  "net_change_vs_display": 7704,
+  "prior_text_preserved": true,
+  "notebook_cells": 15
+}

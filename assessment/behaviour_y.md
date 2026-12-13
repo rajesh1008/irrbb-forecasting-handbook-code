@@ -1,0 +1,3 @@
+## Changed build Y · The delayed notice {#behaviour-y}
+
+Repeat X with the minimum corrected to 100 for the entire period. The third decision now requires notice and first applies at the start of month four. Give the immediate calculation first, then the corrected amount actually owed through month three. Preserve the pending instruction. A separate model expects £8 million returned at the end of month one and reinvested 100 basis points below the old loan rate for the remaining two months. Compare the loss with the corrected savings benefit. How would a receipt of £5 million change the decision? Use the same time and aids.

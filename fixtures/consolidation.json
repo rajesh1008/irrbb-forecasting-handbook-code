@@ -1,0 +1,18 @@
+{
+ "group_cutoff":"2026-03-31T18:00Z","projected":"2027-03-31","months":12,
+ "scenario":"local-rise-1","threshold":670000,
+ "gbp_per_eur":"0.80",
+ "mandate":{
+   "D1":{"id":"D-31","origin":"2026-03-31T16:00Z","currency":"GBP","opening":100000000,"growth":20000000,"curve":"G1","ticket":"D20"},
+   "E1":{"id":"E-31","origin":"2026-03-31T17:00Z","currency":"EUR","opening":80000000,"growth":20000000,"curve":"E1-local","ticket":"E20"}
+ },
+ "curves":{
+   "G1":{"currency":"GBP","market":[300,300],"loan_spread":200,"deposit_offset":-100,"move":100,"beta_pct":50,"locked_months":0},
+   "E1-local":{"currency":"EUR","market":[200,200],"loan_spread":150,"deposit_offset":-50,"move":50,"beta_pct":80,"locked_months":6}
+ },
+ "returns":[
+   {"entity":"D1","id":"D-31","origin":"2026-03-31T16:00Z","known":"2026-03-31T16:10Z","currency":"GBP","loans":120000000,"tickets":["D20"],"curve":"G1","projected":"2027-03-31","months":12,"scenario":"local-rise-1"},
+   {"entity":"E1","id":"E-30","origin":"2026-03-30T17:00Z","known":"2026-03-30T17:12Z","currency":"EUR","loans":80000000,"tickets":[],"curve":"E1-local","projected":"2027-03-31","months":12,"scenario":"local-rise-1"},
+   {"entity":"E1","id":"E-31","origin":"2026-03-31T17:00Z","known":"2026-03-31T17:25Z","currency":"EUR","loans":100000000,"tickets":["E20"],"curve":"E1-local","projected":"2027-03-31","months":12,"scenario":"local-rise-1"}
+ ]
+}

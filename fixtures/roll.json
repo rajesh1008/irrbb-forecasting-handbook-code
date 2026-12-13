@@ -1,0 +1,5 @@
+{
+ "unit":"GBP","origin":"2027-03-31","as_of":"2028-03-31","end":"2029-03-31",
+ "receipt_id":"M5","due":"2028-03-31","deferred":"2028-04-30","delay_bp":600,
+ "quote_bp":600,"rise_bp":100,"asset_return":40,"funding_bp":200,"funding_return":[0,40]
+}

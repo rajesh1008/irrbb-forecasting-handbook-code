@@ -1,0 +1,25 @@
+{
+  "origin":"2026-03-31T18:00:00Z","close":"2026-03-31","entity":"D1","currency":"GBP",
+  "tickets":{
+    "L1":["loan",100,500,"draw-701"],
+    "D1A":["deposit",80,200,"account-900"],
+    "F1":["other",20,0,"source-10"],
+    "L2":["loan",100,500,"draw-702"],
+    "F2":["fixed",100,300,"note-44"]
+  },
+  "deliveries":{
+    "original":["L1","D1A","F1"],
+    "repeat":["L1","D1A","F1","L1"],
+    "unfunded":["L1","D1A","F1","L2"],
+    "funded":["L1","D1A","F1","L2","F2"]
+  },
+  "owner_register":{
+    "single":["draw-701","account-900","source-10"],
+    "double":["draw-701","draw-702","account-900","source-10","note-44"]
+  },
+  "history":[
+    {"id":"R1","position":"L1","effective":"2026-03-31","known":"2026-03-31T15:00:00Z","bp":500},
+    {"id":"R2","position":"L1","effective":"2026-03-31","known":"2026-04-01T08:10:00Z","bp":475},
+    {"id":"R3","position":"L1","effective":"2026-04-03","known":"2026-03-31T17:00:00Z","bp":525}
+  ]
+}

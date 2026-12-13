@@ -1,0 +1,82 @@
+{
+  "refresh_failed": true,
+  "partial_commit_blocked": true,
+  "after_failure_live": {
+    "chart_version": "C1",
+    "commentary_version": "C1",
+    "as_of": "2026-03-31",
+    "consistent": true
+  },
+  "recovery_committed": true,
+  "after_recovery_live": {
+    "chart_version": "C2",
+    "commentary_version": "C2",
+    "as_of": "2026-04-01",
+    "consistent": true
+  },
+  "governance_scope_matrix": {
+    "quantitative_irrbb_engine": "In scope of US interagency SR 26-2 (April 2026) Model Risk Management guidance where applicable.",
+    "generative_or_agentic_narration_assistant": "Explicitly excluded from SR 26-2 per p. 3 footnote 3; governed separately via deterministic semantic gates, human review, and voluntary NIST AI RMF GenAI Profile controls.",
+    "tableau_publish_workflow": "Governed via operational IT change control, atomic version gates, and BCBS 239 reporting reconciliation."
+  },
+  "trace": [
+    {
+      "event": "STAGE_COMMENTARY",
+      "version": "C2",
+      "live": {
+        "chart_version": "C1",
+        "commentary_version": "C1",
+        "as_of": "2026-03-31",
+        "consistent": true
+      }
+    },
+    {
+      "event": "REFRESH_FAILED_ROLLBACK",
+      "failed_version": "C2",
+      "live_preserved": {
+        "chart_version": "C1",
+        "commentary_version": "C1",
+        "as_of": "2026-03-31",
+        "consistent": true
+      }
+    },
+    {
+      "event": "COMMIT_BLOCKED_INCONSISTENT",
+      "live_preserved": {
+        "chart_version": "C1",
+        "commentary_version": "C1",
+        "as_of": "2026-03-31",
+        "consistent": true
+      }
+    },
+    {
+      "event": "STAGE_COMMENTARY",
+      "version": "C2",
+      "live": {
+        "chart_version": "C1",
+        "commentary_version": "C1",
+        "as_of": "2026-03-31",
+        "consistent": true
+      }
+    },
+    {
+      "event": "STAGE_CHART_OK",
+      "version": "C2",
+      "live": {
+        "chart_version": "C1",
+        "commentary_version": "C1",
+        "as_of": "2026-03-31",
+        "consistent": true
+      }
+    },
+    {
+      "event": "ATOMIC_COMMIT_OK",
+      "live": {
+        "chart_version": "C2",
+        "commentary_version": "C2",
+        "as_of": "2026-04-01",
+        "consistent": true
+      }
+    }
+  ]
+}

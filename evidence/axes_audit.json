@@ -1,0 +1,583 @@
+{
+  "source": [
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 1700000,
+      "shock_gbp": 1400000,
+      "delta_gbp": -300000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 1700000,
+      "shock_gbp": 2000000,
+      "delta_gbp": 300000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 3400000,
+      "shock_gbp": 2800000,
+      "delta_gbp": -600000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 3400000,
+      "shock_gbp": 4000000,
+      "delta_gbp": 600000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 2040000,
+      "shock_gbp": 1680000,
+      "delta_gbp": -360000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 2040000,
+      "shock_gbp": 2400000,
+      "delta_gbp": 360000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 4080000,
+      "shock_gbp": 3360000,
+      "delta_gbp": -720000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 4080000,
+      "shock_gbp": 4800000,
+      "delta_gbp": 720000
+    }
+  ],
+  "candidate": [
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 1700000,
+      "shock_gbp": 1400000,
+      "delta_gbp": -300000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 1700000,
+      "shock_gbp": 2000000,
+      "delta_gbp": 300000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 3400000,
+      "shock_gbp": 2800000,
+      "delta_gbp": -600000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 3400000,
+      "shock_gbp": 4000000,
+      "delta_gbp": 600000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 2040000,
+      "shock_gbp": 1680000,
+      "delta_gbp": -360000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 2040000,
+      "shock_gbp": 2400000,
+      "delta_gbp": 360000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 4080000,
+      "shock_gbp": 3360000,
+      "delta_gbp": -720000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 4080000,
+      "shock_gbp": 4800000,
+      "delta_gbp": 720000
+    }
+  ],
+  "exceptions": [
+    {
+      "key": [
+        "2027-03-31",
+        6,
+        "down"
+      ],
+      "expected": [
+        2040000,
+        1680000,
+        -360000
+      ],
+      "received": [
+        3400000,
+        2800000,
+        -600000
+      ]
+    },
+    {
+      "key": [
+        "2027-03-31",
+        6,
+        "up"
+      ],
+      "expected": [
+        2040000,
+        2400000,
+        360000
+      ],
+      "received": [
+        3400000,
+        4000000,
+        600000
+      ]
+    },
+    {
+      "key": [
+        "2026-12-31",
+        12,
+        "down"
+      ],
+      "expected": [
+        3400000,
+        2800000,
+        -600000
+      ],
+      "received": [
+        2040000,
+        1680000,
+        -360000
+      ]
+    },
+    {
+      "key": [
+        "2026-12-31",
+        12,
+        "up"
+      ],
+      "expected": [
+        3400000,
+        4000000,
+        600000
+      ],
+      "received": [
+        2040000,
+        2400000,
+        360000
+      ]
+    }
+  ],
+  "repaired": [
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 1700000,
+      "shock_gbp": 1400000,
+      "delta_gbp": -300000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 1700000,
+      "shock_gbp": 2000000,
+      "delta_gbp": 300000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 3400000,
+      "shock_gbp": 2800000,
+      "delta_gbp": -600000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 3400000,
+      "shock_gbp": 4000000,
+      "delta_gbp": 600000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 2040000,
+      "shock_gbp": 1680000,
+      "delta_gbp": -360000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 6,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 2040000,
+      "shock_gbp": 2400000,
+      "delta_gbp": 360000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "down",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 4080000,
+      "shock_gbp": 3360000,
+      "delta_gbp": -720000
+    },
+    {
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": 12,
+      "balance_policy": "maintain",
+      "scenario_id": "up",
+      "baseline_id": "flat",
+      "entity_id": "D1",
+      "currency": "GBP",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "cube_id": "C2",
+      "curve_set": "zeroChange-v1",
+      "scenario_set": "parallel-v1",
+      "base_gbp": 4080000,
+      "shock_gbp": 4800000,
+      "delta_gbp": 720000
+    }
+  ],
+  "detection": {
+    "1": [
+      4,
+      8
+    ],
+    "2": [
+      22,
+      28
+    ],
+    "3": [
+      52,
+      56
+    ],
+    "4": [
+      69,
+      70
+    ],
+    "5": [
+      56,
+      56
+    ],
+    "6": [
+      28,
+      28
+    ],
+    "7": [
+      8,
+      8
+    ],
+    "8": [
+      1,
+      1
+    ]
+  },
+  "original_review": {
+    "loss": 600000,
+    "investigate": true,
+    "eligible_for_review": true
+  },
+  "transposed_review": {
+    "loss": 360000,
+    "investigate": false,
+    "eligible_for_review": false
+  },
+  "rebuilt_review": {
+    "loss": 600000,
+    "investigate": true,
+    "eligible_for_review": true
+  }
+}

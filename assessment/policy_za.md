@@ -1,0 +1,3 @@
+## Changed investigation · Build ZA {#policy-za}
+
+Allow 25 minutes using the same aids. Keep the original loan through December instead. Renew 100 in January under the static instruction or advance just 50 in January under the dynamic one. Keep the original October and January savings transfers in the dynamic book and all other rates and funding from Z. Predict whether the dynamic base and its response rise or fall relative to Z before calculating. Challenge an analyst who removes the October savings movement because there is no loan receipt then. Identify one further condition that would prevent approval.

@@ -1,0 +1,432 @@
+{
+  "tool": "PyMuPDF 1.26.6",
+  "pdf_landing_pages": {
+    "1.1": 15,
+    "1.2": 22,
+    "1.3": 28,
+    "1.4": 34,
+    "1.5": 40,
+    "1.6": 46,
+    "1.7": 52,
+    "1.8": 58,
+    "1.9": 65,
+    "1.10": 72,
+    "1.11": 78,
+    "1.12": 84,
+    "2.1": 90,
+    "2.2": 97,
+    "2.3": 104,
+    "2.4": 110,
+    "2.5": 116,
+    "2.6": 122,
+    "2.7": 128,
+    "2.8": 134,
+    "2.9": 140,
+    "2.10": 146,
+    "2.11": 152,
+    "3.1": 158,
+    "3.2": 165,
+    "3.3": 171,
+    "3.4": 177,
+    "3.5": 183,
+    "3.6": 189,
+    "3.7": 196,
+    "3.8": 202,
+    "3.9": 208,
+    "3.10": 214,
+    "3.11": 220,
+    "4.1": 226,
+    "4.2": 232,
+    "4.3": 238,
+    "4.4": 244,
+    "4.5": 249,
+    "4.6": 255,
+    "4.7": 261,
+    "4.8": 267,
+    "4.9": 273,
+    "4.10": 279,
+    "4.11": 285,
+    "5.1": 291,
+    "5.2": 298,
+    "5.3": 304,
+    "5.4": 310,
+    "5.5": 316,
+    "5.6": 323,
+    "5.7": 330,
+    "5.8": 337,
+    "5.9": 344,
+    "5.10": 350,
+    "5.11": 357,
+    "5.12": 364,
+    "6.1": 370,
+    "6.2": 377,
+    "6.3": 383,
+    "6.4": 389,
+    "6.5": 395,
+    "6.6": 401,
+    "6.7": 407,
+    "6.8": 413,
+    "6.9": 419,
+    "6.10": 425,
+    "6.11": 431,
+    "6.12": 437,
+    "7.1": 443,
+    "7.2": 449,
+    "7.3": 455,
+    "7.4": 461,
+    "7.5": 467,
+    "7.6": 473,
+    "7.7": 479,
+    "7.8": 485,
+    "7.9": 491,
+    "7.10": 497,
+    "8.1": 503,
+    "8.2": 509,
+    "8.3": 515,
+    "8.4": 521,
+    "8.5": 527,
+    "8.6": 534,
+    "8.7": 540,
+    "8.8": 546,
+    "8.9": 552,
+    "8.10": 558,
+    "9.1": 564,
+    "9.2": 570,
+    "9.3": 576,
+    "9.4": 582,
+    "9.5": 588,
+    "9.6": 594,
+    "9.7": 600,
+    "9.8": 606,
+    "9.9": 612,
+    "9.10": 618,
+    "10.1": 624,
+    "10.2": 630,
+    "10.3": 636,
+    "10.4": 642,
+    "10.5": 648,
+    "10.6": 654,
+    "10.7": 660,
+    "10.8": 666,
+    "10.9": 672,
+    "10.10": 678,
+    "11.1": 684,
+    "11.2": 690,
+    "11.3": 696,
+    "11.4": 702,
+    "11.5": 708,
+    "11.6": 714,
+    "11.7": 720,
+    "11.8": 726,
+    "11.9": 732,
+    "11.10": 738,
+    "11.11": 744,
+    "11.12": 750,
+    "12.1": 756,
+    "12.2": 762,
+    "12.3": 769,
+    "12.4": 775,
+    "12.5": 781,
+    "12.6": 787,
+    "12.7": 793,
+    "12.8": 799,
+    "12.9": 806,
+    "12.10": 812,
+    "12.11": 818,
+    "12.12": 824,
+    "13.1": 830,
+    "13.2": 836,
+    "13.3": 843,
+    "13.4": 849,
+    "13.5": 855,
+    "13.6": 861,
+    "13.7": 868,
+    "13.8": 874,
+    "13.9": 880,
+    "13.10": 885,
+    "13.11": 891,
+    "13.12": 897,
+    "14.1": 903,
+    "14.2": 909,
+    "14.3": 915,
+    "14.4": 921,
+    "14.5": 928,
+    "14.6": 934,
+    "14.7": 940,
+    "14.8": 946,
+    "14.9": 952,
+    "14.10": 958,
+    "14.11": 964,
+    "14.12": 970,
+    "15.1": 976,
+    "15.2": 982,
+    "15.3": 988,
+    "15.4": 995,
+    "15.5": 1001,
+    "15.6": 1007,
+    "15.7": 1014,
+    "15.8": 1020,
+    "15.9": 1026,
+    "15.10": 1032,
+    "15.11": 1038,
+    "15.12": 1044,
+    "16.1": 1050,
+    "16.2": 1057,
+    "16.3": 1064,
+    "16.4": 1070,
+    "16.5": 1076,
+    "16.6": 1082,
+    "16.7": 1088,
+    "16.8": 1095,
+    "16.9": 1101,
+    "16.10": 1108,
+    "16.11": 1114,
+    "16.12": 1120,
+    "17.1": 1126,
+    "17.2": 1132,
+    "17.3": 1138,
+    "17.4": 1144,
+    "17.5": 1150,
+    "17.6": 1156,
+    "17.7": 1162,
+    "17.8": 1168,
+    "17.9": 1174,
+    "17.10": 1180,
+    "17.11": 1186,
+    "17.12": 1192
+  },
+  "outside_page": [],
+  "duplicate_html_ids": [],
+  "whitespace_only_punctuation": [
+    [
+      "You have just met a timing problem within ",
+      [
+        "."
+      ]
+    ],
+    [
+      "An hour after the committee meeting, the f",
+      [
+        "."
+      ]
+    ],
+    [
+      "Return to the funding manager\u2019s objection.",
+      [
+        "."
+      ]
+    ],
+    [
+      "Take the year\u2019s net interest income and di",
+      [
+        "."
+      ]
+    ],
+    [
+      "Under immediate replacement the new borrow",
+      [
+        "."
+      ]
+    ],
+    [
+      "In its quarterly filing for 30 September 2",
+      [
+        "."
+      ]
+    ],
+    [
+      "Turn now to HSBC Holdings\u2019 interim report ",
+      [
+        "."
+      ]
+    ],
+    [
+      "The HSBC discussion specifies a static bal",
+      [
+        "."
+      ]
+    ],
+    [
+      "Open distinct.sql in a text editor. Struct",
+      [
+        "."
+      ]
+    ],
+    [
+      "Read the card a second time and underline ",
+      [
+        "."
+      ]
+    ],
+    [
+      "At five past eight the following morning, ",
+      [
+        "."
+      ]
+    ],
+    [
+      "Next she draws three columns headed ,  and",
+      [
+        ",",
+        "."
+      ]
+    ],
+    [
+      "Place the statement, the evidence list and",
+      [
+        "."
+      ]
+    ],
+    [
+      "A useful real example of separate dates ap",
+      [
+        "."
+      ]
+    ],
+    [
+      "A last check is to cover the payment colum",
+      [
+        "."
+      ]
+    ],
+    [
+      "Start with the unrounded annual product of",
+      [
+        "."
+      ]
+    ],
+    [
+      "A third agreement uses Modified Following ",
+      [
+        "."
+      ]
+    ],
+    [
+      "A real publication timetable illustrates t",
+      [
+        "."
+      ]
+    ],
+    [
+      "This exposure to the relative timing of ra",
+      [
+        "."
+      ]
+    ],
+    [
+      "A sensible challenge at this stage is to a",
+      [
+        "."
+      ]
+    ],
+    [
+      "The last row gives the rate effect under t",
+      [
+        "."
+      ]
+    ],
+    [
+      "The companion tries each of the twelve pla",
+      [
+        "."
+      ]
+    ],
+    [
+      "The Federal Reserve Bank of St Louis makes",
+      [
+        "."
+      ]
+    ],
+    [
+      "The Basel Committee distinguishes approach",
+      [
+        "."
+      ]
+    ],
+    [
+      "The Basel Committee\u2019s discussion of earnin",
+      [
+        "."
+      ]
+    ],
+    [
+      "The Reserve Bank of India\u2019s Handbook on Re",
+      [
+        "."
+      ]
+    ],
+    [
+      "At the original close the next year\u2019s loan",
+      [
+        "."
+      ]
+    ],
+    [
+      "The Basel Committee\u2019s discussion of econom",
+      [
+        "."
+      ]
+    ],
+    [
+      "The buyer will receive the whole \u00a34 at mat",
+      [
+        "."
+      ]
+    ],
+    [
+      "The next desk prepares the semantic layer,",
+      [
+        "\u00a3",
+        "\u00a3."
+      ]
+    ],
+    [
+      "The delivery operator prepares extract X2 ",
+      [
+        "."
+      ]
+    ],
+    [
+      "The Basel Committee\u2019s January 2013 princip",
+      [
+        "."
+      ]
+    ],
+    [
+      "The first document is a Reserve Bank of In",
+      [
+        "."
+      ]
+    ],
+    [
+      "The second document is the Reserve Bank of",
+      [
+        "."
+      ]
+    ],
+    [
+      "In the 2025 text the earnings discussion u",
+      [
+        "."
+      ]
+    ],
+    [
+      "In a third column put the economic value r",
+      [
+        "."
+      ]
+    ],
+    [
+      "The companion uses Python\u2019s fraction arith",
+      [
+        "."
+      ]
+    ],
+    [
+      "The separation has a practical counterpart",
+      [
+        "."
+      ]
+    ]
+  ]
+}

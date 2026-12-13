@@ -1,0 +1,5 @@
+## Volume defence · Stone branch {#stone-branch}
+
+Take 25 minutes with a blank sheet or your own script. Rebuild a three-month INR forecast in millions. At March close assets are 1,000 loans plus 100 cash, financed by 900 savings and 200 equity. Outstanding borrowing starts at zero. Keep at least 70 cash at each month end with the smallest possible revolving draw, capped at 40 outstanding. No income is retained. Savings flows are +10, −30, +20. A further sanction of 300 permits releases of 120, 100 and 80 subject to inspection, with no repayments of this facility through June. Collections on the old loans are 80, 40 and 120. The local record still shows a proposed delay of 30 from May to June. Treasury alone can seek extra funding. The branch needs written authority to change releases.
+
+Reconcile gross production, principal, line movements and cash. Identify the first failing close, the smallest effective postponement if permitted and the evidence needed to rely on it. Submit the original, the proposed fix and your recommendation separately. Explain why the June stocks cannot settle the argument. Preserve a hand check using total collections.

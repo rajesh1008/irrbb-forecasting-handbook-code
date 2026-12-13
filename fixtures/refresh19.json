@@ -1,0 +1,113 @@
+{
+  "id": "R19.1",
+  "as_of_date": "2026-12-12",
+  "currency": "GBP",
+  "training_dataset": {
+    "dataset_id": "DS-DEP-2026Q3",
+    "known_at": "2026-09-30T18:00:00Z",
+    "rows": 36,
+    "sha256": "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0"
+  },
+  "governance_limits": {
+    "max_overall_mae_bp": "3.5",
+    "max_turn_mae_bp": "4.5",
+    "max_unexplained_dnii_drift_gbp": 50000,
+    "max_unexplained_deve_drift_gbp": 75000
+  },
+  "reference_portfolio": {
+    "loan_principal": 100000000,
+    "deposit_principal": 80000000,
+    "shock_bp": 100,
+    "champion_beta_pct": 50,
+    "champion_dnii_gbp": 600000,
+    "champion_deve_gbp": -1200000
+  },
+  "candidates": {
+    "M1_champion": {
+      "model_id": "M1",
+      "version": "1.0.0",
+      "developer": "alice.modeller",
+      "validator": "bob.validator",
+      "approver": "carol.model_owner",
+      "training_dataset_id": "DS-DEP-2026Q2",
+      "calm_errors_bp": [3, 3, 3, 3, 3, 3, 3, 3],
+      "turn_errors_bp": [4, 4],
+      "beta_pct": 50,
+      "dnii_gbp": 600000,
+      "deve_gbp": -1200000,
+      "explained_drift_gbp": 0,
+      "attribution_memo": "Frozen production champion baseline."
+    },
+    "M2_turn_fail_drift": {
+      "model_id": "M2",
+      "version": "2.0.0-rc1",
+      "developer": "alice.modeller",
+      "validator": "bob.validator",
+      "approver": "carol.model_owner",
+      "training_dataset_id": "DS-DEP-2026Q3",
+      "calm_errors_bp": [1, 1, 1, 1, 1, 1, 1, 1],
+      "turn_errors_bp": [9, 9],
+      "beta_pct": 73,
+      "dnii_gbp": 416000,
+      "deve_gbp": -1420000,
+      "explained_drift_gbp": 0,
+      "attribution_memo": ""
+    },
+    "M2b_good_accuracy_unexplained_drift": {
+      "model_id": "M2b",
+      "version": "2.1.0-rc1",
+      "developer": "alice.modeller",
+      "validator": "bob.validator",
+      "approver": "carol.model_owner",
+      "training_dataset_id": "DS-DEP-2026Q3",
+      "calm_errors_bp": [2, 2, 2, 2, 2, 2, 2, 2],
+      "turn_errors_bp": [3, 3],
+      "beta_pct": 62,
+      "dnii_gbp": 504000,
+      "deve_gbp": -1310000,
+      "explained_drift_gbp": 0,
+      "attribution_memo": ""
+    },
+    "M3_controlled_challenger": {
+      "model_id": "M3",
+      "version": "2.2.0-rc1",
+      "developer": "alice.modeller",
+      "validator": "bob.validator",
+      "approver": "carol.model_owner",
+      "training_dataset_id": "DS-DEP-2026Q3",
+      "calm_errors_bp": [2, 2, 2, 2, 2, 2, 2, 2],
+      "turn_errors_bp": [3, 4],
+      "beta_pct": 48,
+      "dnii_gbp": 616000,
+      "deve_gbp": -1180000,
+      "explained_drift_gbp": 16000,
+      "attribution_memo": "Deposit floor recalibration lowers effective beta by 2 percentage points (+16,000 GBP explained; 0 GBP residual)."
+    }
+  },
+  "transfers": {
+    "domestic_retail": {
+      "entity": "Field End Building Society",
+      "currency": "GBP",
+      "portfolio_scale": "1/10",
+      "drift_threshold_gbp": 5000,
+      "challenger_drift_gbp": -18400
+    },
+    "cross_border_group": {
+      "entity": "Mereford Group (UK + EU)",
+      "uk_beta_old": 50,
+      "uk_beta_new": 48,
+      "eu_beta_old": 45,
+      "eu_beta_new": 65,
+      "eu_unexplained_drift_eur": -160000,
+      "eu_threshold_eur": 50000
+    },
+    "india_bank": {
+      "entity": "Mereford India Commercial Bank",
+      "currency": "INR",
+      "casa_core_old_pct": 70,
+      "casa_core_new_pct": 55,
+      "recalibrated_ear_shift_inr_m": "-3.25",
+      "alco_signoff_required": true
+    }
+  }
+}

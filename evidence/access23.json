@@ -1,0 +1,39 @@
+{
+  "identities": {
+    "uk_analyst": {
+      "allowed_entities": [
+        "MEREFORD_UK"
+      ],
+      "dashboard_total_gbp": 2200000,
+      "underlying_total_gbp": 2200000,
+      "export_total_gbp": 2200000,
+      "surfaces_identical": true,
+      "row_count": 2
+    },
+    "eu_analyst": {
+      "allowed_entities": [
+        "MEREFORD_EU"
+      ],
+      "dashboard_total_gbp": -1721250,
+      "underlying_total_gbp": -1721250,
+      "export_total_gbp": -1721250,
+      "surfaces_identical": true,
+      "row_count": 2
+    },
+    "group_cro": {
+      "allowed_entities": [
+        "MEREFORD_UK",
+        "MEREFORD_EU",
+        "MEREFORD_IN"
+      ],
+      "dashboard_total_gbp": 1172750,
+      "underlying_total_gbp": 1172750,
+      "export_total_gbp": 1172750,
+      "surfaces_identical": true,
+      "row_count": 5
+    }
+  },
+  "broken_export_leak_detected": true,
+  "inference_attack_blocked_rule": "Never display consolidated Group grand totals to single-entity users; UK user observing Group total (+1,172,750) minus UK (+2,200,000) would infer EU+IN (-1,027,250).",
+  "inferred_non_uk_total_if_leaked": -1027250
+}

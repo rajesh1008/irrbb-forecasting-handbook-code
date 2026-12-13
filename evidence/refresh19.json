@@ -1,0 +1,268 @@
+{
+  "fixture_id": "R19.1",
+  "champion_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156",
+  "scores": {
+    "M1_champion": {
+      "model_id": "M1",
+      "version": "1.0.0",
+      "overall_mae_bp": "16/5",
+      "calm_mae_bp": "3",
+      "turn_mae_bp": "4",
+      "dnii_gbp": "600000",
+      "deve_gbp": "-1200000",
+      "dnii_drift_gbp": "0",
+      "deve_drift_gbp": "0",
+      "unexplained_dnii_drift_gbp": "0",
+      "beats_champion_mean": false,
+      "passes_turn_gate": true,
+      "passes_drift_gate": true,
+      "eligible_for_staging": true,
+      "rejection_or_escalation_reasons": [],
+      "model_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+    },
+    "M2_turn_fail_drift": {
+      "model_id": "M2",
+      "version": "2.0.0-rc1",
+      "overall_mae_bp": "13/5",
+      "calm_mae_bp": "1",
+      "turn_mae_bp": "9",
+      "dnii_gbp": "416000",
+      "deve_gbp": "-1420000",
+      "dnii_drift_gbp": "-184000",
+      "deve_drift_gbp": "-220000",
+      "unexplained_dnii_drift_gbp": "184000",
+      "beats_champion_mean": true,
+      "passes_turn_gate": false,
+      "passes_drift_gate": false,
+      "eligible_for_staging": false,
+      "rejection_or_escalation_reasons": [
+        "TURN_REGIME_MAE_EXCEEDED (9.00 > 4.50 bp)",
+        "UNEXPLAINED_DNII_DRIFT (184000 > 50000 GBP)",
+        "UNEXPLAINED_DEVE_DRIFT (220000 > 75000 GBP)"
+      ],
+      "model_digest": "95ac81b435597885ed713fd936f77ed82c62bb181f3ce322dc6a73947cbdc853"
+    },
+    "M2b_good_accuracy_unexplained_drift": {
+      "model_id": "M2b",
+      "version": "2.1.0-rc1",
+      "overall_mae_bp": "11/5",
+      "calm_mae_bp": "2",
+      "turn_mae_bp": "3",
+      "dnii_gbp": "504000",
+      "deve_gbp": "-1310000",
+      "dnii_drift_gbp": "-96000",
+      "deve_drift_gbp": "-110000",
+      "unexplained_dnii_drift_gbp": "96000",
+      "beats_champion_mean": true,
+      "passes_turn_gate": true,
+      "passes_drift_gate": false,
+      "eligible_for_staging": false,
+      "rejection_or_escalation_reasons": [
+        "UNEXPLAINED_DNII_DRIFT (96000 > 50000 GBP)",
+        "UNEXPLAINED_DEVE_DRIFT (110000 > 75000 GBP)"
+      ],
+      "model_digest": "96ab7d18d91f42d8e9bc219b9e05cd6c940f783575f4ce35cbe5bd8b5f194991"
+    },
+    "M3_controlled_challenger": {
+      "model_id": "M3",
+      "version": "2.2.0-rc1",
+      "overall_mae_bp": "23/10",
+      "calm_mae_bp": "2",
+      "turn_mae_bp": "7/2",
+      "dnii_gbp": "616000",
+      "deve_gbp": "-1180000",
+      "dnii_drift_gbp": "16000",
+      "deve_drift_gbp": "20000",
+      "unexplained_dnii_drift_gbp": "0",
+      "beats_champion_mean": true,
+      "passes_turn_gate": true,
+      "passes_drift_gate": true,
+      "eligible_for_staging": true,
+      "rejection_or_escalation_reasons": [],
+      "model_digest": "e37787b0a8e3cad79b51281dfe96020bdcf82e9fa4f99ed579211bdec2b5e76d"
+    }
+  },
+  "investigation_5_turn_fail_rollback": {
+    "trace": [
+      {
+        "seq": 1,
+        "event": "TRAIN",
+        "model_id": "M2",
+        "actor": "alice.modeller",
+        "status": "TRAINED",
+        "detail": "Dataset DS-DEP-2026Q3",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      },
+      {
+        "seq": 2,
+        "event": "VALIDATE",
+        "model_id": "M2",
+        "actor": "bob.validator",
+        "status": "ESCALATED_UNEXPLAINED_DRIFT",
+        "detail": "TURN_REGIME_MAE_EXCEEDED (9.00 > 4.50 bp); UNEXPLAINED_DNII_DRIFT (184000 > 50000 GBP); UNEXPLAINED_DEVE_DRIFT (220000 > 75000 GBP)",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156",
+        "score": {
+          "model_id": "M2",
+          "version": "2.0.0-rc1",
+          "overall_mae_bp": "13/5",
+          "calm_mae_bp": "1",
+          "turn_mae_bp": "9",
+          "dnii_gbp": "416000",
+          "deve_gbp": "-1420000",
+          "dnii_drift_gbp": "-184000",
+          "deve_drift_gbp": "-220000",
+          "unexplained_dnii_drift_gbp": "184000",
+          "beats_champion_mean": true,
+          "passes_turn_gate": false,
+          "passes_drift_gate": false,
+          "eligible_for_staging": false,
+          "rejection_or_escalation_reasons": [
+            "TURN_REGIME_MAE_EXCEEDED (9.00 > 4.50 bp)",
+            "UNEXPLAINED_DNII_DRIFT (184000 > 50000 GBP)",
+            "UNEXPLAINED_DEVE_DRIFT (220000 > 75000 GBP)"
+          ],
+          "model_digest": "95ac81b435597885ed713fd936f77ed82c62bb181f3ce322dc6a73947cbdc853"
+        }
+      },
+      {
+        "seq": 3,
+        "event": "STAGE",
+        "model_id": "M2",
+        "actor": "ops.platform",
+        "status": "STAGED",
+        "detail": "Candidate staged in isolated shadow environment; production champion untouched.",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      },
+      {
+        "seq": 4,
+        "event": "PROMOTE",
+        "model_id": "M2",
+        "actor": "carol.model_owner",
+        "status": "BLOCKED_FAILED_VALIDATION",
+        "detail": "Cannot promote candidate without VALIDATED receipt.",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      },
+      {
+        "seq": 5,
+        "event": "ROLLBACK",
+        "model_id": "M2",
+        "actor": "ops.platform",
+        "status": "ROLLED_BACK_VERIFIED",
+        "detail": "Failed turn-regime and unexplained drift gates; restored champion M1 with verified SHA-256 parity.",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      }
+    ],
+    "restored_champion_matches_original_digest": true,
+    "restored_dnii_gbp": 600000
+  },
+  "unexplained_drift_escalation_despite_accuracy": {
+    "validation_status": "ESCALATED_UNEXPLAINED_DRIFT",
+    "staging_status": "BLOCKED_UNVALIDATED"
+  },
+  "controlled_promotion_trace": {
+    "self_validation_blocked": "REJECTED_INDEPENDENCE",
+    "final_status": "PROMOTED",
+    "active_model": "M3",
+    "trace": [
+      {
+        "seq": 1,
+        "event": "TRAIN",
+        "model_id": "M3",
+        "actor": "alice.modeller",
+        "status": "TRAINED",
+        "detail": "Dataset DS-DEP-2026Q3",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      },
+      {
+        "seq": 2,
+        "event": "VALIDATE",
+        "model_id": "M3",
+        "actor": "alice.modeller",
+        "status": "REJECTED_INDEPENDENCE",
+        "detail": "Developer cannot independently validate own model.",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      },
+      {
+        "seq": 3,
+        "event": "VALIDATE",
+        "model_id": "M3",
+        "actor": "bob.validator",
+        "status": "VALIDATED",
+        "detail": "Passed accuracy, turn-regime, and risk-drift gates.",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156",
+        "score": {
+          "model_id": "M3",
+          "version": "2.2.0-rc1",
+          "overall_mae_bp": "23/10",
+          "calm_mae_bp": "2",
+          "turn_mae_bp": "7/2",
+          "dnii_gbp": "616000",
+          "deve_gbp": "-1180000",
+          "dnii_drift_gbp": "16000",
+          "deve_drift_gbp": "20000",
+          "unexplained_dnii_drift_gbp": "0",
+          "beats_champion_mean": true,
+          "passes_turn_gate": true,
+          "passes_drift_gate": true,
+          "eligible_for_staging": true,
+          "rejection_or_escalation_reasons": [],
+          "model_digest": "e37787b0a8e3cad79b51281dfe96020bdcf82e9fa4f99ed579211bdec2b5e76d"
+        }
+      },
+      {
+        "seq": 4,
+        "event": "STAGE",
+        "model_id": "M3",
+        "actor": "ops.platform",
+        "status": "STAGED",
+        "detail": "Candidate staged in isolated shadow environment; production champion untouched.",
+        "active_model": "M1",
+        "active_digest": "1ce4a84b789eeeda27967dd8fb3118c4e0d7899f889c9d796a33c13436163156"
+      },
+      {
+        "seq": 5,
+        "event": "PROMOTE",
+        "model_id": "M3",
+        "actor": "carol.model_owner",
+        "status": "PROMOTED",
+        "detail": "Promoted M3 v2.2.0-rc1 with independent sign-off.",
+        "active_model": "M3",
+        "active_digest": "e37787b0a8e3cad79b51281dfe96020bdcf82e9fa4f99ed579211bdec2b5e76d"
+      }
+    ]
+  },
+  "transfers": {
+    "domestic_retail": {
+      "entity": "Field End Building Society",
+      "currency": "GBP",
+      "portfolio_scale": "1/10",
+      "drift_threshold_gbp": 5000,
+      "challenger_drift_gbp": -18400
+    },
+    "cross_border_group": {
+      "entity": "Mereford Group (UK + EU)",
+      "uk_beta_old": 50,
+      "uk_beta_new": 48,
+      "eu_beta_old": 45,
+      "eu_beta_new": 65,
+      "eu_unexplained_drift_eur": -160000,
+      "eu_threshold_eur": 50000
+    },
+    "india_bank": {
+      "entity": "Mereford India Commercial Bank",
+      "currency": "INR",
+      "casa_core_old_pct": 70,
+      "casa_core_new_pct": 55,
+      "recalibrated_ear_shift_inr_m": "-3.25",
+      "alco_signoff_required": true
+    }
+  }
+}

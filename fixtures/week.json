@@ -1,0 +1,10 @@
+{
+ "maturity":[["D0",40]],"starts":[["D1",22],["D2",10]],"links":[["D0","D1",22],["D0","D2",10]],
+ "returned":{"D0":8},"fresh":{},
+ "tickets":[[9,"withdraw",-10],[12,"draw",-20],[15,"borrow",6]],
+ "repaired":[[9,"withdraw",-10],[12,"draw",-20],[8,"borrow",6]],
+ "register":[["Mon",10,95,80,25],["Tue",19,86,80,25],["Wed",27,78,80,25],["Thu",3,98,70,31],["Fri",3,98,70,31]],
+ "friday":{"instant":50,"term":20,"moved":14},
+ "groups":{"B0":"opening","D0":"opening","A1":"renewal","E1":"entrant","D1":"renewal","D2":"renewal","F1":"entrant"},
+ "responsive":["B0","D2","E1","F1"]
+}

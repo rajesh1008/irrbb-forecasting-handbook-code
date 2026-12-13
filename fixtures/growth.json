@@ -1,0 +1,6 @@
+{
+ "group":{"existing_base":3400000,"existing_loss":600000,"advance":20000000,"coupon":500,"cut":100,"cap":650000,"minimum":3350000,
+ "offers":{"mix":[16000000,200,50],"full":[20000000,225,100],"quote":[20000000,230,100]}},
+ "branch":{"existing_base":252000,"existing_loss":45000,"advance":6000000,"coupon":400,"cut":60,"cap":60000,"minimum":320000,
+ "offers":{"partial":[6000000,180,30],"full":[6000000,220,60]}}
+}

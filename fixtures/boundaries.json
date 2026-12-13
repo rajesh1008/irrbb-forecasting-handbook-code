@@ -1,0 +1,7 @@
+{
+  "id":"MERE-EXT-1","currency":"GBP","principal":36000000,"loan_bp":400,
+  "fix":"2026-03-27","draw":"2026-03-30","opening":"2026-04-01","stop":"2026-07-01","payment":"2026-07-03",
+  "funding":[{"id":"D","principal":24000000,"bp":200,"start":"2026-03-30"},{"id":"F","principal":12000000,"bp":0,"start":"2026-03-30"}],
+  "roll":{"start":"2026-10-01","boundary":"2026-10-31","stop":"2026-12-01","before_bp":400,"after_bp":500,"closed":["2026-11-02"]},
+  "clock":{"observed":"2026-06-29T10:00:00+01:00","released":"2026-06-29T10:03:00+01:00","received":"2026-06-29T10:07:00+01:00","accepted":"2026-06-29T10:12:00+01:00","rate_bp":400,"spread_bp":100,"previous_bp":300}
+}

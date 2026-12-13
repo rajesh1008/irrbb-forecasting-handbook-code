@@ -1,0 +1,118 @@
+{
+  "freshness_late_render": {
+    "total_budget_min": 50,
+    "total_actual_min": 56,
+    "stage_breaches_min": {
+      "render_verify": 10
+    },
+    "model_complete": true,
+    "extract_complete": true,
+    "workbook_verified": false,
+    "reader_visible_sla_status": "RED_LATE_FINAL_STEP"
+  },
+  "freshness_clean": {
+    "total_budget_min": 50,
+    "total_actual_min": 44,
+    "stage_breaches_min": {},
+    "model_complete": true,
+    "extract_complete": true,
+    "workbook_verified": true,
+    "reader_visible_sla_status": "GREEN_VERIFIED"
+  },
+  "agent_benchmark": {
+    "total_cases": 10,
+    "trials_per_case": 3,
+    "solved_at_least_once_count": 9,
+    "solved_every_trial_count": 6,
+    "empirical_pass_at_least_once": "9/10",
+    "empirical_pass_all_3": "3/5",
+    "mean_single_trial_rate": "23/30",
+    "naive_independence_p_cubed": "12167/27000",
+    "critical_failure_ids": [
+      "B10"
+    ],
+    "release_gate_status": "HOLD_CRITICAL_FAILURE"
+  },
+  "unit_economics": {
+    "cases_per_close": 40,
+    "single_reviewer_budget_min": 180,
+    "second_reviewer_crossover_exception_pct": 30,
+    "curve": [
+      {
+        "exception_rate_pct": 5,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "19/4",
+        "assisted_gbp_per_case": "143/20",
+        "assisted_reviewer_minutes_per_40_cases": "84",
+        "needs_second_reviewer": false,
+        "cheaper_automated_route": "deterministic"
+      },
+      {
+        "exception_rate_pct": 10,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "13/2",
+        "assisted_gbp_per_case": "161/20",
+        "assisted_reviewer_minutes_per_40_cases": "108",
+        "needs_second_reviewer": false,
+        "cheaper_automated_route": "deterministic"
+      },
+      {
+        "exception_rate_pct": 20,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "10",
+        "assisted_gbp_per_case": "197/20",
+        "assisted_reviewer_minutes_per_40_cases": "156",
+        "needs_second_reviewer": false,
+        "cheaper_automated_route": "assisted"
+      },
+      {
+        "exception_rate_pct": 25,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "47/4",
+        "assisted_gbp_per_case": "43/4",
+        "assisted_reviewer_minutes_per_40_cases": "180",
+        "needs_second_reviewer": false,
+        "cheaper_automated_route": "assisted"
+      },
+      {
+        "exception_rate_pct": 30,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "27/2",
+        "assisted_gbp_per_case": "233/20",
+        "assisted_reviewer_minutes_per_40_cases": "204",
+        "needs_second_reviewer": true,
+        "cheaper_automated_route": "assisted"
+      },
+      {
+        "exception_rate_pct": 40,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "17",
+        "assisted_gbp_per_case": "269/20",
+        "assisted_reviewer_minutes_per_40_cases": "252",
+        "needs_second_reviewer": true,
+        "cheaper_automated_route": "assisted"
+      },
+      {
+        "exception_rate_pct": 50,
+        "manual_gbp_per_case": "135/2",
+        "deterministic_gbp_per_case": "41/2",
+        "assisted_gbp_per_case": "61/4",
+        "assisted_reviewer_minutes_per_40_cases": "300",
+        "needs_second_reviewer": true,
+        "cheaper_automated_route": "assisted"
+      }
+    ]
+  },
+  "rcsa_control_workpaper": {
+    "control_id": "CTRL-IRRBB-PUB-04",
+    "cause": "Stale Tableau workbook cache or silent extract refresh failure after HTTP 202 acceptance.",
+    "event": "Executive committee views M1/C1 chart alongside M2/C2 narrative or stale numbers.",
+    "impact": "Misstated conditional rate sensitivity causing improper ALCO hedging decision.",
+    "preventive_control": "Immutable extract manifest hash + atomic version pointer gate in publish22.py.",
+    "detective_control": "Read-after-publish cell verification across all authorised roles before live switch.",
+    "actor_and_independence": "Reporting Controller (independent of Treasury Modelling and BI Platform Operator).",
+    "operating_test_population": "100% of monthly and quarterly ALCO release cycles (12 cycles/year).",
+    "residual_risk_owner": "Head of ALM & Reporting Control",
+    "review_trigger": "Any change to BI server caching, extract schedule, entitlement group, or model lineage."
+  }
+}

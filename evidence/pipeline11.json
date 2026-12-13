@@ -1,0 +1,1787 @@
+{
+ "opening": [
+  2,
+  6,
+  10
+ ],
+ "late": [
+  [
+   "D",
+   "2027-03-31",
+   "2027-03-31T18:07Z",
+   "cancel",
+   "0.20"
+  ]
+ ],
+ "plans": {
+  "central": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     3,
+     2,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     4,
+     2,
+     1,
+     10,
+     3,
+     1,
+     6
+    ]
+   ],
+   "pay": [
+    7,
+    7,
+    7
+   ],
+   "remaining": 8,
+   "lost": 9,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 97,
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 7,
+      "need": 3,
+      "drawn": 3,
+      "facility_flow": 3,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 7,
+      "need": 4,
+      "drawn": 4,
+      "facility_flow": 1,
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "busy": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     20,
+     6,
+     2,
+     12
+    ],
+    [
+     3,
+     2,
+     2,
+     12,
+     6,
+     2,
+     4
+    ],
+    [
+     4,
+     2,
+     1,
+     10,
+     3,
+     1,
+     6
+    ]
+   ],
+   "pay": [
+    7,
+    10,
+    10
+   ],
+   "remaining": 10,
+   "lost": 11,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 100,
+      "cash": 3,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 10,
+      "need": 6,
+      "drawn": 4,
+      "facility_flow": 4,
+      "short": 2,
+      "permitted": false
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 107,
+      "cash": -1,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 10,
+      "need": 10,
+      "drawn": 4,
+      "facility_flow": 0,
+      "short": 6,
+      "permitted": false
+     }
+    ],
+    "admissible": false,
+    "gap": 8
+   }
+  },
+  "quiet": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     1,
+     10,
+     3,
+     1,
+     6
+    ]
+   ],
+   "pay": [
+    7,
+    4,
+    4
+   ],
+   "remaining": 6,
+   "lost": 7,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 94,
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 4,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 95,
+      "cash": 7,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 4,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "early": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     20,
+     6,
+     2,
+     12
+    ],
+    [
+     3,
+     2,
+     2,
+     12,
+     6,
+     2,
+     4
+    ],
+    [
+     4,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pay": [
+    7,
+    10,
+    7
+   ],
+   "remaining": 4,
+   "lost": 10,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 100,
+      "cash": 3,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 10,
+      "need": 6,
+      "drawn": 4,
+      "facility_flow": 4,
+      "short": 2,
+      "permitted": false
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 104,
+      "cash": 2,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 7,
+      "need": 7,
+      "drawn": 4,
+      "facility_flow": 0,
+      "short": 3,
+      "permitted": false
+     }
+    ],
+    "admissible": false,
+    "gap": 5
+   }
+  },
+  "late": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     1,
+     20,
+     6,
+     2,
+     12
+    ]
+   ],
+   "pay": [
+    7,
+    4,
+    7
+   ],
+   "remaining": 12,
+   "lost": 8,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 94,
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 4,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 98,
+      "cash": 5,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 7,
+      "need": 1,
+      "drawn": 1,
+      "facility_flow": 1,
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "both": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     20,
+     6,
+     2,
+     12
+    ],
+    [
+     3,
+     2,
+     2,
+     12,
+     6,
+     2,
+     4
+    ],
+    [
+     4,
+     2,
+     1,
+     20,
+     6,
+     2,
+     12
+    ]
+   ],
+   "pay": [
+    7,
+    10,
+    13
+   ],
+   "remaining": 16,
+   "lost": 12,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 100,
+      "cash": 3,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 10,
+      "need": 6,
+      "drawn": 4,
+      "facility_flow": 4,
+      "short": 2,
+      "permitted": false
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 110,
+      "cash": -4,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 13,
+      "need": 13,
+      "drawn": 4,
+      "facility_flow": 0,
+      "short": 9,
+      "permitted": false
+     }
+    ],
+    "admissible": false,
+    "gap": 11
+   }
+  },
+  "neither": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pay": [
+    7,
+    4,
+    1
+   ],
+   "remaining": 0,
+   "lost": 6,
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": 94,
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": 4,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": 92,
+      "cash": 10,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 1,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "sales": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     "48/5",
+     "72/25",
+     "24/25",
+     "144/25"
+    ],
+    [
+     3,
+     2,
+     2,
+     "144/25",
+     "72/25",
+     "24/25",
+     "48/25"
+    ],
+    [
+     4,
+     2,
+     1,
+     "52/5",
+     "78/25",
+     "26/25",
+     "156/25"
+    ]
+   ],
+   "pay": [
+    7,
+    "172/25",
+    7
+   ],
+   "remaining": "204/25",
+   "lost": "224/25",
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": "2422/25",
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": "172/25",
+      "need": "72/25",
+      "drawn": "72/25",
+      "facility_flow": "72/25",
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": "2522/25",
+      "cash": 5,
+      "savings": 84,
+      "equity": 18,
+      "fresh": 7,
+      "need": "97/25",
+      "drawn": "97/25",
+      "facility_flow": 1,
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "documents": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     3,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     2,
+     6,
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     "48/5",
+     "72/25",
+     "24/25",
+     "144/25"
+    ],
+    [
+     3,
+     2,
+     2,
+     "144/25",
+     "72/25",
+     "24/25",
+     "48/25"
+    ],
+    [
+     4,
+     2,
+     1,
+     8,
+     "12/5",
+     "4/5",
+     "24/5"
+    ]
+   ],
+   "pay": [
+    7,
+    "172/25",
+    "157/25"
+   ],
+   "remaining": "168/25",
+   "lost": "218/25",
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": "2422/25",
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": "172/25",
+      "need": "72/25",
+      "drawn": "72/25",
+      "facility_flow": "72/25",
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": "2504/25",
+      "cash": 5,
+      "savings": 84,
+      "equity": 18,
+      "fresh": "157/25",
+      "need": "79/25",
+      "drawn": "79/25",
+      "facility_flow": "7/25",
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "pool": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     "7/9",
+     "11/9",
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     "7/3",
+     1,
+     "8/3"
+    ],
+    [
+     1,
+     1,
+     3,
+     "8/3",
+     "28/27",
+     "44/27",
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     "35/9",
+     "5/3",
+     "40/9"
+    ],
+    [
+     2,
+     1,
+     2,
+     "40/9",
+     "140/81",
+     "20/27",
+     "160/81"
+    ],
+    [
+     2,
+     2,
+     3,
+     "160/81",
+     "560/729",
+     "880/729",
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     10,
+     "35/9",
+     "5/3",
+     "40/9"
+    ],
+    [
+     3,
+     2,
+     2,
+     "40/9",
+     "140/81",
+     "20/27",
+     "160/81"
+    ],
+    [
+     4,
+     2,
+     1,
+     10,
+     "35/9",
+     "5/3",
+     "40/9"
+    ]
+   ],
+   "pay": [
+    7,
+    "539/81",
+    "4655/729"
+   ],
+   "remaining": "520/81",
+   "lost": "8413/729",
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": 101,
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": 7,
+      "need": 0,
+      "drawn": 0,
+      "facility_flow": 0,
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": "7829/81",
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": "539/81",
+      "need": "215/81",
+      "drawn": "215/81",
+      "facility_flow": "215/81",
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": "72929/729",
+      "cash": 5,
+      "savings": 84,
+      "equity": 18,
+      "fresh": "4655/729",
+      "need": "2216/729",
+      "drawn": "2216/729",
+      "facility_flow": "281/729",
+      "short": 0,
+      "permitted": true
+     }
+    ],
+    "admissible": true,
+    "gap": 0
+   }
+  },
+  "count": {
+   "ledger": [
+    [
+     0,
+     0,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     2,
+     6,
+     "12/5",
+     "6/5",
+     "12/5"
+    ],
+    [
+     1,
+     1,
+     3,
+     "12/5",
+     "6/5",
+     "6/5",
+     0
+    ],
+    [
+     2,
+     0,
+     1,
+     10,
+     4,
+     1,
+     5
+    ],
+    [
+     2,
+     1,
+     2,
+     5,
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     3,
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     10,
+     4,
+     1,
+     5
+    ],
+    [
+     3,
+     2,
+     2,
+     5,
+     2,
+     1,
+     2
+    ],
+    [
+     4,
+     2,
+     1,
+     10,
+     4,
+     1,
+     5
+    ]
+   ],
+   "pay": [
+    "37/5",
+    "36/5",
+    7
+   ],
+   "remaining": 7,
+   "lost": "47/5",
+   "book": {
+    "rows": [
+     {
+      "close": "2027-04-30",
+      "loan": "507/5",
+      "cash": 5,
+      "savings": 88,
+      "equity": 18,
+      "fresh": "37/5",
+      "need": "2/5",
+      "drawn": "2/5",
+      "facility_flow": "2/5",
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-05-31",
+      "loan": "488/5",
+      "cash": 5,
+      "savings": 81,
+      "equity": 18,
+      "fresh": "36/5",
+      "need": "18/5",
+      "drawn": "18/5",
+      "facility_flow": "16/5",
+      "short": 0,
+      "permitted": true
+     },
+     {
+      "close": "2027-06-30",
+      "loan": "508/5",
+      "cash": "22/5",
+      "savings": 84,
+      "equity": 18,
+      "fresh": 7,
+      "need": "23/5",
+      "drawn": 4,
+      "facility_flow": "2/5",
+      "short": "3/5",
+      "permitted": false
+     }
+    ],
+    "admissible": false,
+    "gap": "3/5"
+   }
+  }
+ },
+ "trial": {
+  "amount": [
+   8,
+   6,
+   5
+  ],
+  "pool": [
+   "28/3",
+   "280/81",
+   "3955/729"
+  ],
+  "count": [
+   10,
+   4,
+   6
+  ]
+ },
+ "transfers": {
+  "group": {
+   "total": "793/5",
+   "local": "22/5",
+   "fx": "16/5",
+   "assets": "836/5",
+   "claims": "836/5",
+   "local_gap": 0
+  },
+  "late": {
+   "total": "802/5",
+   "local": "61/10",
+   "fx": "33/10",
+   "assets": "836/5",
+   "claims": "836/5",
+   "local_gap": 2
+  },
+  "branch": {
+   "rows": [
+    {
+     "close": "2027-04-30",
+     "loan": 1040,
+     "cash": 70,
+     "savings": 910,
+     "equity": 200,
+     "fresh": 120,
+     "need": 0,
+     "drawn": 0,
+     "facility_flow": 0,
+     "short": 0,
+     "permitted": true
+    },
+    {
+     "close": "2027-05-31",
+     "loan": 1080,
+     "cash": 40,
+     "savings": 880,
+     "equity": 200,
+     "fresh": 100,
+     "need": 70,
+     "drawn": 40,
+     "facility_flow": 40,
+     "short": 30,
+     "permitted": false
+    },
+    {
+     "close": "2027-06-30",
+     "loan": 1060,
+     "cash": 70,
+     "savings": 900,
+     "equity": 200,
+     "fresh": 80,
+     "need": 30,
+     "drawn": 30,
+     "facility_flow": -10,
+     "short": 0,
+     "permitted": true
+    }
+   ],
+   "admissible": false,
+   "gap": 30
+  },
+  "delay": {
+   "rows": [
+    {
+     "close": "2027-04-30",
+     "loan": 1040,
+     "cash": 70,
+     "savings": 910,
+     "equity": 200,
+     "fresh": 120,
+     "need": 0,
+     "drawn": 0,
+     "facility_flow": 0,
+     "short": 0,
+     "permitted": true
+    },
+    {
+     "close": "2027-05-31",
+     "loan": 1050,
+     "cash": 70,
+     "savings": 880,
+     "equity": 200,
+     "fresh": 70,
+     "need": 40,
+     "drawn": 40,
+     "facility_flow": 40,
+     "short": 0,
+     "permitted": true
+    },
+    {
+     "close": "2027-06-30",
+     "loan": 1060,
+     "cash": 70,
+     "savings": 900,
+     "equity": 200,
+     "fresh": 110,
+     "need": 30,
+     "drawn": 30,
+     "facility_flow": -10,
+     "short": 0,
+     "permitted": true
+    }
+   ],
+   "admissible": true,
+   "gap": 0
+  },
+  "letter": {
+   "rows": [
+    {
+     "close": "2027-04-30",
+     "loan": 1220,
+     "cash": -70,
+     "savings": 910,
+     "equity": 200,
+     "fresh": 300,
+     "need": 180,
+     "drawn": 40,
+     "facility_flow": 40,
+     "short": 140,
+     "permitted": false
+    },
+    {
+     "close": "2027-05-31",
+     "loan": 1160,
+     "cash": -40,
+     "savings": 880,
+     "equity": 200,
+     "fresh": 0,
+     "need": 150,
+     "drawn": 40,
+     "facility_flow": 0,
+     "short": 110,
+     "permitted": false
+    },
+    {
+     "close": "2027-06-30",
+     "loan": 1060,
+     "cash": 70,
+     "savings": 900,
+     "equity": 200,
+     "fresh": 0,
+     "need": 30,
+     "drawn": 30,
+     "facility_flow": -10,
+     "short": 0,
+     "permitted": true
+    }
+   ],
+   "admissible": false,
+   "gap": 250
+  },
+  "retention": {
+   "rows": [
+    {
+     "close": "2027-04-30",
+     "loan": 1040,
+     "cash": 70,
+     "savings": 910,
+     "equity": 200,
+     "fresh": 120,
+     "need": 0,
+     "drawn": 0,
+     "facility_flow": 0,
+     "short": 0,
+     "permitted": true
+    },
+    {
+     "close": "2027-05-31",
+     "loan": 1080,
+     "cash": 70,
+     "savings": 910,
+     "equity": 200,
+     "fresh": 100,
+     "need": 40,
+     "drawn": 40,
+     "facility_flow": 40,
+     "short": 0,
+     "permitted": true
+    },
+    {
+     "close": "2027-06-30",
+     "loan": 1060,
+     "cash": 70,
+     "savings": 900,
+     "equity": 200,
+     "fresh": 80,
+     "need": 30,
+     "drawn": 30,
+     "facility_flow": -10,
+     "short": 0,
+     "permitted": true
+    }
+   ],
+   "admissible": true,
+   "gap": 0
+  }
+ },
+ "queue": [
+  {
+   "ready": 7,
+   "financial": 11,
+   "paid": 7,
+   "withdrawn": 0,
+   "queue": 0,
+   "old_paid": 0
+  },
+  {
+   "ready": 10,
+   "financial": 8,
+   "paid": 8,
+   "withdrawn": 0,
+   "queue": 2,
+   "old_paid": 0
+  },
+  {
+   "ready": 12,
+   "financial": 6,
+   "paid": 6,
+   "withdrawn": 0,
+   "queue": 6,
+   "old_paid": 2
+  }
+ ],
+ "scores": {
+  "march": {
+   "central": {
+    "error": 4,
+    "weighted": 4
+   },
+   "count": {
+    "error": "22/5",
+    "weighted": "31/5"
+   },
+   "pool": {
+    "error": "2468/729",
+    "weighted": "2468/729"
+   }
+  },
+  "trial": {
+   "amount": 2,
+   "pool": "4594/729",
+   "count": 7
+  }
+ }
+}

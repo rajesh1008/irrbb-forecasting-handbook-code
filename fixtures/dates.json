@@ -1,0 +1,10 @@
+{
+ "signed":"2026-03-27","draw":"2026-04-01","shock":"2026-05-16","end":"2026-10-01",
+ "loan_gbp":36000000,"deposit_gbp":24000000,"fixed_free_gbp":12000000,
+ "base_loan_bp":400,"base_deposit_bp":200,"loan_move_bp":100,"deposit_move_bp":60,
+ "basis":"Actual/360","origin":"2026-03-31","currency":"GBP",
+ "coupons":[
+ {"id":"A","fix":"2026-03-30","start":"2026-04-01","stop":"2026-07-01","pay":"2026-07-03"},
+ {"id":"B","fix":"2026-06-29","start":"2026-07-01","stop":"2026-10-01","pay":"2026-10-05"}
+ ]
+}

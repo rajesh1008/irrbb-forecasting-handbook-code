@@ -1,0 +1,16 @@
+{
+  "plan_a_floating_growth": {
+    "base_nii_m": "22/5",
+    "ire_m": "3/5",
+    "deve_m": "27/20"
+  },
+  "plan_b_fixed_growth": {
+    "base_nii_m": "22/5",
+    "ire_m": "2/5",
+    "deve_m": "1/2"
+  },
+  "base_nii_identical": true,
+  "ire_shift_m": "-1/5",
+  "deve_shift_m": "-17/20",
+  "committee_insight": "Replacing \u00a320m of floating growth with 5-year fixed loans at the exact same 6.00% coupon leaves projected base NII unchanged at \u00a34.40m while cutting conditional IRE by \u00a3200,000 and cutting conditional \u0394EVE by \u00a3850,000."
+}

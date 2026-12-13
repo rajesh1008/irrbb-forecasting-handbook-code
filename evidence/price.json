@@ -1,0 +1,34 @@
+{
+  "base": {
+    "asset": "100",
+    "debt": "-680/7",
+    "net": "20/7",
+    "accrued_half": "5/2",
+    "half_asset": "4200/41"
+  },
+  "higher": {
+    "asset": "5250/53",
+    "debt": "-5100/53",
+    "net": "150/53",
+    "accrued_half": "5/2",
+    "half_asset": "10500/103"
+  },
+  "factors": [
+    "20/21",
+    "330/371"
+  ],
+  "forward": "7/99",
+  "loan": "109250/1113",
+  "holdings": {
+    "short": "-10/1113",
+    "long": "105/106",
+    "cost": "109250/1113"
+  },
+  "recovery": [
+    "100",
+    "100"
+  ],
+  "wrong_long": "37120/371",
+  "wrong_short": "5250/53",
+  "wrong_loan": "5793400/58989"
+}

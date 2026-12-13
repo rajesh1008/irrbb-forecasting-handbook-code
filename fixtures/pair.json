@@ -1,0 +1,4 @@
+{
+ "entity":"Mereford domestic","currency":"GBP","unit":"GBP","plan":"P-MAR","model":"parallel-equal-1","policy":"unchanged",
+ "loan":[100000000,500,100],"deposits":[80000000,200,50],"free":20000000,"family":"up100"
+}

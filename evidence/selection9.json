@@ -1,0 +1,48 @@
+{
+  "runtime": "v24.24.0",
+  "scope": "Node substitute elements only",
+  "checks": [
+    [
+      "R",
+      "R · Change -£150,000"
+    ],
+    [
+      "F",
+      "F · Change £600,000"
+    ],
+    [
+      "S",
+      "S · Change £600,000"
+    ],
+    [
+      "D",
+      "D · Change £312,500"
+    ],
+    [
+      "G",
+      "G · Change £368,750"
+    ],
+    [
+      "G25",
+      "G25 · Change £375,000"
+    ],
+    [
+      "P",
+      "P · Change £300,000"
+    ],
+    [
+      "R,F",
+      "Hold — select one complete policy"
+    ],
+    [
+      "",
+      "Hold — select one complete policy"
+    ],
+    [
+      "XX",
+      "Hold — select one complete policy"
+    ]
+  ],
+  "broken": "Invalid sum £450,000",
+  "duplicate_missing_stale": "held"
+}

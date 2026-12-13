@@ -1,0 +1,3 @@
+# Delayed retest · learner copy
+
+After two days allow 20 minutes without opening the reference solution. Use equal months from April to March. A mortgage book of £72m earns 4%. Deposits of £54m cost 2%. A term borrowing of £18m costs 4%. Deposits rise by 50 bp in April. Mortgages rise 100 bp in November. A note says the term borrowing might reset by 100 bp in January. The signed rate annex is missing. Compute the range of annual changes and both levels. The treasurer's decision requires a strictly positive benefit. Decide what can be released and specify the missing evidence. Repeat if the mortgage increase begins in December.

@@ -1,0 +1,79 @@
+[
+  {
+    "share_percent": 0,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "60",
+    "whole_contract_breach": "0",
+    "proportional_breach": 0,
+    "extra_coupon_loss": "1300"
+  },
+  {
+    "share_percent": 10,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "178",
+    "whole_contract_breach": "1/10",
+    "proportional_breach": 0,
+    "extra_coupon_loss": "1300"
+  },
+  {
+    "share_percent": 30,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "414",
+    "whole_contract_breach": "3/10",
+    "proportional_breach": 0,
+    "extra_coupon_loss": "1300"
+  },
+  {
+    "share_percent": 50,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "650",
+    "whole_contract_breach": "1/2",
+    "proportional_breach": 0,
+    "extra_coupon_loss": "1300"
+  },
+  {
+    "share_percent": 70,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "886",
+    "whole_contract_breach": "7/10",
+    "proportional_breach": 0,
+    "extra_coupon_loss": "1300"
+  },
+  {
+    "share_percent": 90,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "1122",
+    "whole_contract_breach": "9/10",
+    "proportional_breach": 1,
+    "extra_coupon_loss": "1300"
+  },
+  {
+    "share_percent": 100,
+    "edges": [
+      "60",
+      "1240"
+    ],
+    "weighted_loss": "1240",
+    "whole_contract_breach": "1",
+    "proportional_breach": 1,
+    "extra_coupon_loss": "1300"
+  }
+]

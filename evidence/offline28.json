@@ -1,0 +1,50 @@
+{
+  "reconciled_identical_cells": true,
+  "views": {
+    "view1_executive_rollup": [
+      {
+        "cube_id": "C20-JUN-RUN",
+        "origin_at": "2026-06-30T18:00:00Z",
+        "projection_date": "2026-12-31",
+        "risk_horizon": 12,
+        "balance_policy": "runoff",
+        "scenario_id": "UP_100",
+        "total_gbp": "8500"
+      },
+      {
+        "cube_id": "C20-MAR-CON",
+        "origin_at": "2026-03-31T18:00:00Z",
+        "projection_date": "2026-12-31",
+        "risk_horizon": 12,
+        "balance_policy": "constant",
+        "scenario_id": "UP_100",
+        "total_gbp": "9125"
+      },
+      {
+        "cube_id": "C20-MAR-RUN",
+        "origin_at": "2026-03-31T18:00:00Z",
+        "projection_date": "2026-12-31",
+        "risk_horizon": 12,
+        "balance_policy": "runoff",
+        "scenario_id": "UP_100",
+        "total_gbp": "7325"
+      }
+    ],
+    "view2_nim_ratio_of_sums": {
+      "uk_visible_nii_gbp": 4600000,
+      "uk_visible_assets_gbp": 120000000,
+      "nim_pct": "23/6"
+    },
+    "view3_policy_horizon_audit": {
+      "mar_runoff_gbp": "7325",
+      "mar_constant_gbp": "9125",
+      "jun_runoff_gbp": "8500",
+      "policy_delta_gbp": "1800"
+    }
+  },
+  "licensed_tableau_only_behaviours": [
+    "Server-side VizQL query cache invalidation across cluster nodes",
+    "Live SSO/Active Directory / SAML identity token enforcement on workbook export",
+    "Tableau Server/Cloud asynchronous REST finishCode latency under concurrent load"
+  ]
+}

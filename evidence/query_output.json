@@ -1,0 +1,19 @@
+{
+  "balance_policy": "maintain",
+  "base_gbp": 3400000,
+  "baseline_id": "flat",
+  "cube_id": "C2",
+  "currency": "GBP",
+  "curve_set": "zeroChange-v1",
+  "delta_gbp": 600000,
+  "entity_id": "D1",
+  "metric_id": "NII",
+  "model_id": "M2",
+  "origin_at": "2026-03-31T18:00Z",
+  "plan": "P1",
+  "projection_date": "2026-12-31",
+  "risk_horizon": 12,
+  "scenario_id": "up",
+  "scenario_set": "parallel-v1",
+  "shock_gbp": 4000000
+}

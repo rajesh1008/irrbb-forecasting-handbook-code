@@ -1,0 +1,37 @@
+{
+  "ratio_of_sums_pct": "33/10",
+  "avg_of_ratios_pct": "19/6",
+  "ratio_distortion_bp": "40/3",
+  "uk_visible_nii_gbp": 4600000,
+  "uk_visible_assets_gbp": 120000000,
+  "leaked_global_assets_gbp": 200000000,
+  "wrong_fixed_before_dim_nim_pct": "23/10",
+  "correct_context_filter_nim_pct": "23/6",
+  "sql_reconciled_nim_pct": "23/6",
+  "blueprint": {
+    "workbook_name": "IRRBB_Executive_and_Treasury_v21",
+    "order_of_operations_rule": "Extract -> Data Source -> Context -> FIXED LOD -> Dimension -> INCLUDE/EXCLUDE -> Measure",
+    "calculated_fields": [
+      {
+        "name": "Portfolio_NIM",
+        "formula": "SUM([nii_gbp]) / SUM([assets_gbp])",
+        "aggregation_rule": "NON_ADDITIVE_RECALCULATE_AT_DRILLDOWN"
+      },
+      {
+        "name": "Visible_Entity_Denominator",
+        "formula": "{FIXED [currency] : SUM([assets_gbp])}",
+        "required_filter_tier": "CONTEXT_OR_DATA_SOURCE_ENTITLEMENT"
+      },
+      {
+        "name": "Delta_NII_12M",
+        "formula": "SUM(IF [metric_id]='DELTA_NII' THEN [amount_gbp] END)",
+        "aggregation_rule": "ADDITIVE_ONLY_WITHIN_SINGLE_ORIGIN_SNAPSHOT_HORIZON_SCENARIO_POLICY"
+      }
+    ],
+    "sheets": [
+      "Executive_Summary",
+      "Desk_Drilldown",
+      "Horizon_and_Policy_Audit"
+    ]
+  }
+}

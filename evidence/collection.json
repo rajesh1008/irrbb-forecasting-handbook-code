@@ -1,0 +1,987 @@
+{
+  "full": {
+    "flat": {
+      "claim": 323000,
+      "events": [
+        {
+          "id": "RC51",
+          "gbp": 323000,
+          "value": "2026-10-05",
+          "known": "2026-10-05",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        }
+      ],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 323000,
+        "closing": 0,
+        "due_today": 323000,
+        "ids": [
+          "RC51"
+        ],
+        "status": "cleared"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 323000,
+        "closing": 0,
+        "due_today": 323000,
+        "ids": [
+          "RC51"
+        ],
+        "status": "cleared"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 323000,
+          "closing": 0,
+          "due_today": 323000,
+          "ids": [
+            "RC51"
+          ],
+          "status": "cleared"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 0,
+          "earned": 0,
+          "cash": 0,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [],
+          "status": "cleared"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 0,
+          "earned": 0,
+          "cash": 0,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [],
+          "status": "cleared"
+        }
+      ]
+    },
+    "raised": {
+      "claim": 403750,
+      "events": [
+        {
+          "id": "RC51",
+          "gbp": 403750,
+          "value": "2026-10-05",
+          "known": "2026-10-05",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        }
+      ],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 403750,
+        "closing": 0,
+        "due_today": 403750,
+        "ids": [
+          "RC51"
+        ],
+        "status": "cleared"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 403750,
+        "closing": 0,
+        "due_today": 403750,
+        "ids": [
+          "RC51"
+        ],
+        "status": "cleared"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 403750,
+          "closing": 0,
+          "due_today": 403750,
+          "ids": [
+            "RC51"
+          ],
+          "status": "cleared"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 0,
+          "earned": 0,
+          "cash": 0,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [],
+          "status": "cleared"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 0,
+          "earned": 0,
+          "cash": 0,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [],
+          "status": "cleared"
+        }
+      ]
+    }
+  },
+  "missing": {
+    "flat": {
+      "claim": 323000,
+      "events": [],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 0,
+        "closing": 323000,
+        "due_today": 323000,
+        "ids": [],
+        "status": "no match"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 0,
+        "closing": 323000,
+        "due_today": 323000,
+        "ids": [],
+        "status": "no match"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 323000,
+          "ids": [],
+          "status": "no match"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "no match"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "no match"
+        }
+      ]
+    },
+    "raised": {
+      "claim": 403750,
+      "events": [],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 0,
+        "closing": 403750,
+        "due_today": 403750,
+        "ids": [],
+        "status": "no match"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 0,
+        "closing": 403750,
+        "due_today": 403750,
+        "ids": [],
+        "status": "no match"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 403750,
+          "ids": [],
+          "status": "no match"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "no match"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "no match"
+        }
+      ]
+    }
+  },
+  "partial": {
+    "flat": {
+      "claim": 323000,
+      "events": [
+        {
+          "id": "RC51",
+          "gbp": 300000,
+          "value": "2026-10-05",
+          "known": "2026-10-05",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        },
+        {
+          "id": "RC72",
+          "gbp": 23000,
+          "value": "2026-10-07",
+          "known": "2026-10-07",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        }
+      ],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 300000,
+        "closing": 23000,
+        "due_today": 323000,
+        "ids": [
+          "RC51"
+        ],
+        "status": "partial"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 300000,
+        "closing": 23000,
+        "due_today": 323000,
+        "ids": [
+          "RC51"
+        ],
+        "status": "partial"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 300000,
+          "closing": 23000,
+          "due_today": 323000,
+          "ids": [
+            "RC51"
+          ],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 23000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 23000,
+          "due_today": 0,
+          "ids": [],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 23000,
+          "earned": 0,
+          "cash": 23000,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [
+            "RC72"
+          ],
+          "status": "cleared"
+        }
+      ]
+    },
+    "raised": {
+      "claim": 403750,
+      "events": [
+        {
+          "id": "RC51",
+          "gbp": 300000,
+          "value": "2026-10-05",
+          "known": "2026-10-05",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        },
+        {
+          "id": "RC72",
+          "gbp": 103750,
+          "value": "2026-10-07",
+          "known": "2026-10-07",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        }
+      ],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 300000,
+        "closing": 103750,
+        "due_today": 403750,
+        "ids": [
+          "RC51"
+        ],
+        "status": "partial"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 300000,
+        "closing": 103750,
+        "due_today": 403750,
+        "ids": [
+          "RC51"
+        ],
+        "status": "partial"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 300000,
+          "closing": 103750,
+          "due_today": 403750,
+          "ids": [
+            "RC51"
+          ],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 103750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 103750,
+          "due_today": 0,
+          "ids": [],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 103750,
+          "earned": 0,
+          "cash": 103750,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [
+            "RC72"
+          ],
+          "status": "cleared"
+        }
+      ]
+    }
+  },
+  "late_record": {
+    "flat": {
+      "claim": 323000,
+      "events": [
+        {
+          "id": "RC51",
+          "gbp": 300000,
+          "value": "2026-10-05",
+          "known": "2026-10-06",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        },
+        {
+          "id": "RC72",
+          "gbp": 23000,
+          "value": "2026-10-07",
+          "known": "2026-10-07",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        }
+      ],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 0,
+        "closing": 323000,
+        "due_today": 323000,
+        "ids": [],
+        "status": "no match"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 323000,
+        "earned": 0,
+        "cash": 300000,
+        "closing": 23000,
+        "due_today": 323000,
+        "ids": [
+          "RC51"
+        ],
+        "status": "partial"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 323000,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 323000,
+          "earned": 0,
+          "cash": 300000,
+          "closing": 23000,
+          "due_today": 323000,
+          "ids": [
+            "RC51"
+          ],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 23000,
+          "earned": 0,
+          "cash": 0,
+          "closing": 23000,
+          "due_today": 0,
+          "ids": [],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 23000,
+          "earned": 0,
+          "cash": 23000,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [
+            "RC72"
+          ],
+          "status": "cleared"
+        }
+      ]
+    },
+    "raised": {
+      "claim": 403750,
+      "events": [
+        {
+          "id": "RC51",
+          "gbp": 300000,
+          "value": "2026-10-05",
+          "known": "2026-10-06",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        },
+        {
+          "id": "RC72",
+          "gbp": 103750,
+          "value": "2026-10-07",
+          "known": "2026-10-07",
+          "claim": "B",
+          "kind": "interest",
+          "currency": "GBP"
+        }
+      ],
+      "original": {
+        "day": "2026-10-05",
+        "known": "2026-10-05",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 0,
+        "closing": 403750,
+        "due_today": 403750,
+        "ids": [],
+        "status": "no match"
+      },
+      "revised": {
+        "day": "2026-10-05",
+        "known": "2026-10-06",
+        "opening": 403750,
+        "earned": 0,
+        "cash": 300000,
+        "closing": 103750,
+        "due_today": 403750,
+        "ids": [
+          "RC51"
+        ],
+        "status": "partial"
+      },
+      "final": [
+        {
+          "day": "2026-10-01",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-02",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-03",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-04",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 403750,
+          "due_today": 0,
+          "ids": [],
+          "status": "pending due date"
+        },
+        {
+          "day": "2026-10-05",
+          "known": "2026-10-07",
+          "opening": 403750,
+          "earned": 0,
+          "cash": 300000,
+          "closing": 103750,
+          "due_today": 403750,
+          "ids": [
+            "RC51"
+          ],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-06",
+          "known": "2026-10-07",
+          "opening": 103750,
+          "earned": 0,
+          "cash": 0,
+          "closing": 103750,
+          "due_today": 0,
+          "ids": [],
+          "status": "partial"
+        },
+        {
+          "day": "2026-10-07",
+          "known": "2026-10-07",
+          "opening": 103750,
+          "earned": 0,
+          "cash": 103750,
+          "closing": 0,
+          "due_today": 0,
+          "ids": [
+            "RC72"
+          ],
+          "status": "cleared"
+        }
+      ]
+    }
+  },
+  "replay_hold": "unresolved receipt ID"
+}

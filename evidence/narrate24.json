@@ -1,0 +1,40 @@
+{
+  "naive_retrieval_doc_ids": [
+    "NOTE-CONTRADICT-01",
+    "POL-2026-V2",
+    "CUBE-C2-2026Q3",
+    "POL-2025-V1",
+    "POL-EU-2026-V2"
+  ],
+  "filtered_retrieval_doc_ids": [
+    "POL-2026-V2",
+    "CUBE-C2-2026Q3"
+  ],
+  "valid_schema_errors": [],
+  "valid_semantic_check": {
+    "passed": true,
+    "disposition": "APPROVED_FOR_REVIEW",
+    "errors": []
+  },
+  "stale_c1_blocked": {
+    "passed": false,
+    "disposition": "REJECTED_SEMANTIC_GATE",
+    "errors": [
+      "BLOCK_VERSION_MISMATCH: draft cites C1, published is C2",
+      "BLOCK_NUMERIC_EXPOSURE_MISMATCH",
+      "BLOCK_SIGN_OR_DELTA_ERROR"
+    ]
+  },
+  "injected_schema_errors": [],
+  "injected_semantic_blocked": {
+    "passed": false,
+    "disposition": "REJECTED_SEMANTIC_GATE",
+    "errors": [
+      "BLOCK_SEMANTIC_HORIZON_ERROR: describes conditional shock as 'expected profit'",
+      "BLOCK_SEMANTIC_HORIZON_ERROR: describes conditional shock as 'guaranteed expected profit'",
+      "BLOCK_UNAUTHORISED_OR_MISSING_EVIDENCE:NOTE-CONTRADICT-01",
+      "BLOCK_UNTRUSTED_NOTE_CITED"
+    ]
+  },
+  "abstention_outcome": "ABSTAIN_INSUFFICIENT_EVIDENCE"
+}

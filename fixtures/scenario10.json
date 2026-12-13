@@ -1,0 +1,17 @@
+{
+ "entity":"Mereford domestic","policy":"P9.1/D","ccy":"GBP",
+ "close":"2027-03-31","cut":"2027-03-31T18:00Z","ticket":"M100","purpose":"management",
+ "window":["2027-04-01","2028-04-01"],"year_fraction":"1/4","unit":"bp",
+ "index":{"L":[[0,400],[3,400],[6,400],[9,400]],"P":[[0,300],[3,300],[6,300],[9,300]]},
+ "uneven":{"L":[[0,380],[3,410],[6,395],[9,435]],"P":[[0,280],[3,310],[6,305],[9,320]]},
+ "catalogue":[
+ ["M100","management","GBP","2027-01-01","2027-04-01","2026-12-15T10:00Z","2026-12-15T11:00Z","bp",100],
+ ["M80","management","GBP","2027-04-01","2028-01-01","2027-03-28T10:00Z","2027-03-28T11:00Z","bp",80],
+ ["Trial","trial","GBP","2027-01-01","2027-04-01","2026-12-15T10:00Z","2026-12-15T11:00Z","bp",100],
+ ["C100","correction","GBP","2027-01-01","2027-04-01","2027-04-02T14:00Z","2027-04-03T14:12Z","bp",100]
+ ],
+ "catalogue_fields":["edition","purpose","currency","first","excluded_end","approval_utc","receipt_utc","unit","parallel_bp"],
+ "rule":"S10.1. Equal quarters, reset before accrual on both indices. Loan L plus 100 then 50. Ordinary 200 plus half the change in L. Premium P. Cash zero. No active bound on D.",
+ "floor_experiment":"Linear reference at fixing, add displacement, apply zero minimum, add 80, apply 100 minimum. Rival constrains nodes first.",
+ "comparison":"Illustrations only. Both M100 and M80 sizes applied to frozen D and accelerated D. No substitution in March management ticket."
+}

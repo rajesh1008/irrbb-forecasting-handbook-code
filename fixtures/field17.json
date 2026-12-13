@@ -1,0 +1,7 @@
+{
+ "id":"F17.1","unit":"GBP","payment_day":186,"reset":1,"annual_min":15000,"value_min":20000,
+ "portfolios":[["EUR","core",60,7],["EUR","other",40,1],["GBP","core",30,7],["GBP","other",10,1]],
+ "schedules":{"A":[[10,1],[10,5],[20,7]],"B":[[10,1],[5,3],[25,7]]},
+ "pence":{"2":95,"4":88,"6":82,"8":70},
+ "assessments":[[201,121],[276,121],[201,301]]
+}

@@ -1,0 +1,3 @@
+## Changed volume defence · June inspection {#stone-retest}
+
+After the Stone submission keep the revised collections. Written consent now permits the minimum delay needed for May. June inspection permits at most 90 of releases in June, even if earlier amounts are waiting. Unused sanction remains valid through July. An officer wishes to record the whole sanction as outstanding by June. Deliver the feasible schedule, reconcile authority and principal and quantify any July carry. Change one original assumption that would require revisiting the result. Do not assume that an uninspected release can be funded into existence.

@@ -1,0 +1,4 @@
+position_id,side,principal_m,rate_bp,reset_month,origination,entity_id,currency,effective,known_at,plan
+L1,loan,100,500,0,2026-01-01,D1,GBP,2026-03-31,2026-03-31T15:00Z,P1
+D1A,deposit,80,200,0,2026-02-01,D1,GBP,2026-03-31,2026-03-31T15:00Z,P1
+F1,other,20,0,0,2026-01-01,D1,GBP,2026-03-31,2026-03-31T15:00Z,P1

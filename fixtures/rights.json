@@ -1,0 +1,6 @@
+{
+ "case":"R9","unit":"GBP","sale":"2029-09-30","due":"2030-03-31",
+ "principal":80,"coupon":4,"collector":"buyer","coupon_owner":"seller",
+ "principal_owner":"buyer","basis":"total cash","accrued_extra":0,
+ "rate_bp":600,"lag_bp":600,"lag_days":0,"offer_pence":7770
+}

@@ -1,0 +1,147 @@
+{
+  "opening-idle-0": {
+    "effective": "2026-08-17",
+    "paths": [
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "323000",
+        "placement": "0",
+        "expense": "368000/3",
+        "net": "601000/3"
+      },
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "403750",
+        "placement": "0",
+        "expense": "478400/3",
+        "net": "732850/3"
+      }
+    ],
+    "delta": {
+      "principal_close": 0,
+      "returned": 0,
+      "coupon": "80750",
+      "placement": "0",
+      "expense": "36800",
+      "net": "43950"
+    }
+  },
+  "close-idle-0": {
+    "effective": "2026-08-18",
+    "paths": [
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "324000",
+        "placement": "0",
+        "expense": "368000/3",
+        "net": "604000/3"
+      },
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "405000",
+        "placement": "0",
+        "expense": "478400/3",
+        "net": "736600/3"
+      }
+    ],
+    "delta": {
+      "principal_close": 0,
+      "returned": 0,
+      "coupon": "81000",
+      "placement": "0",
+      "expense": "36800",
+      "net": "44200"
+    }
+  },
+  "opening-placed-0": {
+    "effective": "2026-08-17",
+    "paths": [
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "323000",
+        "placement": "22500",
+        "expense": "368000/3",
+        "net": "668500/3"
+      },
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "403750",
+        "placement": "29250",
+        "expense": "478400/3",
+        "net": "820600/3"
+      }
+    ],
+    "delta": {
+      "principal_close": 0,
+      "returned": 0,
+      "coupon": "80750",
+      "placement": "6750",
+      "expense": "36800",
+      "net": "50700"
+    }
+  },
+  "opening-placed-1": {
+    "effective": "2026-08-17",
+    "paths": [
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "323000",
+        "placement": "22000",
+        "expense": "368000/3",
+        "net": "667000/3"
+      },
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "403750",
+        "placement": "28600",
+        "expense": "478400/3",
+        "net": "818650/3"
+      }
+    ],
+    "delta": {
+      "principal_close": 0,
+      "returned": 0,
+      "coupon": "80750",
+      "placement": "6600",
+      "expense": "36800",
+      "net": "50550"
+    }
+  },
+  "opening-flat-0": {
+    "effective": "2026-08-17",
+    "paths": [
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "323000",
+        "placement": "22500",
+        "expense": "368000/3",
+        "net": "668500/3"
+      },
+      {
+        "principal_close": 27000000,
+        "returned": 9000000,
+        "coupon": "403750",
+        "placement": "22500",
+        "expense": "478400/3",
+        "net": "800350/3"
+      }
+    ],
+    "delta": {
+      "principal_close": 0,
+      "returned": 0,
+      "coupon": "80750",
+      "placement": "0",
+      "expense": "36800",
+      "net": "43950"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+## Earnings defence · Cedar office {#cedar-a}
+
+Allow 25 minutes. Use blank working files and a separate hand trace. The Cedar office forecasts May 2028 on 31 March. All events apply before the day earns, including weekends. Use simple interest on actual days over 365. Positive income less positive expense gives net interest. There are no repayments or fees. Both tranches are ₹36.5 million. Customer release dates are 1 and 24 May. The customer price on all outstanding money moves from eight to nine per cent on 16 May. The two funding draws start on 1 and 21 May. Both cost five per cent until 10 May inclusive and six per cent thereafter. Idle proceeds earn two per cent until release.
+
+Rebuild the daily products and the whole month by intervals. Reconcile gross income, costs and net, then reconcile closing principal and the number of days spent in cash. Compare an earlier plan that paid both the second advance and its funding on 21 May. Explain which dates need independent authority and whether a delayed interest receipt changes the answer under terms with no capitalisation. Keep the original inputs with the result.

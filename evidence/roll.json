@@ -1,0 +1,112 @@
+{
+  "before": {
+    "factor": "99/106",
+    "loan": "10925/106",
+    "cash": 0,
+    "claim": 0,
+    "wealth": "10925/106"
+  },
+  "paid": {
+    "factor": "99/106",
+    "loan": "10395/106",
+    "cash": 5,
+    "claim": 0,
+    "wealth": "10925/106"
+  },
+  "deferred": {
+    "factor": "99/106",
+    "loan": "10395/106",
+    "cash": 0,
+    "claim": "9125/1834",
+    "wealth": "5007920/48601"
+  },
+  "new": {
+    "factor": "50/53",
+    "loan": "5250/53",
+    "cash": 5,
+    "claim": 0,
+    "wealth": "5515/53"
+  },
+  "stale": "4950/53",
+  "opening": "109250/1113",
+  "split": [
+    {
+      "open": 100,
+      "repay": 40,
+      "interest": "5",
+      "total": "45",
+      "close": 60
+    },
+    {
+      "open": 60,
+      "repay": 60,
+      "interest": "3",
+      "total": "63",
+      "close": 0
+    }
+  ],
+  "split_price": "36690/371",
+  "rejected": {
+    "duplicate": "receipt mismatch",
+    "missing": "receipt mismatch"
+  },
+  "pairs": {
+    "0/0": {
+      "base": {
+        "cash": "43",
+        "asset": "3150/53",
+        "debt": "-5100/53",
+        "placement": "0",
+        "net": "-1950/53",
+        "wealth": "329/53"
+      },
+      "higher": {
+        "cash": "43",
+        "asset": "6300/107",
+        "debt": "-10200/107",
+        "placement": "0",
+        "net": "-3900/107",
+        "wealth": "701/107"
+      },
+      "delta": "1950/5671"
+    },
+    "40/0": {
+      "base": {
+        "cash": "3",
+        "asset": "3150/53",
+        "debt": "-3060/53",
+        "placement": "0",
+        "net": "90/53",
+        "wealth": "249/53"
+      },
+      "higher": {
+        "cash": "3",
+        "asset": "6300/107",
+        "debt": "-6120/107",
+        "placement": "0",
+        "net": "180/107",
+        "wealth": "501/107"
+      },
+      "delta": "-90/5671"
+    },
+    "0/40": {
+      "base": {
+        "cash": "3",
+        "asset": "3150/53",
+        "debt": "-5100/53",
+        "placement": "40",
+        "net": "170/53",
+        "wealth": "329/53"
+      },
+      "higher": {
+        "cash": "3",
+        "asset": "6300/107",
+        "debt": "-10200/107",
+        "placement": "4240/107",
+        "net": "340/107",
+        "wealth": "661/107"
+      },
+      "delta": "-170/5671"
+    }
+  }
+}

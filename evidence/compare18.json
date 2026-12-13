@@ -1,0 +1,781 @@
+{
+  "fixture_id": "C18.1",
+  "regimes": {
+    "runoff_internal": {
+      "before_days": 185,
+      "after_days": 180,
+      "surviving_balance": 2190000,
+      "replacement_amount": 0,
+      "growth_amount": 0,
+      "closing_assets": 2190000,
+      "base_y1": "117200",
+      "shock_y1": "124525",
+      "dnii_y1": "7325",
+      "seg1_dnii": "4625",
+      "seg2_surv_dnii": "2700",
+      "seg2_rep_dnii": "0",
+      "seg2_gr_dnii": "0",
+      "base_y2": "87600",
+      "shock_y2": "93075",
+      "dnii_y2": "5475",
+      "pv_base": "193104",
+      "pv_shock": "808265/4",
+      "dev": "35849/4"
+    },
+    "constant_retail": {
+      "before_days": 185,
+      "after_days": 180,
+      "surviving_balance": 2190000,
+      "replacement_amount": 1460000,
+      "growth_amount": 0,
+      "closing_assets": 3650000,
+      "base_y1": "146000",
+      "shock_y1": "155125",
+      "dnii_y1": "9125",
+      "seg1_dnii": "4625",
+      "seg2_surv_dnii": "2700",
+      "seg2_rep_dnii": "1800",
+      "seg2_gr_dnii": "0",
+      "base_y2": "146000",
+      "shock_y2": "155125",
+      "dnii_y2": "9125",
+      "pv_base": "274480",
+      "pv_shock": "1147925/4",
+      "dev": "50005/4"
+    },
+    "constant_wholesale_fixed": {
+      "before_days": 185,
+      "after_days": 180,
+      "surviving_balance": 2190000,
+      "replacement_amount": 1460000,
+      "growth_amount": 0,
+      "closing_assets": 3650000,
+      "base_y1": "131600",
+      "shock_y1": "131725",
+      "dnii_y1": "125",
+      "seg1_dnii": "4625",
+      "seg2_surv_dnii": "2700",
+      "seg2_rep_dnii": "-7200",
+      "seg2_gr_dnii": "0",
+      "base_y2": "116800",
+      "shock_y2": "107675",
+      "dnii_y2": "-9125",
+      "pv_base": "233792",
+      "pv_shock": "888185/4",
+      "dev": "-46983/4"
+    },
+    "management_plan_growth": {
+      "before_days": 185,
+      "after_days": 180,
+      "surviving_balance": 2190000,
+      "replacement_amount": 1460000,
+      "growth_amount": 730000,
+      "closing_assets": 4380000,
+      "base_y1": "154100",
+      "shock_y1": "166825",
+      "dnii_y1": "12725",
+      "seg1_dnii": "4625",
+      "seg2_surv_dnii": "2700",
+      "seg2_rep_dnii": "1800",
+      "seg2_gr_dnii": "3600",
+      "base_y2": "162425",
+      "shock_y2": "178850",
+      "dnii_y2": "16425",
+      "pv_base": "297367",
+      "pv_shock": "1277795/4",
+      "dev": "88327/4"
+    }
+  },
+  "gates": {
+    "internal_vs_eu": {
+      "purpose": "decision_comparison",
+      "controlled_rerun": false,
+      "disposition": "BLOCK_INCOMPATIBLE_BASIS",
+      "legal_reporting_permitted": false,
+      "headline_equality_trap": false,
+      "blocked_fields": [
+        "currency",
+        "discounting",
+        "earnings_horizon",
+        "effective_version",
+        "jurisdiction",
+        "legal_entity",
+        "measurement_date",
+        "population",
+        "replacement",
+        "shock_paths",
+        "sign",
+        "units"
+      ],
+      "missing_fields": [],
+      "stale_or_non_effective": [],
+      "mismatches": [
+        {
+          "field": "legal_entity",
+          "run_a": "Field End Building Society (synthetic domestic UK retail entity)",
+          "run_b": "EU CRD credit institution (individual and consolidated per CRD Art 98(5))",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'legal_entity': 'Field End Building Society (synthetic domestic UK retail entity)' vs 'EU CRD credit institution (individual and consolidated per CRD Art 98(5))'.",
+          "evidence_required": "Signed entity perimeter certificate confirming identical legal entity or explicit consolidation rules."
+        },
+        {
+          "field": "jurisdiction",
+          "run_a": "United Kingdom (synthetic internal committee policy \u2014 NOT a regulatory return)",
+          "run_b": "European Union (directly applicable Delegated Regulation)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'jurisdiction': 'United Kingdom (synthetic internal committee policy \u2014 NOT a regulatory return)' vs 'European Union (directly applicable Delegated Regulation)'.",
+          "evidence_required": "Legal/regulatory scope opinion establishing which statutory regime governs each entity."
+        },
+        {
+          "field": "population",
+          "run_a": "Projected mortgage and retail savings book (3,650,000 opening)",
+          "run_b": "Non-trading book activities under Directive 2013/36/EU",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'population': 'Projected mortgage and retail savings book (3,650,000 opening)' vs 'Non-trading book activities under Directive 2013/36/EU'.",
+          "evidence_required": "Reconciled product population manifest proving identical included and excluded balances."
+        },
+        {
+          "field": "currency",
+          "run_a": "GBP",
+          "run_b": "Each currency representing >=5% of non-trading book assets or liabilities",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'currency': 'GBP' vs 'Each currency representing >=5% of non-trading book assets or liabilities'.",
+          "evidence_required": "Currency-specific reporting confirmation or Board-approved FX translation instruction."
+        },
+        {
+          "field": "vintage",
+          "run_a": "F17.1 management pricing pack",
+          "run_b": "Commission Delegated Regulation (EU) 2024/856 & EBA/GL/2022/14",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'vintage': 'F17.1 management pricing pack' vs 'Commission Delegated Regulation (EU) 2024/856 & EBA/GL/2022/14'.",
+          "evidence_required": "Immutable run vintage receipt matching approved methodology and calibration edition."
+        },
+        {
+          "field": "measurement_date",
+          "run_a": "Day 1 opening of forecast year (1 April 2026)",
+          "run_b": "Quarterly supervisory reporting reference date",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'measurement_date': 'Day 1 opening of forecast year (1 April 2026)' vs 'Quarterly supervisory reporting reference date'.",
+          "evidence_required": "Matched valuation/as-of date confirmation with identical close cutoff."
+        },
+        {
+          "field": "earnings_horizon",
+          "run_a": "365 days (Year 1) plus 2-year discounted value check",
+          "run_b": "1-year (12-month) horizon for NII Supervisory Outlier Test (Art 4)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'earnings_horizon': '365 days (Year 1) plus 2-year discounted value check' vs '1-year (12-month) horizon for NII Supervisory Outlier Test (Art 4)'.",
+          "evidence_required": "Explicit horizon mapping confirming identical accrual start and end dates."
+        },
+        {
+          "field": "shock_paths",
+          "run_a": "Immediate +100 bp mortgage reset; +75 bp savings offer",
+          "run_b": "6 scenarios for EVE SOT (15% Tier 1); 2 parallel shocks (+/-200 bp EUR) for NII SOT (5% Tier 1, Art 5)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'shock_paths': 'Immediate +100 bp mortgage reset; +75 bp savings offer' vs '6 scenarios for EVE SOT (15% Tier 1); 2 parallel shocks (+/-200 bp EUR) for NII SOT (5% Tier 1, Art 5)'.",
+          "evidence_required": "Approved scenario specification aligning shock magnitudes, curve shapes and floor rules."
+        },
+        {
+          "field": "behavioural_assumptions",
+          "run_a": "Deterministic day-186 internal mortgage repayment of 1,460,000 funded from own savings",
+          "run_b": "EBA/GL/2022/14 paras 110\u2013111: 5-year weighted-average NMD repricing cap per currency (core + non-core); EBA/REP/2026/02 heatmap is supervisory analysis",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'behavioural_assumptions': 'Deterministic day-186 internal mortgage repayment of 1,460,000 funded from own savings' vs 'EBA/GL/2022/14 paras 110\u2013111: 5-year weighted-average NMD repricing cap per currency (core + non-core); EBA/REP/2026/02 heatmap is supervisory analysis'.",
+          "evidence_required": "Validated behavioural parameter card (NMD repricing, prepayment and redemption rules)."
+        },
+        {
+          "field": "margins",
+          "run_a": "Full contractual coupons (6% mortgages, 2% savings) included",
+          "run_b": "Commercial margins and spread components INCLUDED in NII SOT (Art 4(4))",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'margins': 'Full contractual coupons (6% mortgages, 2% savings) included' vs 'Commercial margins and spread components INCLUDED in NII SOT (Art 4(4))'.",
+          "evidence_required": "Margin treatment memo confirming consistent inclusion or exclusion of commercial spreads."
+        },
+        {
+          "field": "replacement",
+          "run_a": "Internal run-off (no replacement of extinguished 1,460,000)",
+          "run_b": "Constant balance sheet (like-for-like volume/tenor replacement) for NII SOT; run-off for EVE SOT",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'replacement': 'Internal run-off (no replacement of extinguished 1,460,000)' vs 'Constant balance sheet (like-for-like volume/tenor replacement) for NII SOT; run-off for EVE SOT'.",
+          "evidence_required": "Balance-sheet policy mandate specifying run-off, constant-balance or management-plan rules."
+        },
+        {
+          "field": "discounting",
+          "run_a": "Stipulated 2-year factors (base 0.96/0.92; shocked 0.95/0.90)",
+          "run_b": "Risk-free curve for EVE SOT; undiscounted periodic accrual for NII SOT",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'discounting': 'Stipulated 2-year factors (base 0.96/0.92; shocked 0.95/0.90)' vs 'Risk-free curve for EVE SOT; undiscounted periodic accrual for NII SOT'.",
+          "evidence_required": "Discount curve specification confirming consistent risk-free vs spread-adjusted discounting."
+        },
+        {
+          "field": "sign",
+          "run_a": "Positive value denotes earnings gain or economic-value increase for the bank",
+          "run_b": "Large decline >15% Tier 1 (EVE) or >5% Tier 1 (NII)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'sign': 'Positive value denotes earnings gain or economic-value increase for the bank' vs 'Large decline >15% Tier 1 (EVE) or >5% Tier 1 (NII)'.",
+          "evidence_required": "Signed metric sign convention register distinguishing bank gain/loss from customer perspective."
+        },
+        {
+          "field": "units",
+          "run_a": "Exact GBP",
+          "run_b": "EUR (or reporting currency) and % of Tier 1 capital",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'units': 'Exact GBP' vs 'EUR (or reporting currency) and % of Tier 1 capital'.",
+          "evidence_required": "Unit conversion and rounding specification (exact currency units vs % of Tier 1 capital)."
+        },
+        {
+          "field": "authority",
+          "run_a": "Field End ALCO Chair & Pricing Committee",
+          "run_b": "European Commission / EBA / Competent Authority under CRD",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'authority': 'Field End ALCO Chair & Pricing Committee' vs 'European Commission / EBA / Competent Authority under CRD'.",
+          "evidence_required": "Named governance owner confirming internal decision vs statutory supervisory submission."
+        },
+        {
+          "field": "effective_version",
+          "run_a": "Internal policy F17.1 (synthetic)",
+          "run_b": "Adopted 1 Dec 2023; published OJ 24 Apr 2024; in force 14 May 2024; EBA/GL/2022/14 from 30 Jun / 31 Dec 2023",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'effective_version': 'Internal policy F17.1 (synthetic)' vs 'Adopted 1 Dec 2023; published OJ 24 Apr 2024; in force 14 May 2024; EBA/GL/2022/14 from 30 Jun / 31 Dec 2023'.",
+          "evidence_required": "Primary legal/standards status verification separating effective law from consultations."
+        }
+      ],
+      "conflict_error": null,
+      "original_runs_preserved": {
+        "run_a": {
+          "status": "INTERNAL_MANAGEMENT_POLICY",
+          "legal_entity": "Field End Building Society (synthetic domestic UK retail entity)",
+          "jurisdiction": "United Kingdom (synthetic internal committee policy \u2014 NOT a regulatory return)",
+          "population": "Projected mortgage and retail savings book (3,650,000 opening)",
+          "currency": "GBP",
+          "vintage": "F17.1 management pricing pack",
+          "measurement_date": "Day 1 opening of forecast year (1 April 2026)",
+          "earnings_horizon": "365 days (Year 1) plus 2-year discounted value check",
+          "shock_paths": "Immediate +100 bp mortgage reset; +75 bp savings offer",
+          "behavioural_assumptions": "Deterministic day-186 internal mortgage repayment of 1,460,000 funded from own savings",
+          "margins": "Full contractual coupons (6% mortgages, 2% savings) included",
+          "replacement": "Internal run-off (no replacement of extinguished 1,460,000)",
+          "discounting": "Stipulated 2-year factors (base 0.96/0.92; shocked 0.95/0.90)",
+          "sign": "Positive value denotes earnings gain or economic-value increase for the bank",
+          "units": "Exact GBP",
+          "authority": "Field End ALCO Chair & Pricing Committee",
+          "effective_version": "Internal policy F17.1 (synthetic)"
+        },
+        "run_b": {
+          "status": "EFFECTIVE_BINDING_EU_REGULATION",
+          "legal_entity": "EU CRD credit institution (individual and consolidated per CRD Art 98(5))",
+          "jurisdiction": "European Union (directly applicable Delegated Regulation)",
+          "population": "Non-trading book activities under Directive 2013/36/EU",
+          "currency": "Each currency representing >=5% of non-trading book assets or liabilities",
+          "vintage": "Commission Delegated Regulation (EU) 2024/856 & EBA/GL/2022/14",
+          "measurement_date": "Quarterly supervisory reporting reference date",
+          "earnings_horizon": "1-year (12-month) horizon for NII Supervisory Outlier Test (Art 4)",
+          "shock_paths": "6 scenarios for EVE SOT (15% Tier 1); 2 parallel shocks (+/-200 bp EUR) for NII SOT (5% Tier 1, Art 5)",
+          "behavioural_assumptions": "EBA/GL/2022/14 paras 110\u2013111: 5-year weighted-average NMD repricing cap per currency (core + non-core); EBA/REP/2026/02 heatmap is supervisory analysis",
+          "margins": "Commercial margins and spread components INCLUDED in NII SOT (Art 4(4))",
+          "replacement": "Constant balance sheet (like-for-like volume/tenor replacement) for NII SOT; run-off for EVE SOT",
+          "discounting": "Risk-free curve for EVE SOT; undiscounted periodic accrual for NII SOT",
+          "sign": "Large decline >15% Tier 1 (EVE) or >5% Tier 1 (NII)",
+          "units": "EUR (or reporting currency) and % of Tier 1 capital",
+          "authority": "European Commission / EBA / Competent Authority under CRD",
+          "effective_version": "Adopted 1 Dec 2023; published OJ 24 Apr 2024; in force 14 May 2024; EBA/GL/2022/14 from 30 Jun / 31 Dec 2023"
+        }
+      }
+    },
+    "basel_effective_vs_consultation": {
+      "purpose": "regulatory_reporting",
+      "controlled_rerun": false,
+      "disposition": "HOLD_NON_EFFECTIVE_OR_STALE",
+      "legal_reporting_permitted": false,
+      "headline_equality_trap": false,
+      "blocked_fields": [
+        "currency",
+        "discounting",
+        "earnings_horizon",
+        "effective_version",
+        "jurisdiction",
+        "legal_entity",
+        "measurement_date",
+        "population",
+        "replacement",
+        "shock_paths",
+        "sign",
+        "units"
+      ],
+      "missing_fields": [],
+      "stale_or_non_effective": [
+        {
+          "run": "run_b",
+          "field": "effective_version",
+          "reason": "Consultative draft is not an effective legal or supervisory requirement.",
+          "evidence_required": "Primary legal/standards status verification separating effective law from consultations."
+        }
+      ],
+      "mismatches": [
+        {
+          "field": "legal_entity",
+          "run_a": "Internationally active banking group (consolidated)",
+          "run_b": "Internationally active banking group (proposed scope)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'legal_entity': 'Internationally active banking group (consolidated)' vs 'Internationally active banking group (proposed scope)'.",
+          "evidence_required": "Signed entity perimeter certificate confirming identical legal entity or explicit consolidation rules."
+        },
+        {
+          "field": "jurisdiction",
+          "run_a": "International (BCBS \u2014 requires national transposition)",
+          "run_b": "International (BCBS consultative document \u2014 NOT binding law)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'jurisdiction': 'International (BCBS \u2014 requires national transposition)' vs 'International (BCBS consultative document \u2014 NOT binding law)'.",
+          "evidence_required": "Legal/regulatory scope opinion establishing which statutory regime governs each entity."
+        },
+        {
+          "field": "population",
+          "run_a": "All banking-book rate-sensitive assets, liabilities and off-balance-sheet items",
+          "run_b": "Banking book including embedded gains/losses in amortised-cost securities and earnings indicators",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'population': 'All banking-book rate-sensitive assets, liabilities and off-balance-sheet items' vs 'Banking book including embedded gains/losses in amortised-cost securities and earnings indicators'.",
+          "evidence_required": "Reconciled product population manifest proving identical included and excluded balances."
+        },
+        {
+          "field": "currency",
+          "run_a": "Material currencies (>=5% of banking book assets or liabilities) separately",
+          "run_b": "Material currencies with enhanced cross-bank supervisory information",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'currency': 'Material currencies (>=5% of banking book assets or liabilities) separately' vs 'Material currencies with enhanced cross-bank supervisory information'.",
+          "evidence_required": "Currency-specific reporting confirmation or Board-approved FX translation instruction."
+        },
+        {
+          "field": "vintage",
+          "run_a": "BCBS July 2024 shock recalibration (d578 / SRP31 & SRP98)",
+          "run_b": "BCBS Consultative Document \u2014 Additional Pillar 2 guidance on IRRBB (9 November 2026)",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'vintage': 'BCBS July 2024 shock recalibration (d578 / SRP31 & SRP98)' vs 'BCBS Consultative Document \u2014 Additional Pillar 2 guidance on IRRBB (9 November 2026)'.",
+          "evidence_required": "Immutable run vintage receipt matching approved methodology and calibration edition."
+        },
+        {
+          "field": "measurement_date",
+          "run_a": "Reporting reference date (quarter-end or year-end)",
+          "run_b": "Proposed periodic supervisory monitoring reference dates",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'measurement_date': 'Reporting reference date (quarter-end or year-end)' vs 'Proposed periodic supervisory monitoring reference dates'.",
+          "evidence_required": "Matched valuation/as-of date confirmation with identical close cutoff."
+        },
+        {
+          "field": "earnings_horizon",
+          "run_a": "12 months typical (1\u20133 years in SRP98 internal guidance)",
+          "run_b": "Short- and medium-term earnings indicators (proposed)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'earnings_horizon': '12 months typical (1\u20133 years in SRP98 internal guidance)' vs 'Short- and medium-term earnings indicators (proposed)'.",
+          "evidence_required": "Explicit horizon mapping confirming identical accrual start and end dates."
+        },
+        {
+          "field": "shock_paths",
+          "run_a": "Six standardised scenarios; GBP +275/425/250 bp, EUR +225/350/200 bp, INR +325/475/225 bp",
+          "run_b": "Multi-scenario non-parallel shocks and combined stress analysis (proposed)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'shock_paths': 'Six standardised scenarios; GBP +275/425/250 bp, EUR +225/350/200 bp, INR +325/475/225 bp' vs 'Multi-scenario non-parallel shocks and combined stress analysis (proposed)'.",
+          "evidence_required": "Approved scenario specification aligning shock magnitudes, curve shapes and floor rules."
+        },
+        {
+          "field": "behavioural_assumptions",
+          "run_a": "Conditional prepayment, early redemption and NMD core/non-core with 5-year max average core NMD cap",
+          "run_b": "Heightened model risk governance, backtesting and validation of NMDs, prepayments and vendor data",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'behavioural_assumptions': 'Conditional prepayment, early redemption and NMD core/non-core with 5-year max average core NMD cap' vs 'Heightened model risk governance, backtesting and validation of NMDs, prepayments and vendor data'.",
+          "evidence_required": "Validated behavioural parameter card (NMD repricing, prepayment and redemption rules)."
+        },
+        {
+          "field": "margins",
+          "run_a": "Commercial margins included or excluded consistently across cash flows and discount curve (SRP31.94)",
+          "run_b": "Explicit treatment of embedded securities gains/losses alongside earnings indicators",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'margins': 'Commercial margins included or excluded consistently across cash flows and discount curve (SRP31.94)' vs 'Explicit treatment of embedded securities gains/losses alongside earnings indicators'.",
+          "evidence_required": "Margin treatment memo confirming consistent inclusion or exclusion of commercial spreads."
+        },
+        {
+          "field": "replacement",
+          "run_a": "Run-off for EVE; constant or dynamic per internal earnings guidance (SRP98.52\u201355)",
+          "run_b": "Proposed alignment of internal planning and supervisory information",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'replacement': 'Run-off for EVE; constant or dynamic per internal earnings guidance (SRP98.52\u201355)' vs 'Proposed alignment of internal planning and supervisory information'.",
+          "evidence_required": "Balance-sheet policy mandate specifying run-off, constant-balance or management-plan rules."
+        },
+        {
+          "field": "discounting",
+          "run_a": "Risk-free zero curve (or risk-free plus spread if commercial margins included) for EVE; undiscounted for NII",
+          "run_b": "Consistent with SRP31/SRP98; replaces SRP98 application guidance if finalised",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'discounting': 'Risk-free zero curve (or risk-free plus spread if commercial margins included) for EVE; undiscounted for NII' vs 'Consistent with SRP31/SRP98; replaces SRP98 application guidance if finalised'.",
+          "evidence_required": "Discount curve specification confirming consistent risk-free vs spread-adjusted discounting."
+        },
+        {
+          "field": "sign",
+          "run_a": "Negative value denotes decline in EVE or NII; outlier threshold 15% of Tier 1 capital for EVE",
+          "run_b": "Proposed standardised supervisory information sign convention",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'sign': 'Negative value denotes decline in EVE or NII; outlier threshold 15% of Tier 1 capital for EVE' vs 'Proposed standardised supervisory information sign convention'.",
+          "evidence_required": "Signed metric sign convention register distinguishing bank gain/loss from customer perspective."
+        },
+        {
+          "field": "units",
+          "run_a": "Reporting currency millions and % of Tier 1 capital",
+          "run_b": "Reporting currency millions and capital ratios (proposed)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'units': 'Reporting currency millions and % of Tier 1 capital' vs 'Reporting currency millions and capital ratios (proposed)'.",
+          "evidence_required": "Unit conversion and rounding specification (exact currency units vs % of Tier 1 capital)."
+        },
+        {
+          "field": "authority",
+          "run_a": "Basel Committee on Banking Supervision (non-binding until nationally enacted)",
+          "run_b": "BCBS consultation \u2014 comments open until 9 February 2027; NOT effective requirement",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'authority': 'Basel Committee on Banking Supervision (non-binding until nationally enacted)' vs 'BCBS consultation \u2014 comments open until 9 February 2027; NOT effective requirement'.",
+          "evidence_required": "Named governance owner confirming internal decision vs statutory supervisory submission."
+        },
+        {
+          "field": "effective_version",
+          "run_a": "Published 16 July 2024; effective 1 January 2026",
+          "run_b": "Consultative draft 9 November 2026 (comment deadline 9 February 2027)",
+          "severity": "BLOCK",
+          "reason": "Mismatch on 'effective_version': 'Published 16 July 2024; effective 1 January 2026' vs 'Consultative draft 9 November 2026 (comment deadline 9 February 2027)'.",
+          "evidence_required": "Primary legal/standards status verification separating effective law from consultations."
+        }
+      ],
+      "conflict_error": null,
+      "original_runs_preserved": {
+        "run_a": {
+          "status": "EFFECTIVE_INTERNATIONAL_STANDARD",
+          "legal_entity": "Internationally active banking group (consolidated)",
+          "jurisdiction": "International (BCBS \u2014 requires national transposition)",
+          "population": "All banking-book rate-sensitive assets, liabilities and off-balance-sheet items",
+          "currency": "Material currencies (>=5% of banking book assets or liabilities) separately",
+          "vintage": "BCBS July 2024 shock recalibration (d578 / SRP31 & SRP98)",
+          "measurement_date": "Reporting reference date (quarter-end or year-end)",
+          "earnings_horizon": "12 months typical (1\u20133 years in SRP98 internal guidance)",
+          "shock_paths": "Six standardised scenarios; GBP +275/425/250 bp, EUR +225/350/200 bp, INR +325/475/225 bp",
+          "behavioural_assumptions": "Conditional prepayment, early redemption and NMD core/non-core with 5-year max average core NMD cap",
+          "margins": "Commercial margins included or excluded consistently across cash flows and discount curve (SRP31.94)",
+          "replacement": "Run-off for EVE; constant or dynamic per internal earnings guidance (SRP98.52\u201355)",
+          "discounting": "Risk-free zero curve (or risk-free plus spread if commercial margins included) for EVE; undiscounted for NII",
+          "sign": "Negative value denotes decline in EVE or NII; outlier threshold 15% of Tier 1 capital for EVE",
+          "units": "Reporting currency millions and % of Tier 1 capital",
+          "authority": "Basel Committee on Banking Supervision (non-binding until nationally enacted)",
+          "effective_version": "Published 16 July 2024; effective 1 January 2026"
+        },
+        "run_b": {
+          "status": "CONSULTATION_NOT_EFFECTIVE",
+          "legal_entity": "Internationally active banking group (proposed scope)",
+          "jurisdiction": "International (BCBS consultative document \u2014 NOT binding law)",
+          "population": "Banking book including embedded gains/losses in amortised-cost securities and earnings indicators",
+          "currency": "Material currencies with enhanced cross-bank supervisory information",
+          "vintage": "BCBS Consultative Document \u2014 Additional Pillar 2 guidance on IRRBB (9 November 2026)",
+          "measurement_date": "Proposed periodic supervisory monitoring reference dates",
+          "earnings_horizon": "Short- and medium-term earnings indicators (proposed)",
+          "shock_paths": "Multi-scenario non-parallel shocks and combined stress analysis (proposed)",
+          "behavioural_assumptions": "Heightened model risk governance, backtesting and validation of NMDs, prepayments and vendor data",
+          "margins": "Explicit treatment of embedded securities gains/losses alongside earnings indicators",
+          "replacement": "Proposed alignment of internal planning and supervisory information",
+          "discounting": "Consistent with SRP31/SRP98; replaces SRP98 application guidance if finalised",
+          "sign": "Proposed standardised supervisory information sign convention",
+          "units": "Reporting currency millions and capital ratios (proposed)",
+          "authority": "BCBS consultation \u2014 comments open until 9 February 2027; NOT effective requirement",
+          "effective_version": "Consultative draft 9 November 2026 (comment deadline 9 February 2027)"
+        }
+      }
+    },
+    "controlled_harmonised_rerun": {
+      "purpose": "harmonised_experiment",
+      "controlled_rerun": true,
+      "disposition": "ALLOW_HARMONISED_EXPERIMENT_ONLY",
+      "legal_reporting_permitted": false,
+      "headline_equality_trap": false,
+      "blocked_fields": [],
+      "missing_fields": [],
+      "stale_or_non_effective": [],
+      "mismatches": [
+        {
+          "field": "vintage",
+          "run_a": "F17.1 management pricing pack",
+          "run_b": "F17.1-harmonised-rerun",
+          "severity": "HOLD",
+          "reason": "Mismatch on 'vintage': 'F17.1 management pricing pack' vs 'F17.1-harmonised-rerun'.",
+          "evidence_required": "Immutable run vintage receipt matching approved methodology and calibration edition."
+        }
+      ],
+      "conflict_error": null,
+      "original_runs_preserved": {
+        "run_a": {
+          "status": "INTERNAL_MANAGEMENT_POLICY",
+          "legal_entity": "Field End Building Society (synthetic domestic UK retail entity)",
+          "jurisdiction": "United Kingdom (synthetic internal committee policy \u2014 NOT a regulatory return)",
+          "population": "Projected mortgage and retail savings book (3,650,000 opening)",
+          "currency": "GBP",
+          "vintage": "F17.1 management pricing pack",
+          "measurement_date": "Day 1 opening of forecast year (1 April 2026)",
+          "earnings_horizon": "365 days (Year 1) plus 2-year discounted value check",
+          "shock_paths": "Immediate +100 bp mortgage reset; +75 bp savings offer",
+          "behavioural_assumptions": "Deterministic day-186 internal mortgage repayment of 1,460,000 funded from own savings",
+          "margins": "Full contractual coupons (6% mortgages, 2% savings) included",
+          "replacement": "Constant balance sheet (like-for-like)",
+          "discounting": "Stipulated 2-year factors (base 0.96/0.92; shocked 0.95/0.90)",
+          "sign": "Positive value denotes earnings gain or economic-value increase for the bank",
+          "units": "Exact GBP",
+          "authority": "Field End ALCO Chair & Pricing Committee",
+          "effective_version": "Internal policy F17.1 (synthetic)"
+        },
+        "run_b": {
+          "status": "INTERNAL_MANAGEMENT_POLICY",
+          "legal_entity": "Field End Building Society (synthetic domestic UK retail entity)",
+          "jurisdiction": "United Kingdom (synthetic internal committee policy \u2014 NOT a regulatory return)",
+          "population": "Projected mortgage and retail savings book (3,650,000 opening)",
+          "currency": "GBP",
+          "vintage": "F17.1-harmonised-rerun",
+          "measurement_date": "Day 1 opening of forecast year (1 April 2026)",
+          "earnings_horizon": "365 days (Year 1) plus 2-year discounted value check",
+          "shock_paths": "Immediate +100 bp mortgage reset; +75 bp savings offer",
+          "behavioural_assumptions": "Deterministic day-186 internal mortgage repayment of 1,460,000 funded from own savings",
+          "margins": "Full contractual coupons (6% mortgages, 2% savings) included",
+          "replacement": "Constant balance sheet (like-for-like)",
+          "discounting": "Stipulated 2-year factors (base 0.96/0.92; shocked 0.95/0.90)",
+          "sign": "Positive value denotes earnings gain or economic-value increase for the bank",
+          "units": "Exact GBP",
+          "authority": "Field End ALCO Chair & Pricing Committee",
+          "effective_version": "Internal policy F17.1 (synthetic)"
+        }
+      }
+    }
+  },
+  "eba_nmd_cap": {
+    "eu_sub_eur_compliant": {
+      "currency": "EUR",
+      "total_balance": 100000000,
+      "cap_years": "5",
+      "aggregate_weighted_average_years": "23/5",
+      "individual_clipped_average_years": "17/5",
+      "distortion_years": "6/5",
+      "within_eba_aggregate_cap": true,
+      "supervisory_action": "COMPLIANT_NO_CLIPPING_REQUIRED"
+    },
+    "uk_parent_gbp_breach": {
+      "currency": "GBP",
+      "total_balance": 100000000,
+      "cap_years": "5",
+      "aggregate_weighted_average_years": "26/5",
+      "individual_clipped_average_years": "19/5",
+      "distortion_years": "7/5",
+      "within_eba_aggregate_cap": false,
+      "supervisory_action": "EXCEEDS_5Y_CAP_REQUIRES_RECALIBRATION_OR_EBA_DEVIATION_JUSTIFICATION_AND_PILLAR3_DISCLOSURE"
+    }
+  },
+  "inr_repricing": {
+    "currency": "INR",
+    "shock_bp": 250,
+    "total_assets": "1000",
+    "total_liabilities": "920",
+    "equity_residual": "80",
+    "tga_rows": [
+      {
+        "bucket": "1d_28d",
+        "rsa": "0",
+        "rsl": "180",
+        "gap": "-180",
+        "cumulative_gap": "-180"
+      },
+      {
+        "bucket": "29d_3m",
+        "rsa": "700",
+        "rsl": "0",
+        "gap": "700",
+        "cumulative_gap": "520"
+      },
+      {
+        "bucket": "3m_6m",
+        "rsa": "0",
+        "rsl": "200",
+        "gap": "-200",
+        "cumulative_gap": "320"
+      },
+      {
+        "bucket": "6m_1y",
+        "rsa": "0",
+        "rsl": "0",
+        "gap": "0",
+        "cumulative_gap": "320"
+      },
+      {
+        "bucket": "1y_3y",
+        "rsa": "200",
+        "rsl": "120",
+        "gap": "80",
+        "cumulative_gap": "400"
+      },
+      {
+        "bucket": "3y_5y",
+        "rsa": "100",
+        "rsl": "420",
+        "gap": "-320",
+        "cumulative_gap": "80"
+      }
+    ],
+    "tga_1y_cumulative_gap": "320",
+    "ear_1y_repricing_basis": "2533/365",
+    "ear_1y_wrong_maturity_only_basis": "-5009/730",
+    "ear_misclassification_error": "2015/146",
+    "asset_mod_duration": "863/1000",
+    "liability_mod_duration": "2229/1150",
+    "leverage_ratio": "23/25",
+    "duration_gap": "-4601/5000",
+    "delta_mve": "4601/200",
+    "delta_mve_pct_capital_funds": "4601/220",
+    "management_plan_incremental_nii": "12/5",
+    "statutory_vs_plan_rule": "Do not blend management_plan_incremental_nii into static RBI ALM TGA/DGA returns."
+  },
+  "cross_border_group": {
+    "fx_gbp_per_eur": "17/20",
+    "naive_unharmonised_sum_gbp": "-330000",
+    "harmonised_basel_dnii_gbp": "1578750",
+    "harmonised_basel_deve_gbp": "-9097500",
+    "unharmonised_distortion_gbp": "1908750",
+    "eu_standalone_nii_sot_pct_t1": "-9/2",
+    "eu_standalone_nii_sot_breach_5pct": false,
+    "eu_standalone_eve_sot_pct_t1": "-13",
+    "eu_standalone_eve_sot_breach_15pct": false,
+    "group_tier1_gbp": "84000000",
+    "group_basel_eve_pct_t1": "-1213/112"
+  },
+  "assessments": {
+    "reg_a": {
+      "runoff": {
+        "before_days": 145,
+        "after_days": 220,
+        "surviving_balance": 2555000,
+        "replacement_amount": 0,
+        "growth_amount": 0,
+        "closing_assets": 2555000,
+        "base_y1": "119600",
+        "shock_y1": "131560",
+        "dnii_y1": "11960",
+        "seg1_dnii": "5800",
+        "seg2_surv_dnii": "6160",
+        "seg2_rep_dnii": "0",
+        "seg2_gr_dnii": "0",
+        "base_y2": "102200",
+        "shock_y2": "112420",
+        "dnii_y2": "10220",
+        "pv_base": "208840",
+        "pv_shock": "226160",
+        "dev": "17320"
+      },
+      "constant_retail": {
+        "before_days": 145,
+        "after_days": 220,
+        "surviving_balance": 2555000,
+        "replacement_amount": 1095000,
+        "growth_amount": 0,
+        "closing_assets": 3650000,
+        "base_y1": "146000",
+        "shock_y1": "160600",
+        "dnii_y1": "14600",
+        "seg1_dnii": "5800",
+        "seg2_surv_dnii": "6160",
+        "seg2_rep_dnii": "2640",
+        "seg2_gr_dnii": "0",
+        "base_y2": "146000",
+        "shock_y2": "160600",
+        "dnii_y2": "14600",
+        "pv_base": "274480",
+        "pv_shock": "297110",
+        "dev": "22630"
+      },
+      "constant_wholesale_fixed": {
+        "before_days": 145,
+        "after_days": 220,
+        "surviving_balance": 2555000,
+        "replacement_amount": 1095000,
+        "growth_amount": 0,
+        "closing_assets": 3650000,
+        "base_y1": "132800",
+        "shock_y1": "138160",
+        "dnii_y1": "5360",
+        "seg1_dnii": "5800",
+        "seg2_surv_dnii": "6160",
+        "seg2_rep_dnii": "-6600",
+        "seg2_gr_dnii": "0",
+        "base_y2": "124100",
+        "shock_y2": "123370",
+        "dnii_y2": "-730",
+        "pv_base": "241660",
+        "pv_shock": "242285",
+        "dev": "625"
+      },
+      "diff_const_minus_runoff": "2640",
+      "diff_alt_minus_runoff": "-6600"
+    },
+    "reg_b": {
+      "runoff": {
+        "before_days": 219,
+        "after_days": 146,
+        "surviving_balance": 2555000,
+        "replacement_amount": 0,
+        "growth_amount": 0,
+        "closing_assets": 2555000,
+        "base_y1": "128480",
+        "shock_y1": "134904",
+        "dnii_y1": "6424",
+        "seg1_dnii": "4380",
+        "seg2_surv_dnii": "2044",
+        "seg2_rep_dnii": "0",
+        "seg2_gr_dnii": "0",
+        "base_y2": "102200",
+        "shock_y2": "107310",
+        "dnii_y2": "5110",
+        "pv_base": "1086824/5",
+        "pv_shock": "1123689/5",
+        "dev": "7373"
+      },
+      "constant_retail": {
+        "before_days": 219,
+        "after_days": 146,
+        "surviving_balance": 2555000,
+        "replacement_amount": 1095000,
+        "growth_amount": 0,
+        "closing_assets": 3650000,
+        "base_y1": "146000",
+        "shock_y1": "153300",
+        "dnii_y1": "7300",
+        "seg1_dnii": "4380",
+        "seg2_surv_dnii": "2044",
+        "seg2_rep_dnii": "876",
+        "seg2_gr_dnii": "0",
+        "base_y2": "146000",
+        "shock_y2": "153300",
+        "dnii_y2": "7300",
+        "pv_base": "274480",
+        "pv_shock": "283605",
+        "dev": "9125"
+      },
+      "constant_wholesale_fixed": {
+        "before_days": 219,
+        "after_days": 146,
+        "surviving_balance": 2555000,
+        "replacement_amount": 1095000,
+        "growth_amount": 0,
+        "closing_assets": 3650000,
+        "base_y1": "137240",
+        "shock_y1": "139284",
+        "dnii_y1": "2044",
+        "seg1_dnii": "4380",
+        "seg2_surv_dnii": "2044",
+        "seg2_rep_dnii": "-4380",
+        "seg2_gr_dnii": "0",
+        "base_y2": "124100",
+        "shock_y2": "118260",
+        "dnii_y2": "-5840",
+        "pv_base": "1229612/5",
+        "pv_shock": "1193769/5",
+        "dev": "-35843/5"
+      },
+      "diff_const_minus_runoff": "876",
+      "diff_alt_minus_runoff": "-4380"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "unit":"GBP","opening":"2027-03-31","first":"2028-03-31","last":"2029-03-31",
+ "short":[100,0],"long":[5,105],"prices_pence":[9600,9930],
+ "principal":120,"rate_bp":600,"repay":20,"new_bp":500,
+ "minimum_gain_pence":150,"recorded":["27.20","106.00"]
+}

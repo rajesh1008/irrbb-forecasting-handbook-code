@@ -1,0 +1,5 @@
+## Independent build T · The merged facility {#tape-build}
+
+Allow 45 minutes after the R6 week. Use paper or standard Python and retain the original packet. Work in GBP millions at a domestic desk. Monday opens with loans U 30, V 20 and W 40, cash 10, deposits 75 and other funds 25. U and V mature. The approved register lists one new facility N for 36. The two introduction sheets both show N for 36 and give allocations of 24 from U and 12 from V. Cash receives 6 and 8 in that order. W continues. On Tuesday deposits of 12 leave before a new borrower draws 13. No overdraft is allowed. Treasury can advance 4 of new borrowing before either event with prior approval. Only balance control can accept the projected close.
+
+Build a two-day roll with unique starts, old and new allocations, funding, lowest cash and exception record. Show what changes if the V allocation is entered as 14 without changing either receipt. Identify the evidence that would reverse a hold. Explain the meaning of each introduction sheet to the lending team.

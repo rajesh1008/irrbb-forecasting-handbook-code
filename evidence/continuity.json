@@ -1,0 +1,1048 @@
+{
+  "balances": [
+    [
+      3400000,
+      4000000,
+      600000
+    ],
+    [
+      3060000,
+      3600000,
+      540000
+    ],
+    [
+      2900000,
+      3400000,
+      500000
+    ],
+    [
+      2900000,
+      3500000,
+      600000
+    ]
+  ],
+  "both_missing": {
+    "complete": false,
+    "outside": [],
+    "rows": [
+      {
+        "change": 80000,
+        "investigate": true,
+        "key": [
+          "2026-12-31",
+          "12",
+          "down"
+        ],
+        "lines": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "change": -80000,
+        "investigate": true,
+        "key": [
+          "2026-12-31",
+          "12",
+          "up"
+        ],
+        "lines": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "change": 40000,
+        "investigate": false,
+        "key": [
+          "2026-12-31",
+          "6",
+          "down"
+        ],
+        "lines": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "change": -40000,
+        "investigate": false,
+        "key": [
+          "2026-12-31",
+          "6",
+          "up"
+        ],
+        "lines": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "change": 96000,
+        "investigate": true,
+        "key": [
+          "2027-03-31",
+          "12",
+          "down"
+        ],
+        "lines": [
+          [
+            8
+          ],
+          [
+            8
+          ]
+        ]
+      },
+      {
+        "issue": "coverage",
+        "key": [
+          "2027-03-31",
+          "12",
+          "up"
+        ],
+        "lines": [
+          [],
+          []
+        ]
+      },
+      {
+        "change": 48000,
+        "investigate": false,
+        "key": [
+          "2027-03-31",
+          "6",
+          "down"
+        ],
+        "lines": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ]
+      },
+      {
+        "change": -48000,
+        "investigate": false,
+        "key": [
+          "2027-03-31",
+          "6",
+          "up"
+        ],
+        "lines": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  "boundary": {
+    "08:54": {
+      "at": "08:55",
+      "failures": {
+        "C1": [
+          "P1"
+        ],
+        "C2": [
+          "P1"
+        ]
+      },
+      "notice": "H1 withheld. Reporting controller to update the secretary at 09.15 UTC.",
+      "propose": null
+    },
+    "08:55": {
+      "at": "08:55",
+      "failures": {
+        "C1": [
+          "P1"
+        ],
+        "C2": [
+          "P1"
+        ]
+      },
+      "notice": "H1 withheld. Reporting controller to update the secretary at 09.15 UTC.",
+      "propose": null
+    },
+    "09:07": {
+      "at": "08:55",
+      "failures": {
+        "C1": [],
+        "C2": []
+      },
+      "notice": "Candidate M2 for discussion only",
+      "propose": "C2"
+    }
+  },
+  "coverage": {
+    "complete": true,
+    "outside": [],
+    "rows": [
+      {
+        "change": 80000,
+        "investigate": true,
+        "key": [
+          "2026-12-31",
+          "12",
+          "down"
+        ],
+        "lines": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "change": -80000,
+        "investigate": true,
+        "key": [
+          "2026-12-31",
+          "12",
+          "up"
+        ],
+        "lines": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "change": 40000,
+        "investigate": false,
+        "key": [
+          "2026-12-31",
+          "6",
+          "down"
+        ],
+        "lines": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "change": -40000,
+        "investigate": false,
+        "key": [
+          "2026-12-31",
+          "6",
+          "up"
+        ],
+        "lines": [
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "change": 96000,
+        "investigate": true,
+        "key": [
+          "2027-03-31",
+          "12",
+          "down"
+        ],
+        "lines": [
+          [
+            8
+          ],
+          [
+            8
+          ]
+        ]
+      },
+      {
+        "change": -96000,
+        "investigate": true,
+        "key": [
+          "2027-03-31",
+          "12",
+          "up"
+        ],
+        "lines": [
+          [
+            9
+          ],
+          [
+            9
+          ]
+        ]
+      },
+      {
+        "change": 48000,
+        "investigate": false,
+        "key": [
+          "2027-03-31",
+          "6",
+          "down"
+        ],
+        "lines": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ]
+      },
+      {
+        "change": -48000,
+        "investigate": false,
+        "key": [
+          "2027-03-31",
+          "6",
+          "up"
+        ],
+        "lines": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  "delivery": {
+    "at": "08:55",
+    "failures": {
+      "C1": [],
+      "C2": [
+        "executive/chart version",
+        "executive/chart content",
+        "executive/commentary version",
+        "executive/commentary content"
+      ]
+    },
+    "notice": "Restricted fallback M1 for discussion only",
+    "propose": "C1"
+  },
+  "duplicate": {
+    "complete": false,
+    "outside": [],
+    "rows": [
+      {
+        "change": 80000,
+        "investigate": true,
+        "key": [
+          "2026-12-31",
+          "12",
+          "down"
+        ],
+        "lines": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "change": -80000,
+        "investigate": true,
+        "key": [
+          "2026-12-31",
+          "12",
+          "up"
+        ],
+        "lines": [
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "change": 40000,
+        "investigate": false,
+        "key": [
+          "2026-12-31",
+          "6",
+          "down"
+        ],
+        "lines": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "issue": "coverage",
+        "key": [
+          "2026-12-31",
+          "6",
+          "up"
+        ],
+        "lines": [
+          [
+            3
+          ],
+          [
+            3,
+            9
+          ]
+        ]
+      },
+      {
+        "change": 96000,
+        "investigate": true,
+        "key": [
+          "2027-03-31",
+          "12",
+          "down"
+        ],
+        "lines": [
+          [
+            8
+          ],
+          [
+            8
+          ]
+        ]
+      },
+      {
+        "issue": "coverage",
+        "key": [
+          "2027-03-31",
+          "12",
+          "up"
+        ],
+        "lines": [
+          [
+            9
+          ],
+          []
+        ]
+      },
+      {
+        "change": 48000,
+        "investigate": false,
+        "key": [
+          "2027-03-31",
+          "6",
+          "down"
+        ],
+        "lines": [
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ]
+      },
+      {
+        "change": -48000,
+        "investigate": false,
+        "key": [
+          "2027-03-31",
+          "6",
+          "up"
+        ],
+        "lines": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  "expired": {
+    "at": "08:55",
+    "failures": {
+      "C1": [
+        "permission"
+      ],
+      "C2": [
+        "permission",
+        "permission",
+        "executive/chart version",
+        "executive/chart content",
+        "executive/commentary version",
+        "executive/commentary content"
+      ]
+    },
+    "notice": "H1 withheld. Reporting controller to update the secretary at 09.15 UTC.",
+    "propose": null
+  },
+  "grid": [
+    [
+      0,
+      0,
+      600000,
+      false
+    ],
+    [
+      0,
+      1,
+      592000,
+      false
+    ],
+    [
+      0,
+      2,
+      584000,
+      false
+    ],
+    [
+      0,
+      3,
+      576000,
+      false
+    ],
+    [
+      0,
+      4,
+      568000,
+      false
+    ],
+    [
+      1,
+      0,
+      597500,
+      false
+    ],
+    [
+      1,
+      1,
+      589500,
+      false
+    ],
+    [
+      1,
+      2,
+      581500,
+      false
+    ],
+    [
+      1,
+      3,
+      573500,
+      false
+    ],
+    [
+      1,
+      4,
+      565500,
+      false
+    ],
+    [
+      2,
+      0,
+      595000,
+      false
+    ],
+    [
+      2,
+      1,
+      587000,
+      false
+    ],
+    [
+      2,
+      2,
+      579000,
+      false
+    ],
+    [
+      2,
+      3,
+      571000,
+      false
+    ],
+    [
+      2,
+      4,
+      563000,
+      false
+    ],
+    [
+      3,
+      0,
+      592500,
+      false
+    ],
+    [
+      3,
+      1,
+      584500,
+      false
+    ],
+    [
+      3,
+      2,
+      576500,
+      false
+    ],
+    [
+      3,
+      3,
+      568500,
+      false
+    ],
+    [
+      3,
+      4,
+      560500,
+      false
+    ],
+    [
+      4,
+      0,
+      590000,
+      false
+    ],
+    [
+      4,
+      1,
+      582000,
+      false
+    ],
+    [
+      4,
+      2,
+      574000,
+      false
+    ],
+    [
+      4,
+      3,
+      566000,
+      false
+    ],
+    [
+      4,
+      4,
+      558000,
+      false
+    ],
+    [
+      5,
+      0,
+      587500,
+      false
+    ],
+    [
+      5,
+      1,
+      579500,
+      false
+    ],
+    [
+      5,
+      2,
+      571500,
+      false
+    ],
+    [
+      5,
+      3,
+      563500,
+      false
+    ],
+    [
+      5,
+      4,
+      555500,
+      false
+    ],
+    [
+      6,
+      0,
+      585000,
+      false
+    ],
+    [
+      6,
+      1,
+      577000,
+      false
+    ],
+    [
+      6,
+      2,
+      569000,
+      false
+    ],
+    [
+      6,
+      3,
+      561000,
+      false
+    ],
+    [
+      6,
+      4,
+      553000,
+      false
+    ],
+    [
+      7,
+      0,
+      582500,
+      false
+    ],
+    [
+      7,
+      1,
+      574500,
+      false
+    ],
+    [
+      7,
+      2,
+      566500,
+      false
+    ],
+    [
+      7,
+      3,
+      558500,
+      false
+    ],
+    [
+      7,
+      4,
+      550500,
+      false
+    ],
+    [
+      8,
+      0,
+      580000,
+      false
+    ],
+    [
+      8,
+      1,
+      572000,
+      false
+    ],
+    [
+      8,
+      2,
+      564000,
+      false
+    ],
+    [
+      8,
+      3,
+      556000,
+      false
+    ],
+    [
+      8,
+      4,
+      548000,
+      true
+    ]
+  ],
+  "late": [
+    {
+      "decision": {
+        "at": "08:55",
+        "failures": {
+          "C1": [],
+          "C2": []
+        },
+        "notice": "Candidate M2 for discussion only",
+        "propose": "C2"
+      },
+      "event": "decision",
+      "id": "H1-A",
+      "previous": null,
+      "review_digest": "28d52396c216c1ba7ad0eaedb93c44e74e484a8b12189f5aee880b2994b8aa5c",
+      "time": "08:55"
+    },
+    {
+      "event": "study deferred",
+      "id": "H1-B",
+      "previous": "b4f546c4a421cf985fc41ff823f042f88d6d2d5652758add740d346133e86142",
+      "relates": "H1-A",
+      "time": "09:04"
+    },
+    {
+      "event": "recall",
+      "id": "H1-C",
+      "previous": "2375ffc1445f304cb2a11e1ef23975f153ddf125f5dd540635cc036201718de5",
+      "relates": "H1-A",
+      "source": "P1",
+      "time": "09:07",
+      "uses": [
+        "H1-B"
+      ]
+    },
+    {
+      "event": "replacement proposed",
+      "id": "H1-D",
+      "previous": "01fe65b3820ad1ec624df63f8d5d1e10616d44cb0607d65b9c5453952ed733bf",
+      "relates": "H1-C",
+      "time": "09:18",
+      "values": [
+        3060000,
+        3600000,
+        540000
+      ]
+    }
+  ],
+  "raw_damage": [
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "1700000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "-300000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": "6",
+      "scenario_id": "down",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "1400000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "1700000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "300000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": "6",
+      "scenario_id": "up",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "2000000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "3400000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "-600000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": "12",
+      "scenario_id": "down",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "2800000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "3400000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "600000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": "12",
+      "scenario_id": "up",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "4000000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "2040000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "-360000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": "6",
+      "scenario_id": "down",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "1680000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "2040000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "360000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": "6",
+      "scenario_id": "up",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "2400000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "4080000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "-720000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2027-03-31",
+      "risk_horizon": "12",
+      "scenario_id": "down",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "3360000"
+    },
+    {
+      "balance_policy": "maintain",
+      "base_gbp": "1700000",
+      "baseline_id": "flat",
+      "cube_id": "C2",
+      "currency": "GBP",
+      "curve_set": "zeroChange-v1",
+      "delta_gbp": "300000",
+      "entity_id": "D1",
+      "metric_id": "NII",
+      "model_id": "M2",
+      "origin_at": "2026-03-31T18:00Z",
+      "plan": "P1",
+      "projection_date": "2026-12-31",
+      "risk_horizon": "6",
+      "scenario_id": "up",
+      "scenario_set": "parallel-v1",
+      "shock_gbp": "2000000"
+    }
+  ],
+  "warnings": {
+    "M1": {
+      "at": "08:55",
+      "failures": {
+        "C1": [
+          "M1"
+        ],
+        "C2": []
+      },
+      "notice": "Candidate M2 for discussion only",
+      "propose": "C2"
+    },
+    "M2": {
+      "at": "08:55",
+      "failures": {
+        "C1": [],
+        "C2": [
+          "M2"
+        ]
+      },
+      "notice": "Restricted fallback M1 for discussion only",
+      "propose": "C1"
+    },
+    "P1": {
+      "at": "08:55",
+      "failures": {
+        "C1": [
+          "P1"
+        ],
+        "C2": [
+          "P1"
+        ]
+      },
+      "notice": "H1 withheld. Reporting controller to update the secretary at 09.15 UTC.",
+      "propose": null
+    },
+    "unknown": {
+      "at": "08:55",
+      "failures": {
+        "C1": [
+          "unresolved"
+        ],
+        "C2": [
+          "unresolved"
+        ]
+      },
+      "notice": "H1 withheld. Reporting controller to update the secretary at 09.15 UTC.",
+      "propose": null
+    },
+    "zeroChange-v1": {
+      "at": "08:55",
+      "failures": {
+        "C1": [
+          "zeroChange-v1"
+        ],
+        "C2": [
+          "zeroChange-v1"
+        ]
+      },
+      "notice": "H1 withheld. Reporting controller to update the secretary at 09.15 UTC.",
+      "propose": null
+    }
+  }
+}

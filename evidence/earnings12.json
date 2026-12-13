@@ -1,0 +1,69 @@
+{
+  "version": "E12.1",
+  "origin": "2027-03-31",
+  "basis": "simple ACT/365 fixed",
+  "accounts": {
+    "early": {
+      "gross": "15000",
+      "amount_days": 109500000,
+      "mean_principal": "3650000",
+      "weighted_bp": "500",
+      "simple_product": "15000"
+    },
+    "late": {
+      "gross": "500",
+      "amount_days": 3650000,
+      "mean_principal": "365000/3",
+      "weighted_bp": "500",
+      "simple_product": "500"
+    },
+    "funding": {
+      "gross": "9000",
+      "amount_days": 109500000,
+      "mean_principal": "3650000",
+      "weighted_bp": "300",
+      "simple_product": "9000"
+    },
+    "reset": {
+      "gross": "32000",
+      "amount_days": 182500000,
+      "mean_principal": "18250000/3",
+      "weighted_bp": "640",
+      "simple_product": "30000"
+    },
+    "rival": {
+      "gross": "29000",
+      "amount_days": 182500000,
+      "mean_principal": "18250000/3",
+      "weighted_bp": "580",
+      "simple_product": "30000"
+    },
+    "deposit": {
+      "gross": "6000",
+      "amount_days": 109500000,
+      "mean_principal": "3650000",
+      "weighted_bp": "200",
+      "simple_product": "6000"
+    },
+    "line": {
+      "gross": "10000",
+      "amount_days": 73000000,
+      "mean_principal": "7300000/3",
+      "weighted_bp": "500",
+      "simple_product": "10000"
+    },
+    "early_line": {
+      "gross": "10500",
+      "amount_days": 76650000,
+      "mean_principal": "2555000",
+      "weighted_bp": "500",
+      "simple_product": "10500"
+    }
+  },
+  "net": {
+    "early": "6000",
+    "late": "-8500",
+    "line": "16000",
+    "early_line": "15500"
+  }
+}

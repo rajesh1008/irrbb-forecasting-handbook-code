@@ -1,0 +1,9 @@
+## Worked investigation · Z and ZA {#policy-key}
+
+Z. Static lending stays at 100. Dynamic lending is 100, 100, 50 and 70. Cash is zero, zero, 50 and 30. Dynamic premium balances are zero, zero, 16 and 24. The ordinary account supplies the difference from 80. Static base is 2.5 plus 2.4 less 1.6, giving 3.3. Dynamic base is 2.5 plus 1.44 less 1.7, giving 2.24. Average idle principal of 20 at 4.80% costs 0.96 and the premium on an average 10 costs 0.10. This explains all 1.06 without a change of market. Static rises to 3.9, dynamic to 2.59. The latter has 0.8 extra income and 0.45 extra expense. Keep 0.60 and 0.35 separate.
+
+January first distinguishes the transfer from a closing level. A premium balance of 8 instead of 24 understates expense by 0.04 and produces 2.28. Hold the affected result without a definition. A product register or signed movement confirms the intended reading. A matched total of 80 cannot decide it.
+
+ZA. Static earns 3.75 plus 1.20 less 1.60, giving 3.35 and then 3.95. Dynamic loans are 100, 100, 100 and 50. Cash ends at 50. Income is 3.75 plus 0.60 and expense stays 1.70, giving 2.65. The gain is 0.875 less 0.45, giving 0.425 and a level of 3.075. Both dynamic figures rise. Unused money averaging 12.5 costs 0.60 plus the unchanged 0.10 mix cost. The transfer needs no loan proceeds. The savings liability moves between products. Refuse a release lacking confirmation of the changed maturity or with an unauthorised price version.
+
+Award three marks for balanced intervals, three for the two independent reconciliations, two for correct shock pairs and two for a supported decision with a rival explanation. Require eight and no combined policies or unsupported release. A response reporting the correct base and a summed sensitivity fails. Repair with 9.9 then give the changed packet before revealing the answers. After exposure to both, use new dates. No observed performance is implied.

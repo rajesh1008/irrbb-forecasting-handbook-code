@@ -1,0 +1,9 @@
+origin_at,plan,projection_date,risk_horizon,balance_policy,scenario_id,baseline_id,entity_id,currency,metric_id,model_id,cube_id,curve_set,scenario_set,base_gbp,shock_gbp,delta_gbp
+2026-03-31T18:00Z,P1,2026-12-31,6,maintain,down,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,1700000,1400000,-300000
+2026-03-31T18:00Z,P1,2026-12-31,6,maintain,up,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,1700000,2000000,300000
+2026-03-31T18:00Z,P1,2026-12-31,12,maintain,down,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,3400000,2800000,-600000
+2026-03-31T18:00Z,P1,2026-12-31,12,maintain,up,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,3400000,4000000,600000
+2026-03-31T18:00Z,P1,2027-03-31,6,maintain,down,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,2040000,1680000,-360000
+2026-03-31T18:00Z,P1,2027-03-31,6,maintain,up,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,2040000,2400000,360000
+2026-03-31T18:00Z,P1,2027-03-31,12,maintain,down,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,4080000,3360000,-720000
+2026-03-31T18:00Z,P1,2027-03-31,12,maintain,up,flat,D1,GBP,NII,M2,C2,zeroChange-v1,parallel-v1,4080000,4800000,720000

@@ -1,0 +1,7 @@
+import json,subprocess,sys,sqlite3,platform
+from pathlib import Path
+with open('evidence/tests.txt','w') as log:
+    print(platform.platform(),platform.machine(),sys.version,sqlite3.sqlite_version,file=log,flush=True)
+    for cmd in [['starter.py'],['quarter_oracle.py'],['desk.py'],['experiments.py'],['intake.py'],['close_lab.py'],['calendar_lab.py'],['boundary_lab.py'],['repayment.py'],['collection.py'],['deferral.py'],['timeline.py'],['windows.py'],['pairing.py'],['span.py'],['audit_axes.py'],['growth.py'],['schedule.py'],['consolidate.py'],['rupee.py'],['price.py'],['roll.py'],['ladder.py'],['reset_value.py'],['transfer_price.py'],['rights.py'],['defence.py'],['mandate.py'],['timing_review.py'],['continuity.py'],['close6.py'],['birch.py'],['week.py'],['runoff6.py'],['curve7.py'],['behaviour8.py'],['policy9.py'],['workbook9.py'],['scenario10.py'],['volume11.py'],['pipeline11.py'],['earnings12.py'],['calendar12.py'],['transfers12.py'],['exposure13.py'],['response13.py'],['desks13.py'],['handover14.py'],['values14.py'],['cases14.py'],['edges15.py'],['bands15.py'],['view15.py'],['carry16.py'],['trial16.py'],['corners17.py'],['surface17.py'],['compare18.py'],['refresh19.py'],['cube20.py'],['semantic21.py'],['publish22.py'],['access23.py'],['narrate24.py'],['observe25.py'],['leakage26.py'],['rollback27.py'],['offline28.py'],['challenge29.py'],['capstone30.py'],['-m','unittest','-v'],['count.py']]:
+        print('python3',*cmd,file=log,flush=True)
+        subprocess.run([sys.executable,*cmd],stdout=log,stderr=subprocess.STDOUT,check=True)

@@ -1,0 +1,3 @@
+## Changed worksheet W · The second offer {#task-w}
+
+Rebuild the V workpaper from scratch on identical dates and promises. Replace the three prices with £102.375, £105.225 and £109.6875. The new offer costs £956,000. The index owner has now confirmed an actual 6.80% fixing for the same loan and covered year. Preserve the earlier forecasts. A later fee notice adds £70 payable today to the cost of buying the detached payment. Give your decisions before and after that notice. Explain why accepting the highest estimate alone might lead to a different decision. Allow 30 minutes using the same aids.

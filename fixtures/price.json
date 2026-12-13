@@ -1,0 +1,5 @@
+{
+ "unit":"GBP","anchor":"2027-03-31","first":"2028-03-31","second":"2029-03-31",
+ "principal":100,"interest":5,"funding_due":102,"base_bp":500,"alternative_bp":600,
+ "short":[105,0],"long":[6,106],"prices":[100,100],"loan":[5,105]
+}

@@ -1,0 +1,111 @@
+{
+  "dossier_id": "CAPSTONE-B04-2026-FINAL",
+  "staged_v1_revoked_on_late_curve": {
+    "curve_version": "CURVE-V1 (+100 bp)",
+    "hash": "f84fb0b7f6a5411269b397994dcd6332deb9a53b184fd8f53063145840c56262",
+    "cells": [
+      {
+        "cell_id": "CELL-1",
+        "metric": "BASE_NII_12M_CONST",
+        "value_gbp": "3400000"
+      },
+      {
+        "cell_id": "CELL-2",
+        "metric": "SHOCK_NII_12M_CONST",
+        "value_gbp": "4000000"
+      },
+      {
+        "cell_id": "CELL-3",
+        "metric": "DELTA_NII_12M_CONST",
+        "value_gbp": "600000"
+      },
+      {
+        "cell_id": "CELL-4",
+        "metric": "DELTA_NII_12M_RUNOFF_Q1",
+        "value_gbp": "-150000"
+      },
+      {
+        "cell_id": "CELL-5",
+        "metric": "DELTA_EV_2Y_CONST",
+        "value_gbp": "1008000"
+      }
+    ],
+    "status": "SUPERSEDED_BEFORE_RELEASE"
+  },
+  "released_v2_atomic_consistent": {
+    "curve_version": "CURVE-V2 (+125 bp late correction)",
+    "chart_hash": "a546beac7dfd90dafcbabf8e6b17768044d8ab31db408574da6027842970fddc",
+    "commentary_hash": "a546beac7dfd90dafcbabf8e6b17768044d8ab31db408574da6027842970fddc",
+    "versions_match": true,
+    "served_reconciliation_passed": true,
+    "cells": [
+      {
+        "cell_id": "CELL-1",
+        "metric": "BASE_NII_12M_CONST",
+        "value_gbp": "3400000"
+      },
+      {
+        "cell_id": "CELL-2",
+        "metric": "SHOCK_NII_12M_CONST",
+        "value_gbp": "4150000"
+      },
+      {
+        "cell_id": "CELL-3",
+        "metric": "DELTA_NII_12M_CONST",
+        "value_gbp": "750000"
+      },
+      {
+        "cell_id": "CELL-4",
+        "metric": "DELTA_NII_12M_RUNOFF_Q1",
+        "value_gbp": "-187500"
+      },
+      {
+        "cell_id": "CELL-5",
+        "metric": "DELTA_EV_2Y_CONST",
+        "value_gbp": "1285500"
+      }
+    ],
+    "status": "RELEASED_VERIFIED"
+  },
+  "examiner_defence_beta_65": {
+    "cells": [
+      {
+        "cell_id": "CELL-1",
+        "metric": "BASE_NII_12M_CONST",
+        "value_gbp": "3400000"
+      },
+      {
+        "cell_id": "CELL-2",
+        "metric": "SHOCK_NII_12M_CONST",
+        "value_gbp": "4000000"
+      },
+      {
+        "cell_id": "CELL-3",
+        "metric": "DELTA_NII_12M_CONST",
+        "value_gbp": "600000"
+      },
+      {
+        "cell_id": "CELL-4",
+        "metric": "DELTA_NII_12M_RUNOFF_Q1",
+        "value_gbp": "-337500"
+      },
+      {
+        "cell_id": "CELL-5",
+        "metric": "DELTA_EV_2Y_CONST",
+        "value_gbp": "1008000"
+      }
+    ],
+    "recompute_map": {
+      "changed_assumption": "deposit_beta_50pct_to_65pct",
+      "must_recompute": [
+        "CELL-2 (SHOCK_NII_12M_CONST)",
+        "CELL-3 (DELTA_NII_12M_CONST)",
+        "CELL-4 (DELTA_NII_12M_RUNOFF_Q1)",
+        "CELL-5 (DELTA_EV_2Y_CONST)"
+      ],
+      "invariant_do_not_recompute": [
+        "CELL-1 (BASE_NII_12M_CONST = \u00a33,400,000 unchanged because beta applies to rate shock only)"
+      ]
+    }
+  }
+}

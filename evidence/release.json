@@ -1,0 +1,159 @@
+[
+  {
+    "active": "C1",
+    "active_hash": "2d543937340743170b395a15c9014c03a0016d21a9567f6d40582074c408ae68",
+    "case": "stale",
+    "events": [
+      "P1 frozen",
+      "books balanced",
+      "pairs valued",
+      "comparison reviewed",
+      "staged",
+      "HTTP 202",
+      "queued",
+      "complete",
+      "pending"
+    ],
+    "failed_views": [
+      "executive/chart",
+      "executive/commentary"
+    ],
+    "observations": {
+      "executive/chart": "C1",
+      "executive/commentary": "C1",
+      "treasury/chart": "C2",
+      "treasury/commentary": "C2"
+    },
+    "review_role": "controller"
+  },
+  {
+    "active": "C1",
+    "active_hash": "2d543937340743170b395a15c9014c03a0016d21a9567f6d40582074c408ae68",
+    "case": "failed",
+    "events": [
+      "P1 frozen",
+      "books balanced",
+      "pairs valued",
+      "comparison reviewed",
+      "staged",
+      "HTTP 202",
+      "queued",
+      "failed",
+      "pending"
+    ],
+    "failed_views": [
+      "treasury/chart",
+      "treasury/commentary",
+      "executive/chart",
+      "executive/commentary"
+    ],
+    "observations": {
+      "executive/chart": "C1",
+      "executive/commentary": "C1",
+      "treasury/chart": "C1",
+      "treasury/commentary": "C1"
+    },
+    "review_role": "controller"
+  },
+  {
+    "active": "C1",
+    "active_hash": "2d543937340743170b395a15c9014c03a0016d21a9567f6d40582074c408ae68",
+    "case": "blind",
+    "events": [
+      "P1 frozen",
+      "books balanced",
+      "pairs valued",
+      "comparison reviewed",
+      "staged",
+      "HTTP 202",
+      "queued",
+      "complete",
+      "pending"
+    ],
+    "failed_views": [
+      "treasury/commentary"
+    ],
+    "observations": {
+      "executive/chart": "C2",
+      "executive/commentary": "C2",
+      "treasury/chart": "C2",
+      "treasury/commentary": "C1"
+    },
+    "review_role": "controller"
+  },
+  {
+    "active": "C1",
+    "active_hash": "2d543937340743170b395a15c9014c03a0016d21a9567f6d40582074c408ae68",
+    "case": "wrong_cell",
+    "events": [
+      "P1 frozen",
+      "books balanced",
+      "pairs valued",
+      "comparison reviewed",
+      "staged",
+      "HTTP 202",
+      "queued",
+      "complete",
+      "pending"
+    ],
+    "failed_views": [
+      "executive/chart"
+    ],
+    "observations": {
+      "executive/chart": "C2",
+      "executive/commentary": "C2",
+      "treasury/chart": "C2",
+      "treasury/commentary": "C2"
+    },
+    "review_role": "controller"
+  },
+  {
+    "active": "C1",
+    "active_hash": "2d543937340743170b395a15c9014c03a0016d21a9567f6d40582074c408ae68",
+    "case": "correction",
+    "events": [
+      "P1 frozen",
+      "books balanced",
+      "pairs valued",
+      "comparison reviewed",
+      "staged",
+      "HTTP 202",
+      "queued",
+      "complete",
+      "curve revision arrived, invalidate candidate",
+      "pending"
+    ],
+    "failed_views": [],
+    "observations": {
+      "executive/chart": "C2",
+      "executive/commentary": "C2",
+      "treasury/chart": "C2",
+      "treasury/commentary": "C2"
+    },
+    "review_role": "controller"
+  },
+  {
+    "active": "C2",
+    "active_hash": "8919d95551826c0aab559210ca9ecec5783cbc31da1d3eeb700668828a11bbb6",
+    "case": "recovered",
+    "events": [
+      "P1 frozen",
+      "books balanced",
+      "pairs valued",
+      "comparison reviewed",
+      "staged",
+      "HTTP 202",
+      "queued",
+      "complete",
+      "released"
+    ],
+    "failed_views": [],
+    "observations": {
+      "executive/chart": "C2",
+      "executive/commentary": "C2",
+      "treasury/chart": "C2",
+      "treasury/commentary": "C2"
+    },
+    "review_role": "controller"
+  }
+]

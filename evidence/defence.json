@@ -1,0 +1,145 @@
+{
+  "agreed": {
+    "schedule": [
+      {
+        "open": 120,
+        "repay": 20,
+        "interest": "36/5",
+        "total": "136/5",
+        "close": 100
+      },
+      {
+        "open": 100,
+        "repay": 100,
+        "interest": "6",
+        "total": "106",
+        "close": 0
+      }
+    ],
+    "factors": [
+      "24/25",
+      "9/10"
+    ],
+    "forward": "1/15",
+    "opening": "15189/125",
+    "rolled": "5063/40",
+    "implied_remaining": "795/8",
+    "current": "2120/21",
+    "combined": "13456/105",
+    "carry": "5063/1000",
+    "gain": "265/168",
+    "total_change": "17431/2625",
+    "reported": "13456/105",
+    "errors": [],
+    "review": true,
+    "usable": true
+  },
+  "offset": {
+    "schedule": [
+      {
+        "open": 120,
+        "repay": 20,
+        "interest": "36/5",
+        "total": "136/5",
+        "close": 100
+      },
+      {
+        "open": 100,
+        "repay": 100,
+        "interest": "6",
+        "total": "106",
+        "close": 0
+      }
+    ],
+    "factors": [
+      "24/25",
+      "9/10"
+    ],
+    "forward": "1/15",
+    "opening": "15189/125",
+    "rolled": "5063/40",
+    "implied_remaining": "795/8",
+    "current": "2120/21",
+    "combined": "13456/105",
+    "carry": "5063/1000",
+    "gain": "265/168",
+    "total_change": "17431/2625",
+    "reported": "13456/105",
+    "errors": [
+      "first payment",
+      "remaining right"
+    ],
+    "review": true,
+    "usable": false
+  },
+  "N": {
+    "schedule": [
+      {
+        "open": 150,
+        "repay": 50,
+        "interest": "6",
+        "total": "56",
+        "close": 100
+      },
+      {
+        "open": 100,
+        "repay": 100,
+        "interest": "4",
+        "total": "104",
+        "close": 0
+      }
+    ],
+    "factors": [
+      "24/25",
+      "9/10"
+    ],
+    "forward": "1/15",
+    "opening": "3684/25",
+    "rolled": "307/2",
+    "implied_remaining": "195/2",
+    "current": "2600/27",
+    "combined": "4112/27",
+    "carry": "307/50",
+    "gain": "-65/54",
+    "total_change": "3332/675",
+    "reported": "4112/27",
+    "errors": [],
+    "review": false,
+    "usable": true
+  },
+  "O": {
+    "schedule": [
+      {
+        "open": 150,
+        "repay": 30,
+        "interest": "6",
+        "total": "36",
+        "close": 120
+      },
+      {
+        "open": 120,
+        "repay": 120,
+        "interest": "24/5",
+        "total": "624/5",
+        "close": 0
+      }
+    ],
+    "factors": [
+      "24/25",
+      "9/10"
+    ],
+    "forward": "1/15",
+    "opening": "3672/25",
+    "rolled": "153",
+    "implied_remaining": "117",
+    "current": "120",
+    "combined": "156",
+    "carry": "153/25",
+    "gain": "3",
+    "total_change": "228/25",
+    "reported": "156",
+    "errors": [],
+    "review": true,
+    "usable": true
+  }
+}

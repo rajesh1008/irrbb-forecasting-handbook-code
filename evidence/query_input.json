@@ -1,0 +1,13 @@
+{
+  "balance_policy": "maintain",
+  "baseline_id": "flat",
+  "cube_id": "C2",
+  "currency": "GBP",
+  "entity_id": "D1",
+  "metric_id": "NII",
+  "model_id": "M2",
+  "origin_at": "2026-03-31T18:00Z",
+  "projection_date": "2026-12-31",
+  "risk_horizon": 12,
+  "scenario_id": "up"
+}

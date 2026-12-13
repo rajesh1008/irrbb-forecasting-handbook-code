@@ -1,0 +1,243 @@
+{
+  "investigation_4_failed_extract": {
+    "final_state": "EXTRACT_FAILED_HOLD",
+    "live_cube_served": "C1",
+    "stage_status": "FAILED_TERMINAL",
+    "verify_status": "BLOCKED",
+    "trace": [
+      {
+        "seq": 1,
+        "step": "freeze_plan",
+        "status": "OK",
+        "authority": "planning_lead",
+        "retry_rule": "idempotent_by_plan_id",
+        "detail": "Frozen P1 at 2026-03-31T18:00:00Z",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 2,
+        "step": "project_book",
+        "status": "OK",
+        "authority": "balance_control",
+        "retry_rule": "deterministic_rerun",
+        "detail": "Projected P1 under constant",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 3,
+        "step": "value_base_and_shocks",
+        "status": "OK",
+        "authority": "risk_engine",
+        "retry_rule": "deterministic_rerun",
+        "detail": "M2: base=3400000, shock=4000000, delta=600000",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 4,
+        "step": "compare_challenger",
+        "status": "OK",
+        "authority": "validation_lead",
+        "retry_rule": "none",
+        "detail": "M2 cleared validation",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 5,
+        "step": "stage_extract:submit",
+        "status": "HTTP_202",
+        "authority": "platform_operator",
+        "retry_rule": "idempotency_key",
+        "detail": "Job JOB-901 accepted into queue",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 6,
+        "step": "stage_extract:poll",
+        "status": "FAILED_TERMINAL",
+        "authority": "platform_operator",
+        "retry_rule": "retry_max_2_then_escalate",
+        "detail": "Job JOB-901 finished with code 1: Hyper extract schema column mismatch. Preserving C1.",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 7,
+        "step": "verify_served_cells",
+        "status": "BLOCKED",
+        "authority": "reporting_controller",
+        "retry_rule": "none",
+        "detail": "Invalid state EXTRACT_FAILED_HOLD; holding C1.",
+        "live_cube_id": "C1"
+      }
+    ]
+  },
+  "hidden_acceptance_stale_audience": {
+    "final_state": "PENDING_STALE_AUDIENCE_HOLD",
+    "live_cube_served": "C1",
+    "verify_status": "HOLD_STALE_VIEW",
+    "stale_views": [
+      {
+        "audience": "executive_committee",
+        "expected_cube": "C2",
+        "observed_cube": "C1",
+        "view_name": "Executive_Summary_v1_cached",
+        "diagnosis": "Stale cache or workbook bound to prior extract"
+      }
+    ],
+    "trace": [
+      {
+        "seq": 1,
+        "step": "freeze_plan",
+        "status": "OK",
+        "authority": "planning_lead",
+        "retry_rule": "idempotent_by_plan_id",
+        "detail": "Frozen P1 at 2026-03-31T18:00:00Z",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 2,
+        "step": "project_book",
+        "status": "OK",
+        "authority": "balance_control",
+        "retry_rule": "deterministic_rerun",
+        "detail": "Projected P1 under constant",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 3,
+        "step": "value_base_and_shocks",
+        "status": "OK",
+        "authority": "risk_engine",
+        "retry_rule": "deterministic_rerun",
+        "detail": "M2: base=3400000, shock=4000000, delta=600000",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 4,
+        "step": "compare_challenger",
+        "status": "OK",
+        "authority": "validation_lead",
+        "retry_rule": "none",
+        "detail": "M2 cleared validation",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 5,
+        "step": "stage_extract:submit",
+        "status": "HTTP_202",
+        "authority": "platform_operator",
+        "retry_rule": "idempotency_key",
+        "detail": "Job JOB-902 accepted into queue",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 6,
+        "step": "stage_extract:poll",
+        "status": "COMPLETED_TERMINAL",
+        "authority": "platform_operator",
+        "retry_rule": "none",
+        "detail": "Extract EXT-002 completed (finishCode=0).",
+        "live_cube_id": "C1",
+        "manifest": {
+          "cube_id": "C2",
+          "model_id": "M2",
+          "extract_id": "EXT-002",
+          "content_hash": "665b7c8ba35ed9176507b6b91f9b0b4d545b62066653aae0cd146e72b00a74de"
+        }
+      },
+      {
+        "seq": 7,
+        "step": "verify_served_cells",
+        "status": "HOLD_STALE_VIEW",
+        "authority": "reporting_controller",
+        "retry_rule": "invalidate_cache_and_reverify",
+        "detail": "Detected 1 stale audience view(s); keeping published decision pending and serving C1.",
+        "live_cube_id": "C1",
+        "stale_views": [
+          {
+            "audience": "executive_committee",
+            "expected_cube": "C2",
+            "observed_cube": "C1",
+            "view_name": "Executive_Summary_v1_cached",
+            "diagnosis": "Stale cache or workbook bound to prior extract"
+          }
+        ]
+      }
+    ]
+  },
+  "clean_recovery_publish": {
+    "final_state": "PUBLISHED_VERIFIED",
+    "live_cube_served": "C2",
+    "verify_status": "PUBLISHED",
+    "trace": [
+      {
+        "seq": 1,
+        "step": "freeze_plan",
+        "status": "OK",
+        "authority": "planning_lead",
+        "retry_rule": "idempotent_by_plan_id",
+        "detail": "Frozen P1 at 2026-03-31T18:00:00Z",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 2,
+        "step": "project_book",
+        "status": "OK",
+        "authority": "balance_control",
+        "retry_rule": "deterministic_rerun",
+        "detail": "Projected P1 under constant",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 3,
+        "step": "value_base_and_shocks",
+        "status": "OK",
+        "authority": "risk_engine",
+        "retry_rule": "deterministic_rerun",
+        "detail": "M2: base=3400000, shock=4000000, delta=600000",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 4,
+        "step": "compare_challenger",
+        "status": "OK",
+        "authority": "validation_lead",
+        "retry_rule": "none",
+        "detail": "M2 cleared validation",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 5,
+        "step": "stage_extract:submit",
+        "status": "HTTP_202",
+        "authority": "platform_operator",
+        "retry_rule": "idempotency_key",
+        "detail": "Job JOB-903 accepted into queue",
+        "live_cube_id": "C1"
+      },
+      {
+        "seq": 6,
+        "step": "stage_extract:poll",
+        "status": "COMPLETED_TERMINAL",
+        "authority": "platform_operator",
+        "retry_rule": "none",
+        "detail": "Extract EXT-002 completed (finishCode=0).",
+        "live_cube_id": "C1",
+        "manifest": {
+          "cube_id": "C2",
+          "model_id": "M2",
+          "extract_id": "EXT-002",
+          "content_hash": "665b7c8ba35ed9176507b6b91f9b0b4d545b62066653aae0cd146e72b00a74de"
+        }
+      },
+      {
+        "seq": 7,
+        "step": "verify_served_cells",
+        "status": "PUBLISHED",
+        "authority": "reporting_controller",
+        "retry_rule": "none",
+        "detail": "All audiences verified on C2; live pointer promoted.",
+        "live_cube_id": "C2"
+      }
+    ]
+  }
+}

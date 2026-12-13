@@ -1,0 +1,222 @@
+{
+  "issues": [
+    {
+      "origin": "2027-12-31",
+      "target": "2028-01",
+      "source": null,
+      "plan": 20000
+    },
+    {
+      "origin": "2028-01-31",
+      "target": "2028-02",
+      "source": null,
+      "plan": 21000
+    },
+    {
+      "origin": "2028-02-29",
+      "target": "2028-03",
+      "source": {
+        "month": "2028-01",
+        "release": "2028-02-05",
+        "version": 1,
+        "value": 20000
+      },
+      "plan": 19000
+    },
+    {
+      "origin": "2028-03-31",
+      "target": "2028-04",
+      "source": {
+        "month": "2028-02",
+        "release": "2028-03-05",
+        "version": 1,
+        "value": 20000
+      },
+      "plan": 22000
+    },
+    {
+      "origin": "2028-04-30",
+      "target": "2028-05",
+      "source": {
+        "month": "2028-03",
+        "release": "2028-04-05",
+        "version": 1,
+        "value": 21000
+      },
+      "plan": 20000
+    },
+    {
+      "origin": "2028-05-31",
+      "target": "2028-06",
+      "source": {
+        "month": "2028-04",
+        "release": "2028-05-05",
+        "version": 1,
+        "value": 22500
+      },
+      "plan": 23000
+    },
+    {
+      "origin": "2028-06-30",
+      "target": "2028-07",
+      "source": {
+        "month": "2028-05",
+        "release": "2028-06-05",
+        "version": 1,
+        "value": 18500
+      },
+      "plan": 21000
+    },
+    {
+      "origin": "2028-07-31",
+      "target": "2028-08",
+      "source": {
+        "month": "2028-06",
+        "release": "2028-07-05",
+        "version": 1,
+        "value": 24000
+      },
+      "plan": 24000
+    },
+    {
+      "origin": "2028-08-31",
+      "target": "2028-09",
+      "source": {
+        "month": "2028-07",
+        "release": "2028-08-05",
+        "version": 1,
+        "value": 19000
+      },
+      "plan": 22000
+    },
+    {
+      "origin": "2028-09-30",
+      "target": "2028-10",
+      "source": {
+        "month": "2028-08",
+        "release": "2028-09-05",
+        "version": 1,
+        "value": 25500
+      },
+      "plan": 25000
+    },
+    {
+      "origin": "2028-10-31",
+      "target": "2028-11",
+      "source": {
+        "month": "2028-09",
+        "release": "2028-10-05",
+        "version": 1,
+        "value": 19500
+      },
+      "plan": 23000
+    },
+    {
+      "origin": "2028-11-30",
+      "target": "2028-12",
+      "source": {
+        "month": "2028-10",
+        "release": "2028-11-05",
+        "version": 1,
+        "value": 21000
+      },
+      "plan": 26000
+    }
+  ],
+  "paired": [
+    {
+      "target": "2028-03",
+      "actual": 21000,
+      "carry": 1000,
+      "plan": 2000,
+      "invalid_shift": 1000,
+      "unavailable": true
+    },
+    {
+      "target": "2028-04",
+      "actual": 22500,
+      "carry": 2500,
+      "plan": 500,
+      "invalid_shift": 1500,
+      "unavailable": true
+    },
+    {
+      "target": "2028-05",
+      "actual": 18500,
+      "carry": -2500,
+      "plan": -1500,
+      "invalid_shift": -4000,
+      "unavailable": true
+    },
+    {
+      "target": "2028-06",
+      "actual": 24000,
+      "carry": 1500,
+      "plan": 1000,
+      "invalid_shift": 5500,
+      "unavailable": true
+    },
+    {
+      "target": "2028-07",
+      "actual": 19000,
+      "carry": 500,
+      "plan": -2000,
+      "invalid_shift": -5000,
+      "unavailable": true
+    },
+    {
+      "target": "2028-08",
+      "actual": 25500,
+      "carry": 1500,
+      "plan": 1500,
+      "invalid_shift": 6500,
+      "unavailable": true
+    },
+    {
+      "target": "2028-09",
+      "actual": 19500,
+      "carry": 500,
+      "plan": -2500,
+      "invalid_shift": -6000,
+      "unavailable": true
+    },
+    {
+      "target": "2028-10",
+      "actual": 21000,
+      "carry": -4500,
+      "plan": -4000,
+      "invalid_shift": 1500,
+      "unavailable": true
+    },
+    {
+      "target": "2028-11",
+      "actual": 26500,
+      "carry": 7000,
+      "plan": 3500,
+      "invalid_shift": 5500,
+      "unavailable": true
+    },
+    {
+      "target": "2028-12",
+      "actual": 25500,
+      "carry": 4500,
+      "plan": -500,
+      "invalid_shift": -1000,
+      "unavailable": true
+    }
+  ],
+  "totals": {
+    "carry": {
+      "signed": 12000,
+      "absolute": 26000
+    },
+    "plan": {
+      "signed": -2000,
+      "absolute": 19000
+    },
+    "invalid_shift": {
+      "signed": 5500,
+      "absolute": 37500
+    }
+  }
+}

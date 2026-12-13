@@ -1,0 +1,6 @@
+# G · The December committee
+After 2.11, allow 30 minutes with paper, calendar and calculator only. Draw separate dated tracks before calculating. This is a separate pool. The branch treasurer alone can approve a paper for the meeting. A clerk has already printed a recommendation saying that the bank is better off in December. Decide what can be said for December alone, for the two months and for cash available by the December close.
+
+Prepared 31 October 2026. Constant balances. The £12m loan starts 1 November at 3.6%. Savings of £9m cost 2.4%, the rest is free. Actual/360. Include 1 November through 31 December. Pay funding at each calendar close. Collect all loan interest 4 January 2027. No opening interest. The higher path moves at the opening of 12 November and immediately adds 60 bp to savings. The loan observation on 4 December captures 90 bp more, effective 8 December. Repeat with 6 December as the effective date. All dates agreed, no roll. No other flows.
+
+Submit origin and window __. Draw advance / reference / effective date / earnings / payment __. Two earned levels and difference __. Cash change plus unpaid change __. Later receipt __. Explain the revised result and name the document needed to withdraw the earlier recommendation __. Orally defend a decision if the notice says only December.

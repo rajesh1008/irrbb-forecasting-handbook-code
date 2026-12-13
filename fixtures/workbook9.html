@@ -1,0 +1,41 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mereford • Policy comparison</title>
+<style>body{font:17px/1.5 system-ui;color:#183752;background:#f1f6f9;max-width:870px;margin:auto;padding:4vw}header,small{color:#006a64;font-weight:700}h1{font: bold 2.1em Georgia}section{background:white;border-radius:9px;padding:1em;margin:1em 0;overflow:auto}select{font:inherit;padding:.4em;max-width:100%}output{display:block;font-size:1.45em;font-weight:700;color:#006a64;margin:.6em 0}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.5em;border-bottom:1px solid #cedae3}th:first-child,td:first-child{text-align:left}details{border-left:5px solid #aa4128;padding-left:1em}summary{cursor:pointer;font-weight:700}#bad{color:#963923}</style>
+<header>BOOK 04 &nbsp; / &nbsp; INVESTIGATION TWO</header>
+<h1>Where did the principal go?</h1>
+<p>Mereford domestic · 31 March 2027 · 12 months · GBP · M9 · P9.1</p>
+<section><label for="policy">Balance instruction &nbsp;</label><select id="policy">
+<option value="">Choose one policy</option><option value="R">R · Runoff</option><option value="F">F · Full matching</option><option value="S">S · Full at 4.50%</option><option value="D">D · Staged and migrated</option><option value="P">P · Partial</option><option value="G">G · Growth, conditional</option><option value="G25">G25 · Smaller draw</option><option value="R,F">R and F together</option></select>
+<output id="answer" aria-live="polite"></output><p id="levels"></p>
+<table><caption>Principal in £m and net interest in £</caption><thead><tr><th>Quarter</th><th>Loans</th><th>Cash</th><th>Premium</th><th>Base</th><th>Rise</th></tr></thead><tbody id="detail"></tbody></table>
+</section><details><summary>Reproduce the broken grouping</summary><p>Hide the policy key and sum R and F. Check the opening borrower register before trusting the change.</p><output id="bad"></output><p>Reject this result. The two policies count the same £100m twice. Select each separately above.</p></details>
+<p><small>Private synthetic worksheet · Offline only · No service connection</small></p>
+<script>
+const [facts,ledger]=/*DATA*/;
+const money=x=>new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0}).format(x);
+function pick(keys,records=facts) {
+ if(keys.length!==1 || !keys[0]) return null;
+ const rows=records.filter(r=>r.policy===keys[0]);
+ if(rows.length!==2 || rows.some(r=>r.book!=='Mereford domestic'||r.ccy!=='GBP'||r.months!=='12'||r.origin!=='2027-03-31'||r.edition!=='P9.1'||r.pair!=='M9'||!/^[-]?[0-9]+$/.test(r.gbp)))return null;
+ const a=rows.find(r=>r.state==='base'),b=rows.find(r=>r.state==='rise');
+ if(!a||!b)return null;
+ return [+a.gbp,+b.gbp,b.gbp-a.gbp];
+}
+function broken(){
+ const subset=facts.filter(r=>['R','F'].includes(r.policy));
+ return subset.reduce((s,r)=>s+(r.state==='rise'?1:-1)*r.gbp,0);
+}
+function refresh(){
+ const el=k=>document.getElementById(k),key=el('policy').value,v=pick(key.split(','));
+ el('answer').textContent=v?key+' · Change '+money(v[2]):'Hold — select one complete policy';
+ el('levels').textContent=v?'Base '+money(v[0])+'   /   Rise '+money(v[1]):'';
+ el('detail').replaceChildren();
+ if(v)for(const a of ledger.filter(r=>r.policy===key&&r.state==='base')){
+ const b=ledger.find(r=>r.policy===key&&r.state==='rise'&&r.q===a.q);
+ const tr=el('detail').insertRow();
+ for(const item of ['Q'+a.q,a.loan,a.cash,a.premium,money(a.net),money(b.net)])tr.insertCell().textContent=item;
+ }
+ el('bad').textContent='Invalid sum '+money(broken());
+}
+document.getElementById('policy').onchange=refresh;refresh();
+</script></html>

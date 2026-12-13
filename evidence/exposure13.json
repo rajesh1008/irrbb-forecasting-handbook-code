@@ -1,0 +1,601 @@
+{
+  "rolling": [
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-01-01",
+      "shock_start": "2028-01-01",
+      "excluded_end": "2029-01-01",
+      "protected": [],
+      "base": [
+        228450,
+        219600,
+        27500,
+        177000,
+        109800
+      ],
+      "changed": [
+        265150,
+        219600,
+        55000,
+        207600,
+        109800
+      ],
+      "gross_change": [
+        36700,
+        0,
+        27500,
+        30600,
+        0
+      ],
+      "base_net": 188750,
+      "changed_net": 222350,
+      "delta": 33600
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-02-01",
+      "shock_start": "2028-02-01",
+      "excluded_end": "2029-02-01",
+      "protected": [],
+      "base": [
+        211400,
+        219600,
+        30600,
+        178240,
+        109800
+      ],
+      "changed": [
+        251200,
+        219600,
+        61200,
+        211940,
+        109800
+      ],
+      "gross_change": [
+        39800,
+        0,
+        30600,
+        33700,
+        0
+      ],
+      "base_net": 173560,
+      "changed_net": 210260,
+      "delta": 36700
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-03-01",
+      "shock_start": "2028-03-01",
+      "excluded_end": "2029-03-01",
+      "protected": [],
+      "base": [
+        195740,
+        219000,
+        33400,
+        178960,
+        109500
+      ],
+      "changed": [
+        220040,
+        219000,
+        66800,
+        215460,
+        109500
+      ],
+      "gross_change": [
+        24300,
+        0,
+        33400,
+        36500,
+        0
+      ],
+      "base_net": 159680,
+      "changed_net": 180880,
+      "delta": 21200
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-04-01",
+      "shock_start": "2028-04-01",
+      "excluded_end": "2029-04-01",
+      "protected": [],
+      "base": [
+        178070,
+        219000,
+        36500,
+        177100,
+        109500
+      ],
+      "changed": [
+        205470,
+        219000,
+        73000,
+        186100,
+        109500
+      ],
+      "gross_change": [
+        27400,
+        0,
+        36500,
+        9000,
+        0
+      ],
+      "base_net": 146970,
+      "changed_net": 201870,
+      "delta": 54900
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-05-01",
+      "shock_start": "2028-05-01",
+      "excluded_end": "2029-05-01",
+      "protected": [],
+      "base": [
+        177470,
+        219000,
+        36500,
+        175300,
+        109500
+      ],
+      "changed": [
+        207870,
+        219000,
+        73000,
+        187300,
+        109500
+      ],
+      "gross_change": [
+        30400,
+        0,
+        36500,
+        12000,
+        0
+      ],
+      "base_net": 148170,
+      "changed_net": 203070,
+      "delta": 54900
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-06-01",
+      "shock_start": "2028-06-01",
+      "excluded_end": "2029-06-01",
+      "protected": [],
+      "base": [
+        176850,
+        219000,
+        36500,
+        173440,
+        109500
+      ],
+      "changed": [
+        210350,
+        219000,
+        73000,
+        188540,
+        109500
+      ],
+      "gross_change": [
+        33500,
+        0,
+        36500,
+        15100,
+        0
+      ],
+      "base_net": 149410,
+      "changed_net": 204310,
+      "delta": 54900
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-07-01",
+      "shock_start": "2028-07-01",
+      "excluded_end": "2029-07-01",
+      "protected": [],
+      "base": [
+        176250,
+        219000,
+        36500,
+        171640,
+        109500
+      ],
+      "changed": [
+        212750,
+        219000,
+        73000,
+        189740,
+        109500
+      ],
+      "gross_change": [
+        36500,
+        0,
+        36500,
+        18100,
+        0
+      ],
+      "base_net": 150610,
+      "changed_net": 205510,
+      "delta": 54900
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-08-01",
+      "shock_start": "2028-08-01",
+      "excluded_end": "2029-08-01",
+      "protected": [],
+      "base": [
+        178730,
+        219000,
+        36500,
+        169780,
+        109500
+      ],
+      "changed": [
+        196830,
+        219000,
+        73000,
+        190980,
+        109500
+      ],
+      "gross_change": [
+        18100,
+        0,
+        36500,
+        21200,
+        0
+      ],
+      "base_net": 154950,
+      "changed_net": 188350,
+      "delta": 33400
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-09-01",
+      "shock_start": "2028-09-01",
+      "excluded_end": "2029-09-01",
+      "protected": [],
+      "base": [
+        181210,
+        219000,
+        36500,
+        167920,
+        109500
+      ],
+      "changed": [
+        202410,
+        219000,
+        73000,
+        192220,
+        109500
+      ],
+      "gross_change": [
+        21200,
+        0,
+        36500,
+        24300,
+        0
+      ],
+      "base_net": 159290,
+      "changed_net": 192690,
+      "delta": 33400
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-10-01",
+      "shock_start": "2028-10-01",
+      "excluded_end": "2029-10-01",
+      "protected": [],
+      "base": [
+        183610,
+        219000,
+        36500,
+        166120,
+        109500
+      ],
+      "changed": [
+        207810,
+        219000,
+        73000,
+        193420,
+        109500
+      ],
+      "gross_change": [
+        24200,
+        0,
+        36500,
+        27300,
+        0
+      ],
+      "base_net": 163490,
+      "changed_net": 196890,
+      "delta": 33400
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-11-01",
+      "shock_start": "2028-11-01",
+      "excluded_end": "2029-11-01",
+      "protected": [],
+      "base": [
+        186090,
+        219000,
+        36500,
+        164260,
+        109500
+      ],
+      "changed": [
+        213390,
+        219000,
+        73000,
+        194660,
+        109500
+      ],
+      "gross_change": [
+        27300,
+        0,
+        36500,
+        30400,
+        0
+      ],
+      "base_net": 167830,
+      "changed_net": 201230,
+      "delta": 33400
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2028-12-01",
+      "shock_start": "2028-12-01",
+      "excluded_end": "2029-12-01",
+      "protected": [],
+      "base": [
+        188490,
+        219000,
+        36500,
+        162460,
+        109500
+      ],
+      "changed": [
+        218790,
+        219000,
+        73000,
+        195860,
+        109500
+      ],
+      "gross_change": [
+        30300,
+        0,
+        36500,
+        33400,
+        0
+      ],
+      "base_net": 172030,
+      "changed_net": 205430,
+      "delta": 33400
+    },
+    {
+      "origin": "2027-12-31",
+      "ticket": "original",
+      "issue": "R1",
+      "plan": "P1",
+      "currency": "GBP",
+      "rule": "H1",
+      "basis_points": 100,
+      "start": "2029-01-01",
+      "shock_start": "2029-01-01",
+      "excluded_end": "2030-01-01",
+      "protected": [],
+      "base": [
+        190970,
+        219000,
+        36500,
+        160600,
+        109500
+      ],
+      "changed": [
+        224370,
+        219000,
+        73000,
+        197100,
+        109500
+      ],
+      "gross_change": [
+        33400,
+        0,
+        36500,
+        36500,
+        0
+      ],
+      "base_net": 176370,
+      "changed_net": 209770,
+      "delta": 33400
+    }
+  ],
+  "carried": {
+    "origin": "2027-12-31",
+    "ticket": "original",
+    "issue": "R1",
+    "plan": "P1",
+    "currency": "GBP",
+    "rule": "H1",
+    "basis_points": 100,
+    "start": "2028-04-01",
+    "shock_start": "2028-01-01",
+    "excluded_end": "2029-04-01",
+    "protected": [],
+    "base": [
+      178070,
+      219000,
+      36500,
+      177100,
+      109500
+    ],
+    "changed": [
+      214570,
+      219000,
+      73000,
+      213600,
+      109500
+    ],
+    "gross_change": [
+      36500,
+      0,
+      36500,
+      36500,
+      0
+    ],
+    "base_net": 146970,
+    "changed_net": 183470,
+    "delta": 36500
+  },
+  "protected": {
+    "origin": "2027-12-31",
+    "ticket": "original",
+    "issue": "R1",
+    "plan": "P1",
+    "currency": "GBP",
+    "rule": "H1",
+    "basis_points": 100,
+    "start": "2028-04-01",
+    "shock_start": "2028-04-01",
+    "excluded_end": "2029-04-01",
+    "protected": [
+      [
+        "mortgage",
+        "2028-07-01"
+      ]
+    ],
+    "base": [
+      178070,
+      219000,
+      36500,
+      177100,
+      109500
+    ],
+    "changed": [
+      183970,
+      219000,
+      73000,
+      186100,
+      109500
+    ],
+    "gross_change": [
+      5900,
+      0,
+      36500,
+      9000,
+      0
+    ],
+    "base_net": 146970,
+    "changed_net": 180370,
+    "delta": 33400
+  },
+  "zero": {
+    "origin": "2027-12-31",
+    "ticket": "original",
+    "issue": "R1",
+    "plan": "P1",
+    "currency": "GBP",
+    "rule": "H1",
+    "basis_points": 0,
+    "start": "2028-04-01",
+    "shock_start": "2028-04-01",
+    "excluded_end": "2029-04-01",
+    "protected": [],
+    "base": [
+      178070,
+      219000,
+      36500,
+      177100,
+      109500
+    ],
+    "changed": [
+      178070,
+      219000,
+      36500,
+      177100,
+      109500
+    ],
+    "gross_change": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "base_net": 146970,
+    "changed_net": 146970,
+    "delta": 0
+  }
+}

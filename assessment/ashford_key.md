@@ -1,0 +1,5 @@
+## Worked answer E {#ash-key}
+
+For the [independent transfer](#ash-test), mortgage interest is £3m, savings cost £1.44m and fixed expense £300,000. Net income is £1.26m and the margin 2.10%. Four responsive months supply £200,000 against £240,000 of additional cost. The result is £1.22m, down £40,000. With six responsive months the income is £1.32m, up £60,000. October and November each gain £50,000. Monthly flat income is £105,000. A locked month earns £85,000 under stress and a responsive one earns £135,000.
+
+Hold the revised copy. Check the contract date, two changed rows, annual sentence, package identity and treasurer's decision. Compare the replacement in the room before clearing the issue. A different fixing rule or an amortising balance would require a new calculation. A plausible near-miss earns the correct £100,000 movement but mistakes it for the October sensitivity. It measures the difference between two stressed results. Subtract the common flat amount for the requested sensitivity.

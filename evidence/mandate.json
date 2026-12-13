@@ -1,0 +1,306 @@
+{
+  "stale": {
+    "ask_controller": false,
+    "reasons": [
+      "executive/chart version",
+      "executive/chart content",
+      "executive/commentary version",
+      "executive/commentary content"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "failed": {
+    "ask_controller": false,
+    "reasons": [
+      "job",
+      "treasury/chart version",
+      "treasury/chart content",
+      "treasury/commentary version",
+      "treasury/commentary content",
+      "executive/chart version",
+      "executive/chart content",
+      "executive/commentary version",
+      "executive/commentary content"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "wrong_cell": {
+    "ask_controller": false,
+    "reasons": [
+      "executive/chart content"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "correction": {
+    "ask_controller": false,
+    "reasons": [
+      "withdrawn"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "blind": {
+    "ask_controller": false,
+    "reasons": [
+      "treasury/commentary version",
+      "treasury/commentary content"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "recovered": {
+    "ask_controller": true,
+    "reasons": [],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "curve": {
+    "ask_controller": false,
+    "reasons": [
+      "curve"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1860,
+        "failures": [
+          "old"
+        ]
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "response": {
+    "ask_controller": false,
+    "reasons": [
+      "response"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": [
+          "late"
+        ]
+      },
+      "permission": {
+        "age_seconds": 1200,
+        "failures": []
+      }
+    }
+  },
+  "permission": {
+    "ask_controller": false,
+    "reasons": [
+      "permission"
+    ],
+    "clocks": {
+      "plan": {
+        "age_seconds": 432000,
+        "failures": []
+      },
+      "positions": {
+        "age_seconds": 14400,
+        "failures": []
+      },
+      "curve": {
+        "age_seconds": 1800,
+        "failures": []
+      },
+      "scenarios": {
+        "age_seconds": 2505600,
+        "failures": []
+      },
+      "response": {
+        "age_seconds": 604800,
+        "failures": []
+      },
+      "permission": {
+        "age_seconds": 1860,
+        "failures": [
+          "old"
+        ]
+      }
+    }
+  }
+}

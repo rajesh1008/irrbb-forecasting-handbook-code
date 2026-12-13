@@ -1,0 +1,1737 @@
+{
+  "grid": [
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2027-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2028-12-31",
+          6000,
+          "24/25",
+          "19/20",
+          "5760",
+          "5700"
+        ],
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "9/10",
+          "22/25",
+          "5400",
+          "5280"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "21/25",
+          "81/100",
+          "89040",
+          "85860"
+        ],
+        [
+          "funding",
+          "2028-12-31",
+          4000,
+          "24/25",
+          "19/20",
+          "3840",
+          "3800"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "9/10",
+          "22/25",
+          "3600",
+          "3520"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "21/25",
+          "81/100",
+          "87360",
+          "84240"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "100200",
+          "96840"
+        ],
+        "funding": [
+          "94800",
+          "91560"
+        ]
+      },
+      "base": "5400",
+      "changed": "5280",
+      "delta": "-120"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2027-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2028-12-31",
+          6000,
+          "24/25",
+          "24/25",
+          "5760",
+          "5760"
+        ],
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "9/10",
+          "9/10",
+          "5400",
+          "5400"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "21/25",
+          "21/25",
+          "89040",
+          "89040"
+        ],
+        [
+          "funding",
+          "2028-12-31",
+          4000,
+          "24/25",
+          "24/25",
+          "3840",
+          "3840"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "9/10",
+          "9/10",
+          "3600",
+          "3600"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "21/25",
+          "21/25",
+          "87360",
+          "87360"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "100200",
+          "100200"
+        ],
+        "funding": [
+          "94800",
+          "94800"
+        ]
+      },
+      "base": "5400",
+      "changed": "5400",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2027-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2028-12-31",
+          6000,
+          "24/25",
+          "97/100",
+          "5760",
+          "5820"
+        ],
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "9/10",
+          "23/25",
+          "5400",
+          "5520"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "21/25",
+          "87/100",
+          "89040",
+          "92220"
+        ],
+        [
+          "funding",
+          "2028-12-31",
+          4000,
+          "24/25",
+          "97/100",
+          "3840",
+          "3880"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "9/10",
+          "23/25",
+          "3600",
+          "3680"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "21/25",
+          "87/100",
+          "87360",
+          "90480"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "100200",
+          "103560"
+        ],
+        "funding": [
+          "94800",
+          "98040"
+        ]
+      },
+      "base": "5400",
+      "changed": "5520",
+      "delta": "120"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2028-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "15/16",
+          "371/400",
+          "5625",
+          "5565"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "7/8",
+          "171/200",
+          "92750",
+          "90630"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "15/16",
+          "371/400",
+          "3750",
+          "3710"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "7/8",
+          "171/200",
+          "91000",
+          "88920"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "98375",
+          "96195"
+        ],
+        "funding": [
+          "94750",
+          "92630"
+        ]
+      },
+      "base": "3625",
+      "changed": "3565",
+      "delta": "-60"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2028-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "15/16",
+          "15/16",
+          "5625",
+          "5625"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "7/8",
+          "7/8",
+          "92750",
+          "92750"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "15/16",
+          "15/16",
+          "3750",
+          "3750"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "7/8",
+          "7/8",
+          "91000",
+          "91000"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "98375",
+          "98375"
+        ],
+        "funding": [
+          "94750",
+          "94750"
+        ]
+      },
+      "base": "3625",
+      "changed": "3625",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2028-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "15/16",
+          "379/400",
+          "5625",
+          "5685"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "7/8",
+          "179/200",
+          "92750",
+          "94870"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "15/16",
+          "379/400",
+          "3750",
+          "3790"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "7/8",
+          "179/200",
+          "91000",
+          "93080"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "98375",
+          "100555"
+        ],
+        "funding": [
+          "94750",
+          "96870"
+        ]
+      },
+      "base": "3625",
+      "changed": "3685",
+      "delta": "60"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2029-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "14/15",
+          "277/300",
+          "296800/3",
+          "293620/3"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "14/15",
+          "277/300",
+          "291200/3",
+          "288080/3"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "296800/3",
+          "293620/3"
+        ],
+        "funding": [
+          "291200/3",
+          "288080/3"
+        ]
+      },
+      "base": "5600/3",
+      "changed": "5540/3",
+      "delta": "-20"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2029-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "14/15",
+          "14/15",
+          "296800/3",
+          "296800/3"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "14/15",
+          "14/15",
+          "291200/3",
+          "291200/3"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "296800/3",
+          "296800/3"
+        ],
+        "funding": [
+          "291200/3",
+          "291200/3"
+        ]
+      },
+      "base": "5600/3",
+      "changed": "5600/3",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2029-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2030-12-31",
+          106000,
+          "14/15",
+          "283/300",
+          "296800/3",
+          "299980/3"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "14/15",
+          "283/300",
+          "291200/3",
+          "294320/3"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "296800/3",
+          "299980/3"
+        ],
+        "funding": [
+          "291200/3",
+          "294320/3"
+        ]
+      },
+      "base": "5600/3",
+      "changed": "5660/3",
+      "delta": "20"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2030-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2030-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2030-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2031-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2031-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "standard",
+      "projection": "2031-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2027-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2028-12-31",
+          6000,
+          "24/25",
+          "19/20",
+          "5760",
+          "5700"
+        ],
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "9/10",
+          "22/25",
+          "5400",
+          "5280"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "21/25",
+          "81/100",
+          "5040",
+          "4860"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "39/50",
+          "37/50",
+          "82680",
+          "78440"
+        ],
+        [
+          "funding",
+          "2028-12-31",
+          4000,
+          "24/25",
+          "19/20",
+          "3840",
+          "3800"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "9/10",
+          "22/25",
+          "3600",
+          "3520"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "21/25",
+          "81/100",
+          "87360",
+          "84240"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "98880",
+          "94280"
+        ],
+        "funding": [
+          "94800",
+          "91560"
+        ]
+      },
+      "base": "4080",
+      "changed": "2720",
+      "delta": "-1360"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2027-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2028-12-31",
+          6000,
+          "24/25",
+          "24/25",
+          "5760",
+          "5760"
+        ],
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "9/10",
+          "9/10",
+          "5400",
+          "5400"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "21/25",
+          "21/25",
+          "5040",
+          "5040"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "39/50",
+          "39/50",
+          "82680",
+          "82680"
+        ],
+        [
+          "funding",
+          "2028-12-31",
+          4000,
+          "24/25",
+          "24/25",
+          "3840",
+          "3840"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "9/10",
+          "9/10",
+          "3600",
+          "3600"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "21/25",
+          "21/25",
+          "87360",
+          "87360"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "98880",
+          "98880"
+        ],
+        "funding": [
+          "94800",
+          "94800"
+        ]
+      },
+      "base": "4080",
+      "changed": "4080",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2027-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2028-12-31",
+          6000,
+          "24/25",
+          "97/100",
+          "5760",
+          "5820"
+        ],
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "9/10",
+          "23/25",
+          "5400",
+          "5520"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "21/25",
+          "87/100",
+          "5040",
+          "5220"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "39/50",
+          "41/50",
+          "82680",
+          "86920"
+        ],
+        [
+          "funding",
+          "2028-12-31",
+          4000,
+          "24/25",
+          "97/100",
+          "3840",
+          "3880"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "9/10",
+          "23/25",
+          "3600",
+          "3680"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "21/25",
+          "87/100",
+          "87360",
+          "90480"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "98880",
+          "103480"
+        ],
+        "funding": [
+          "94800",
+          "98040"
+        ]
+      },
+      "base": "4080",
+      "changed": "5440",
+      "delta": "1360"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2028-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "15/16",
+          "371/400",
+          "5625",
+          "5565"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "7/8",
+          "171/200",
+          "5250",
+          "5130"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/16",
+          "313/400",
+          "86125",
+          "82945"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "15/16",
+          "371/400",
+          "3750",
+          "3710"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "7/8",
+          "171/200",
+          "91000",
+          "88920"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "97000",
+          "93640"
+        ],
+        "funding": [
+          "94750",
+          "92630"
+        ]
+      },
+      "base": "2250",
+      "changed": "1010",
+      "delta": "-1240"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2028-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "15/16",
+          "15/16",
+          "5625",
+          "5625"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "7/8",
+          "7/8",
+          "5250",
+          "5250"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/16",
+          "13/16",
+          "86125",
+          "86125"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "15/16",
+          "15/16",
+          "3750",
+          "3750"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "7/8",
+          "7/8",
+          "91000",
+          "91000"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "97000",
+          "97000"
+        ],
+        "funding": [
+          "94750",
+          "94750"
+        ]
+      },
+      "base": "2250",
+      "changed": "2250",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2028-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2029-12-31",
+          6000,
+          "15/16",
+          "379/400",
+          "5625",
+          "5685"
+        ],
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "7/8",
+          "179/200",
+          "5250",
+          "5370"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/16",
+          "337/400",
+          "86125",
+          "89305"
+        ],
+        [
+          "funding",
+          "2029-12-31",
+          4000,
+          "15/16",
+          "379/400",
+          "3750",
+          "3790"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "7/8",
+          "179/200",
+          "91000",
+          "93080"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "97000",
+          "100360"
+        ],
+        "funding": [
+          "94750",
+          "96870"
+        ]
+      },
+      "base": "2250",
+      "changed": "3490",
+      "delta": "1240"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2029-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "14/15",
+          "277/300",
+          "5600",
+          "5540"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/15",
+          "127/150",
+          "275600/3",
+          "269240/3"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "14/15",
+          "277/300",
+          "291200/3",
+          "288080/3"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "292400/3",
+          "285860/3"
+        ],
+        "funding": [
+          "291200/3",
+          "288080/3"
+        ]
+      },
+      "base": "400",
+      "changed": "-740",
+      "delta": "-1140"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2029-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "14/15",
+          "14/15",
+          "5600",
+          "5600"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/15",
+          "13/15",
+          "275600/3",
+          "275600/3"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "14/15",
+          "14/15",
+          "291200/3",
+          "291200/3"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "292400/3",
+          "292400/3"
+        ],
+        "funding": [
+          "291200/3",
+          "291200/3"
+        ]
+      },
+      "base": "400",
+      "changed": "400",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2029-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2030-12-31",
+          6000,
+          "14/15",
+          "283/300",
+          "5600",
+          "5660"
+        ],
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/15",
+          "133/150",
+          "275600/3",
+          "281960/3"
+        ],
+        [
+          "funding",
+          "2030-12-31",
+          104000,
+          "14/15",
+          "283/300",
+          "291200/3",
+          "294320/3"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "292400/3",
+          "298940/3"
+        ],
+        "funding": [
+          "291200/3",
+          "294320/3"
+        ]
+      },
+      "base": "400",
+      "changed": "1540",
+      "delta": "1140"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2030-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/14",
+          "643/700",
+          "689000/7",
+          "681580/7"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "689000/7",
+          "681580/7"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "689000/7",
+      "changed": "681580/7",
+      "delta": "-1060"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2030-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/14",
+          "13/14",
+          "689000/7",
+          "689000/7"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "689000/7",
+          "689000/7"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "689000/7",
+      "changed": "689000/7",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2030-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [
+        [
+          "loan",
+          "2031-12-31",
+          106000,
+          "13/14",
+          "657/700",
+          "689000/7",
+          "696420/7"
+        ]
+      ],
+      "gross": {
+        "loan": [
+          "689000/7",
+          "696420/7"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "689000/7",
+      "changed": "696420/7",
+      "delta": "1060"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2031-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "lower_price",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2031-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "unchanged",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    },
+    {
+      "model": "V14.2",
+      "entity": "Rowan",
+      "currency": "GBP",
+      "plan": "December-A",
+      "curve": "G17",
+      "known_at": "2027-12-31T17:00:00Z",
+      "origin": "2027-12-31",
+      "term": "extended",
+      "projection": "2031-12-31",
+      "phase": "after",
+      "horizon": "remaining contracts",
+      "scenario": "higher_price",
+      "legs": [],
+      "gross": {
+        "loan": [
+          "0",
+          "0"
+        ],
+        "funding": [
+          "0",
+          "0"
+        ]
+      },
+      "base": "0",
+      "changed": "0",
+      "delta": "0"
+    }
+  ],
+  "boundary": [
+    {
+      "phase": "before",
+      "resource": "reserve",
+      "base": {
+        "receipt": "99375",
+        "cash": 102000,
+        "old": 102000,
+        "new": "0",
+        "net": "99375"
+      },
+      "changed": {
+        "receipt": "95400",
+        "cash": 102000,
+        "old": 102000,
+        "new": "0",
+        "net": "95400"
+      },
+      "delta": "-3975"
+    },
+    {
+      "phase": "before",
+      "resource": "locked",
+      "base": {
+        "receipt": "99375",
+        "cash": 0,
+        "old": 102000,
+        "new": "0",
+        "net": "-2625"
+      },
+      "changed": {
+        "receipt": "95400",
+        "cash": 0,
+        "old": 102000,
+        "new": "0",
+        "net": "-6600"
+      },
+      "delta": "-3975"
+    },
+    {
+      "phase": "before",
+      "resource": "new",
+      "base": {
+        "receipt": "99375",
+        "cash": 0,
+        "old": 102000,
+        "new": "0",
+        "net": "-2625"
+      },
+      "changed": {
+        "receipt": "95400",
+        "cash": 0,
+        "old": 102000,
+        "new": "0",
+        "net": "-6600"
+      },
+      "delta": "-3975"
+    },
+    {
+      "phase": "after",
+      "resource": "reserve",
+      "base": {
+        "receipt": "99375",
+        "cash": 0,
+        "old": 0,
+        "new": "0",
+        "net": "99375"
+      },
+      "changed": {
+        "receipt": "95400",
+        "cash": 0,
+        "old": 0,
+        "new": "0",
+        "net": "95400"
+      },
+      "delta": "-3975"
+    },
+    {
+      "phase": "after",
+      "resource": "locked",
+      "base": {
+        "receipt": "99375",
+        "cash": 0,
+        "old": 0,
+        "new": "102000",
+        "net": "-2625"
+      },
+      "changed": {
+        "receipt": "95400",
+        "cash": 0,
+        "old": 0,
+        "new": "97920",
+        "net": "-2520"
+      },
+      "delta": "105"
+    },
+    {
+      "phase": "after",
+      "resource": "new",
+      "base": {
+        "receipt": "99375",
+        "cash": 0,
+        "old": 0,
+        "new": "102000",
+        "net": "-2625"
+      },
+      "changed": {
+        "receipt": "95400",
+        "cash": 0,
+        "old": 0,
+        "new": "102000",
+        "net": "-6600"
+      },
+      "delta": "-3975"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "two": {
+    "minutes": 6,
+    "finish": "08:55",
+    "steps": [
+      {
+        "task": "treasury chart",
+        "who": "T",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "treasury commentary",
+        "who": "T",
+        "start": "08:53",
+        "end": "08:54"
+      },
+      {
+        "task": "executive chart",
+        "who": "E",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "executive commentary",
+        "who": "E",
+        "start": "08:53",
+        "end": "08:54"
+      }
+    ],
+    "tested": 1,
+    "permission": true,
+    "within": true,
+    "feasible": true
+  },
+  "absence": {
+    "tested": 0,
+    "feasible": false,
+    "reason": "no authorised assignment"
+  },
+  "cover": {
+    "minutes": 8,
+    "finish": "08:57",
+    "steps": [
+      {
+        "task": "treasury chart",
+        "who": "R",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "treasury commentary",
+        "who": "R",
+        "start": "08:53",
+        "end": "08:54"
+      },
+      {
+        "task": "executive chart",
+        "who": "R",
+        "start": "08:54",
+        "end": "08:55"
+      },
+      {
+        "task": "executive commentary",
+        "who": "R",
+        "start": "08:55",
+        "end": "08:56"
+      }
+    ],
+    "tested": 1,
+    "permission": false,
+    "within": false,
+    "feasible": false
+  },
+  "late": {
+    "minutes": 7,
+    "finish": "08:56",
+    "steps": [
+      {
+        "task": "treasury chart",
+        "who": "T",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "treasury commentary",
+        "who": "T",
+        "start": "08:53",
+        "end": "08:54"
+      },
+      {
+        "task": "executive chart",
+        "who": "E",
+        "start": "08:53",
+        "end": "08:54"
+      },
+      {
+        "task": "executive commentary",
+        "who": "E",
+        "start": "08:54",
+        "end": "08:55"
+      }
+    ],
+    "tested": 1,
+    "permission": false,
+    "within": false,
+    "feasible": false
+  },
+  "flex": {
+    "minutes": 6,
+    "finish": "08:55",
+    "steps": [
+      {
+        "task": "treasury chart",
+        "who": "T",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "treasury commentary",
+        "who": "T",
+        "start": "08:53",
+        "end": "08:54"
+      },
+      {
+        "task": "executive chart",
+        "who": "R",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "executive commentary",
+        "who": "R",
+        "start": "08:53",
+        "end": "08:54"
+      }
+    ],
+    "tested": 4,
+    "permission": true,
+    "within": true,
+    "feasible": true
+  },
+  "fast": {
+    "minutes": 6,
+    "finish": "08:55",
+    "steps": [
+      {
+        "task": "treasury chart",
+        "who": "R",
+        "start": "08:50",
+        "end": "08:51"
+      },
+      {
+        "task": "treasury commentary",
+        "who": "R",
+        "start": "08:51",
+        "end": "08:52"
+      },
+      {
+        "task": "executive chart",
+        "who": "R",
+        "start": "08:52",
+        "end": "08:53"
+      },
+      {
+        "task": "executive commentary",
+        "who": "R",
+        "start": "08:53",
+        "end": "08:54"
+      }
+    ],
+    "tested": 1,
+    "permission": true,
+    "within": true,
+    "feasible": true
+  }
+}

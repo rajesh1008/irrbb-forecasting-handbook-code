@@ -1,0 +1,9 @@
+## Examination III · Fir and the borrowed fortnight {#exam-three}
+
+Work alone after Chapters 11–15. Allow 65 minutes including fifteen minutes for a change and a two minute oral defence. Use paper, a calculator and local standard-library Python with its offline language reference. Start with a blank file. Submit executable source, tests, raw output, an independently drawn daily cash or accrual record, a signed comparison and a recommendation. Record actual time and assistance. Experienced readers can attempt the assessment directly. Read only this packet.
+
+At the close before a thirty day month Fir has one £3.65 million loan earning six per cent and equal savings costing two per cent. Use simple annual rates over a fixed 365 denominator. Both balances are constant. Accrue interest from opening through close each day. No other income, repricing or fees. A proposed rise adds 100 bp to the loan from the opening of day sixteen. The committee may grant an extra 25, 50 or 75 bp on savings from day one. The treasurer must review the package if any monthly net interest change against unchanged terms is below minus £500. There are no assigned probabilities.
+
+Implement dated accrual and compare it with a shortcut that gives the loan the whole month of extra income while respecting the stated savings dates. Recover gross amounts and levels for every offer. Derive the error by a second route and test dates at both ends, an invalid date and a zero rate change. State the limits of the method. Give the treasurer a labelled range, a disposition and one fact that would reverse it. Would a percentage of offers inside the boundary measure empirical forecast coverage?
+
+**Examiner reveal after collecting the initial answer.** Move only the loan increase to day one. Repeat the comparison. Then find the latest effective loan day that avoids review on the original thirty day schedule, proving the result on both sides of the boundary.

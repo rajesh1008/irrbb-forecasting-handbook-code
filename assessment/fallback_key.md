@@ -1,0 +1,3 @@
+## Contingency dispositions {#contingency-key}
+
+R. At 08.55 record M2 withdrawn and an explicitly restricted C1/X1/W1 discussion with the controller and chair, gain £680,000 under M1, subject to their recorded approval. At 08.56 stop use of both, preserve the first decision, notify recipients and trace actions. P1 is shared. Seek the signed scope and a reviewed replacement. S. The inclusive warning invalidates both. With a later warning the permission was already 31 minutes old at the decision. Keep the figure absent in both cases. New access evidence alone cannot cure a subsequent curve withdrawal. Reopen with authorised inputs, observations and a new time window.

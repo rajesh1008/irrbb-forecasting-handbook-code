@@ -1,0 +1,4 @@
+# H · New notice, delayed retest
+A week after G, take 25 minutes with a blank sheet, calendar and calculator. Same role, accrual conventions and month-end funding rule. The forecast at 31 January 2027 covers February and March. Loan £24m at 3%, savings £18m at 2%, remainder at fixed 1.8%. Balances constant. No opening interest. Collect both months of loan interest on 6 April. Savings rise 40 bp on 10 February when the shock arrives. The price applicable from 1 March takes a 60 bp increase only if the shock has arrived by observation. The agreed observation is 9 February. A later notice shows 11 February. Its authority is unconfirmed.
+
+Deliver the five tracks, flat and higher net interest levels, month-end cumulative changes in earnings, cash and claim and a recommendation with a reversal condition. Reconstruct the final cash change after collection. Explain whether the notice can change the released page before confirmation.

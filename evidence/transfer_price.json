@@ -1,0 +1,110 @@
+[
+  {
+    "months": 0,
+    "accrued": "0",
+    "cash": "398/5",
+    "fair": "4200/53",
+    "minimum_per100": "5250/53",
+    "excess": "94/265",
+    "covers": true
+  },
+  {
+    "months": 1,
+    "accrued": "1/3",
+    "cash": "1199/15",
+    "fair": "16800/211",
+    "minimum_per100": "250945/2532",
+    "excess": "989/3165",
+    "covers": true
+  },
+  {
+    "months": 2,
+    "accrued": "2/3",
+    "cash": "1204/15",
+    "fair": "80",
+    "minimum_per100": "595/6",
+    "excess": "4/15",
+    "covers": true
+  },
+  {
+    "months": 3,
+    "accrued": "1",
+    "cash": "403/5",
+    "fair": "16800/209",
+    "minimum_per100": "82955/836",
+    "excess": "227/1045",
+    "covers": true
+  },
+  {
+    "months": 4,
+    "accrued": "4/3",
+    "cash": "1214/15",
+    "fair": "1050/13",
+    "minimum_per100": "7745/78",
+    "excess": "32/195",
+    "covers": true
+  },
+  {
+    "months": 5,
+    "accrued": "5/3",
+    "cash": "1219/15",
+    "fair": "5600/69",
+    "minimum_per100": "27425/276",
+    "excess": "37/345",
+    "covers": true
+  },
+  {
+    "months": 6,
+    "accrued": "2",
+    "cash": "408/5",
+    "fair": "8400/103",
+    "minimum_per100": "20485/206",
+    "excess": "24/515",
+    "covers": true
+  },
+  {
+    "months": 7,
+    "accrued": "7/3",
+    "cash": "1229/15",
+    "fair": "3360/41",
+    "minimum_per100": "48965/492",
+    "excess": "-11/615",
+    "covers": false
+  },
+  {
+    "months": 8,
+    "accrued": "8/3",
+    "cash": "1234/15",
+    "fair": "1400/17",
+    "minimum_per100": "5080/51",
+    "excess": "-22/255",
+    "covers": false
+  },
+  {
+    "months": 9,
+    "accrued": "3",
+    "cash": "413/5",
+    "fair": "2400/29",
+    "minimum_per100": "11565/116",
+    "excess": "-23/145",
+    "covers": false
+  },
+  {
+    "months": 10,
+    "accrued": "10/3",
+    "cash": "1244/15",
+    "fair": "8400/101",
+    "minimum_per100": "60475/606",
+    "excess": "-356/1515",
+    "covers": false
+  },
+  {
+    "months": 11,
+    "accrued": "11/3",
+    "cash": "1249/15",
+    "fair": "5600/67",
+    "minimum_per100": "80315/804",
+    "excess": "-317/1005",
+    "covers": false
+  }
+]

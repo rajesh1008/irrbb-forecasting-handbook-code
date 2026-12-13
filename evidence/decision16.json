@@ -1,0 +1,498 @@
+{
+  "diagnostics": {
+    "1carry": {
+      "blocks": [
+        {
+          "n": 12,
+          "positive": 11300,
+          "negative": 3100,
+          "mae": 1200,
+          "bias": 683.3333333333334,
+          "worst": -1300,
+          "below": 0,
+          "cost": 23700,
+          "square": 22340000
+        },
+        {
+          "n": 12,
+          "positive": 6300,
+          "negative": 3600,
+          "mae": 825,
+          "bias": 225,
+          "worst": -2500,
+          "below": 1,
+          "cost": 20700,
+          "square": 13650000
+        },
+        {
+          "n": 12,
+          "positive": 10900,
+          "negative": 10600,
+          "mae": 1791.6666666666667,
+          "bias": 25,
+          "worst": -4500,
+          "below": 2,
+          "cost": 53300,
+          "square": 55410000
+        },
+        {
+          "n": 12,
+          "positive": 9500,
+          "negative": 4100,
+          "mae": 1133.3333333333333,
+          "bias": 450,
+          "worst": -1500,
+          "below": 0,
+          "cost": 25900,
+          "square": 26460000
+        }
+      ],
+      "movement": 57300,
+      "excess": 3500,
+      "exceptions": [
+        [
+          46,
+          43
+        ],
+        [
+          52,
+          51
+        ],
+        [
+          53,
+          52
+        ]
+      ]
+    },
+    "1long": {
+      "blocks": [
+        {
+          "n": 12,
+          "positive": 12000,
+          "negative": 1500,
+          "mae": 1125,
+          "bias": 875,
+          "worst": -900,
+          "below": 0,
+          "cost": 18000,
+          "square": 24570000
+        },
+        {
+          "n": 12,
+          "positive": 19800,
+          "negative": 0,
+          "mae": 1650,
+          "bias": 1650,
+          "worst": 600,
+          "below": 0,
+          "cost": 19800,
+          "square": 37215000
+        },
+        {
+          "n": 12,
+          "positive": 1200,
+          "negative": 16500,
+          "mae": 1475,
+          "bias": -1275,
+          "worst": -2700,
+          "below": 3,
+          "cost": 67200,
+          "square": 31005000
+        },
+        {
+          "n": 12,
+          "positive": 6600,
+          "negative": 900,
+          "mae": 625,
+          "bias": 475,
+          "worst": -600,
+          "below": 0,
+          "cost": 10200,
+          "square": 6975000
+        }
+      ],
+      "movement": 1500,
+      "excess": 900,
+      "exceptions": [
+        [
+          52,
+          51
+        ],
+        [
+          53,
+          52
+        ],
+        [
+          56,
+          55
+        ]
+      ]
+    },
+    "1short": {
+      "blocks": [
+        {
+          "n": 12,
+          "positive": 7500,
+          "negative": 2700,
+          "mae": 850,
+          "bias": 400,
+          "worst": -1500,
+          "below": 0,
+          "cost": 18300,
+          "square": 16920000
+        },
+        {
+          "n": 12,
+          "positive": 2700,
+          "negative": 3000,
+          "mae": 475,
+          "bias": -25,
+          "worst": -1500,
+          "below": 0,
+          "cost": 14700,
+          "square": 5490000
+        },
+        {
+          "n": 12,
+          "positive": 2100,
+          "negative": 10500,
+          "mae": 1050,
+          "bias": -700,
+          "worst": -3900,
+          "below": 2,
+          "cost": 44100,
+          "square": 32220000
+        },
+        {
+          "n": 12,
+          "positive": 6000,
+          "negative": 1800,
+          "mae": 650,
+          "bias": 350,
+          "worst": -1500,
+          "below": 0,
+          "cost": 13200,
+          "square": 9720000
+        }
+      ],
+      "movement": 13500,
+      "excess": 3200,
+      "exceptions": [
+        [
+          52,
+          51
+        ],
+        [
+          53,
+          52
+        ]
+      ]
+    },
+    "3carry": {
+      "blocks": [
+        {
+          "n": 12,
+          "positive": 16300,
+          "negative": 1500,
+          "mae": 1483.3333333333333,
+          "bias": 1233.3333333333333,
+          "worst": -700,
+          "below": 0,
+          "cost": 22300,
+          "square": 42200000
+        },
+        {
+          "n": 12,
+          "positive": 9900,
+          "negative": 1800,
+          "mae": 975,
+          "bias": 675,
+          "worst": -700,
+          "below": 0,
+          "cost": 17100,
+          "square": 15810000
+        },
+        {
+          "n": 12,
+          "positive": 10000,
+          "negative": 9700,
+          "mae": 1641.6666666666667,
+          "bias": 25,
+          "worst": -3700,
+          "below": 3,
+          "cost": 48800,
+          "square": 46190000
+        },
+        {
+          "n": 12,
+          "positive": 14400,
+          "negative": 2400,
+          "mae": 1400,
+          "bias": 1000,
+          "worst": -1300,
+          "below": 0,
+          "cost": 24000,
+          "square": 30960000
+        }
+      ],
+      "movement": 45600,
+      "excess": 2900,
+      "exceptions": [
+        [
+          52,
+          51
+        ],
+        [
+          53,
+          52
+        ],
+        [
+          54,
+          53
+        ]
+      ]
+    },
+    "3long": {
+      "blocks": [
+        {
+          "n": 12,
+          "positive": 12900,
+          "negative": 2850,
+          "mae": 1312.5,
+          "bias": 837.5,
+          "worst": -1500,
+          "below": 0,
+          "cost": 24300,
+          "square": 29677500
+        },
+        {
+          "n": 12,
+          "positive": 16050,
+          "negative": 300,
+          "mae": 1362.5,
+          "bias": 1312.5,
+          "worst": -300,
+          "below": 0,
+          "cost": 17250,
+          "square": 28462500
+        },
+        {
+          "n": 12,
+          "positive": 600,
+          "negative": 18000,
+          "mae": 1550,
+          "bias": -1450,
+          "worst": -3000,
+          "below": 4,
+          "cost": 72600,
+          "square": 36720000
+        },
+        {
+          "n": 12,
+          "positive": 4500,
+          "negative": 4800,
+          "mae": 775,
+          "bias": -25,
+          "worst": -1500,
+          "below": 0,
+          "cost": 23700,
+          "square": 10170000
+        }
+      ],
+      "movement": 1200,
+      "excess": 1900,
+      "exceptions": [
+        [
+          52,
+          51
+        ],
+        [
+          53,
+          52
+        ],
+        [
+          54,
+          53
+        ],
+        [
+          56,
+          55
+        ]
+      ]
+    },
+    "3short": {
+      "blocks": [
+        {
+          "n": 12,
+          "positive": 10500,
+          "negative": 4200,
+          "mae": 1225,
+          "bias": 525,
+          "worst": -1500,
+          "below": 0,
+          "cost": 27300,
+          "square": 26550000
+        },
+        {
+          "n": 12,
+          "positive": 3900,
+          "negative": 5400,
+          "mae": 775,
+          "bias": -125,
+          "worst": -1500,
+          "below": 0,
+          "cost": 25500,
+          "square": 8910000
+        },
+        {
+          "n": 12,
+          "positive": 3600,
+          "negative": 15900,
+          "mae": 1625,
+          "bias": -1025,
+          "worst": -3300,
+          "below": 4,
+          "cost": 67200,
+          "square": 49230000
+        },
+        {
+          "n": 12,
+          "positive": 9600,
+          "negative": 1500,
+          "mae": 925,
+          "bias": 675,
+          "worst": -600,
+          "below": 0,
+          "cost": 15600,
+          "square": 18270000
+        }
+      ],
+      "movement": 17400,
+      "excess": 4900,
+      "exceptions": [
+        [
+          52,
+          51
+        ],
+        [
+          53,
+          52
+        ],
+        [
+          54,
+          53
+        ],
+        [
+          56,
+          55
+        ]
+      ]
+    }
+  },
+  "separate": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    0
+  ],
+  "merged": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "transfers": {
+    "0": [
+      {
+        "combined": 0,
+        "used": 0,
+        "points": 20000
+      },
+      {
+        "combined": -2000,
+        "used": 0,
+        "points": 8000
+      }
+    ],
+    "2000": [
+      {
+        "combined": 0,
+        "used": 2000,
+        "points": 10000
+      },
+      {
+        "combined": -2000,
+        "used": 0,
+        "points": 8000
+      }
+    ],
+    "2400": [
+      {
+        "combined": 0,
+        "used": 2400,
+        "points": 8000
+      },
+      {
+        "combined": -2000,
+        "used": 0,
+        "points": 8000
+      }
+    ],
+    "3000": [
+      {
+        "combined": 0,
+        "used": 3000,
+        "points": 5000
+      },
+      {
+        "combined": -2000,
+        "used": 0,
+        "points": 8000
+      }
+    ],
+    "6000": [
+      {
+        "combined": 0,
+        "used": 4000,
+        "points": 0
+      },
+      {
+        "combined": -2000,
+        "used": 0,
+        "points": 8000
+      }
+    ]
+  },
+  "branch": [
+    {
+      "premium": 124000,
+      "earnings_errors": [
+        -64000,
+        0,
+        -14000
+      ],
+      "points": [
+        256000,
+        0,
+        56000
+      ]
+    },
+    {
+      "premium": 92000,
+      "earnings_errors": [
+        -32000,
+        32000,
+        18000
+      ],
+      "points": [
+        128000,
+        32000,
+        18000
+      ]
+    }
+  ]
+}

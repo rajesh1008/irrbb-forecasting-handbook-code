@@ -1,0 +1,12 @@
+{
+ "version":"B8.1",
+ "market":[["2027-03-31",400],["2027-04-01",440],["2027-05-01",460]],
+ "notices":[["2027-03-01","2027-03-02","2027-03-03","2027-03-31",200],["2027-05-06","2027-05-08","2027-05-08","2027-06-01",230]],
+ "history":{"reference":[400,400,440,440,400,400,420,420,400,400],"paid":[200,211,230,221,200,203,215,208,200]},
+ "moves":[40,0,-40,0,20,0,-20,0],
+ "early":[10,10,-20,-10,5,5,-10,-5],
+ "late":[20,10,-10,-10,10,5,-5,-5],
+ "trial":[30,0,-30,0],
+ "observed":[14,8,-8,-7],
+ "card":{"population":"Mereford ordinary GBP existing","target":"annual rate change bp","owner":"product manager","reviewer":"treasury","status":"synthetic four-review trial only","train":"late","test":"trial","current_up":"1/2","current_down":"1/4","previous":"1/4","floor":100,"discard_blocked":true,"max_input":40,"review_consecutive":true,"prior_move":0,"starting_rate":200,"timing":"monthly immediate","expiry":"after fourth review or new funding mandate"}
+}

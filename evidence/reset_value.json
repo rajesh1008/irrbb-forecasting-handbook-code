@@ -1,0 +1,158 @@
+{
+  "fixed": {
+    "base": {
+      "rate": "1/20",
+      "coupon": "4",
+      "total": "1682/441",
+      "change": "0",
+      "price": "0",
+      "payment": "0",
+      "interaction": "0",
+      "passes": true
+    },
+    "both": {
+      "rate": "1/20",
+      "coupon": "4",
+      "total": "9618/2809",
+      "change": "-483200/1238769",
+      "price": "-483200/1238769",
+      "payment": "0",
+      "interaction": "0",
+      "passes": true
+    },
+    "front": {
+      "rate": "1/20",
+      "coupon": "4",
+      "total": "97546/23373",
+      "change": "400/1113",
+      "price": "400/1113",
+      "payment": "0",
+      "interaction": "0",
+      "passes": true
+    },
+    "back": {
+      "rate": "1/20",
+      "coupon": "4",
+      "total": "180778/58989",
+      "change": "-928400/1238769",
+      "price": "-928400/1238769",
+      "payment": "0",
+      "interaction": "0",
+      "passes": false
+    },
+    "twist": {
+      "rate": "1/20",
+      "coupon": "4",
+      "total": "98534/36517",
+      "change": "-17968100/16103997",
+      "price": "-17968100/16103997",
+      "payment": "0",
+      "interaction": "0",
+      "passes": false
+    }
+  },
+  "reset": {
+    "base": {
+      "rate": "1/20",
+      "coupon": "4",
+      "total": "1682/441",
+      "change": "0",
+      "price": "0",
+      "payment": "0",
+      "interaction": "0",
+      "passes": true
+    },
+    "both": {
+      "rate": "3/50",
+      "coupon": "24/5",
+      "total": "11618/2809",
+      "change": "398800/1238769",
+      "price": "-483200/1238769",
+      "payment": "320/441",
+      "interaction": "-16880/1238769",
+      "passes": true
+    },
+    "front": {
+      "rate": "17/424",
+      "coupon": "170/53",
+      "total": "80746/23373",
+      "change": "-400/1113",
+      "price": "400/1113",
+      "payment": "-800/1113",
+      "interaction": "0",
+      "passes": true
+    },
+    "back": {
+      "rate": "184/2625",
+      "coupon": "2944/525",
+      "total": "265178/58989",
+      "change": "844000/1238769",
+      "price": "-928400/1238769",
+      "payment": "13504/9261",
+      "interaction": "-712336/26014149",
+      "passes": true
+    },
+    "twist": {
+      "rate": "209/2600",
+      "coupon": "418/65",
+      "total": "177534/36517",
+      "change": "16870900/16103997",
+      "price": "-17968100/16103997",
+      "payment": "12640/5733",
+      "interaction": "-666760/16103997",
+      "passes": true
+    }
+  },
+  "gap": {
+    "100": {
+      "rate": "183/2600",
+      "coupon": "366/65",
+      "total": "151534/36517",
+      "change": "5404900/16103997",
+      "price": "-17968100/16103997",
+      "payment": "8480/5733",
+      "interaction": "-8440/303849",
+      "passes": true
+    },
+    "200": {
+      "rate": "157/2600",
+      "coupon": "314/65",
+      "total": "125534/36517",
+      "change": "-6061100/16103997",
+      "price": "-17968100/16103997",
+      "payment": "480/637",
+      "interaction": "-25320/1789333",
+      "passes": true
+    },
+    "217": {
+      "rate": "7629/130000",
+      "coupon": "7629/1625",
+      "total": "121114/36517",
+      "change": "-8010320/16103997",
+      "price": "-17968100/16103997",
+      "payment": "18064/28665",
+      "interaction": "-952876/80519985",
+      "passes": true
+    },
+    "218": {
+      "rate": "476/8125",
+      "coupon": "7616/1625",
+      "total": "120854/36517",
+      "change": "-8124980/16103997",
+      "price": "-17968100/16103997",
+      "payment": "1984/3185",
+      "interaction": "-104656/8946665",
+      "passes": false
+    },
+    "220": {
+      "rate": "759/13000",
+      "coupon": "1518/325",
+      "total": "120334/36517",
+      "change": "-8354300/16103997",
+      "price": "-17968100/16103997",
+      "payment": "3488/5733",
+      "interaction": "-183992/16103997",
+      "passes": false
+    }
+  }
+}

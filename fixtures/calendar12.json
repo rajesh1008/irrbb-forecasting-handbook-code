@@ -1,0 +1,19 @@
+{
+ "id":"E12.2","entity":"Fenwick slice","ccy":"GBP","plan":"P1","measure":"contractual NII","basis":"simple ACT/365 fixed","exclusive_end":"2030-01-01","amount_unit":3650000,
+ "tickets":{
+ "original":["2027-12-31","2027-12-31T17:00Z","R1"],
+ "discussion":["2027-12-31","2027-12-31T18:00Z","R2"],
+ "refresh":["2028-01-31","2028-01-31T17:00Z","R3"]},
+ "versions":{
+ "R1":["2027-12-31T15:00Z","2027-12-31T16:00Z",450,250,220],
+ "R2":["2027-12-31T16:55Z","2027-12-31T17:10Z",490,250,220],
+ "R3":["2028-01-31T15:00Z","2028-01-31T16:00Z",490,230,200]},
+ "legs":{
+ "mortgage":[1,[["2028-01-01",2,500],["2028-02-15",2,550],["2028-04-01",1,550],["2028-07-01",1,"july"],["2029-02-01",1,530]]],
+ "business":[1,[["2028-01-01",1,600]]],
+ "cash":[1,[["2028-01-01",0,100],["2028-04-01",1,100]]],
+ "savings":[-1,[["2028-01-01",2,200],["2028-03-01",2,250],["2028-04-01",2,"spring"],["2029-01-01",2,"january"],["2029-02-01",2,220]]],
+ "line":[-1,[["2028-01-01",1,300]]]},
+ "resets":{"mortgage":["2028-02-15","2028-07-01","2029-02-01"],"savings":["2028-03-01","2029-01-01"]},
+ "internal_shock":"H1. 100 bp on mortgage from next eligible reset and immediately on cash. 50 bp on savings at next eligible reset. Start inclusive. Business loan and line fixed."
+}

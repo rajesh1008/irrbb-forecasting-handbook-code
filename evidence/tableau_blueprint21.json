@@ -1,0 +1,26 @@
+{
+  "workbook_name": "IRRBB_Executive_and_Treasury_v21",
+  "order_of_operations_rule": "Extract -> Data Source -> Context -> FIXED LOD -> Dimension -> INCLUDE/EXCLUDE -> Measure",
+  "calculated_fields": [
+    {
+      "name": "Portfolio_NIM",
+      "formula": "SUM([nii_gbp]) / SUM([assets_gbp])",
+      "aggregation_rule": "NON_ADDITIVE_RECALCULATE_AT_DRILLDOWN"
+    },
+    {
+      "name": "Visible_Entity_Denominator",
+      "formula": "{FIXED [currency] : SUM([assets_gbp])}",
+      "required_filter_tier": "CONTEXT_OR_DATA_SOURCE_ENTITLEMENT"
+    },
+    {
+      "name": "Delta_NII_12M",
+      "formula": "SUM(IF [metric_id]='DELTA_NII' THEN [amount_gbp] END)",
+      "aggregation_rule": "ADDITIVE_ONLY_WITHIN_SINGLE_ORIGIN_SNAPSHOT_HORIZON_SCENARIO_POLICY"
+    }
+  ],
+  "sheets": [
+    "Executive_Summary",
+    "Desk_Drilldown",
+    "Horizon_and_Policy_Audit"
+  ]
+}

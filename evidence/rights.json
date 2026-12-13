@@ -1,0 +1,499 @@
+{
+  "7765-0": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1553/20",
+        "value": "1553/20"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1553/20",
+        "value": "-1553/20"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-400/103"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "400/103"
+      }
+    ],
+    "before": "8400/103",
+    "after": "167959/2060",
+    "buyer": "41/2060",
+    "margin": "-41/2060",
+    "required": "8000/103",
+    "covers": false,
+    "loss": "0"
+  },
+  "7765-30": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1553/20",
+        "value": "1553/20"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1553/20",
+        "value": "-1553/20"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-04-30",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-365000/94451"
+      },
+      {
+        "day": "2030-04-30",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "365000/94451"
+      }
+    ],
+    "before": "8400/103",
+    "after": "153982403/1889020",
+    "buyer": "73597/1889020",
+    "margin": "-73597/1889020",
+    "required": "7337800/94451",
+    "covers": false,
+    "loss": "1800/94451"
+  },
+  "7765-90": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1553/20",
+        "value": "1553/20"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1553/20",
+        "value": "-1553/20"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-06-29",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-182500/47689"
+      },
+      {
+        "day": "2030-06-29",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "182500/47689"
+      }
+    ],
+    "before": "8400/103",
+    "after": "77711017/953780",
+    "buyer": "72983/953780",
+    "margin": "-72983/953780",
+    "required": "3706700/47689",
+    "covers": false,
+    "loss": "2700/47689"
+  },
+  "7765-180": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1553/20",
+        "value": "1553/20"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1553/20",
+        "value": "-1553/20"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-09-27",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-730000/193537"
+      },
+      {
+        "day": "2030-09-27",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "730000/193537"
+      }
+    ],
+    "before": "8400/103",
+    "after": "315162961/3870740",
+    "buyer": "509039/3870740",
+    "margin": "-509039/3870740",
+    "required": "15053600/193537",
+    "covers": false,
+    "loss": "21600/193537"
+  },
+  "7768-0": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1942/25",
+        "value": "1942/25"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1942/25",
+        "value": "-1942/25"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-400/103"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "400/103"
+      }
+    ],
+    "before": "8400/103",
+    "after": "210026/2575",
+    "buyer": "-26/2575",
+    "margin": "26/2575",
+    "required": "8000/103",
+    "covers": true,
+    "loss": "0"
+  },
+  "7768-30": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1942/25",
+        "value": "1942/25"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1942/25",
+        "value": "-1942/25"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-04-30",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-365000/94451"
+      },
+      {
+        "day": "2030-04-30",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "365000/94451"
+      }
+    ],
+    "before": "8400/103",
+    "after": "192548842/2361275",
+    "buyer": "21158/2361275",
+    "margin": "-21158/2361275",
+    "required": "7337800/94451",
+    "covers": false,
+    "loss": "1800/94451"
+  },
+  "7768-90": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1942/25",
+        "value": "1942/25"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1942/25",
+        "value": "-1942/25"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-06-29",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-182500/47689"
+      },
+      {
+        "day": "2030-06-29",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "182500/47689"
+      }
+    ],
+    "before": "8400/103",
+    "after": "97174538/1192225",
+    "buyer": "55462/1192225",
+    "margin": "-55462/1192225",
+    "required": "3706700/47689",
+    "covers": false,
+    "loss": "2700/47689"
+  },
+  "7768-180": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "1942/25",
+        "value": "1942/25"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-1942/25",
+        "value": "-1942/25"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-09-27",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-730000/193537"
+      },
+      {
+        "day": "2030-09-27",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "730000/193537"
+      }
+    ],
+    "before": "8400/103",
+    "after": "394098854/4838425",
+    "buyer": "491146/4838425",
+    "margin": "-491146/4838425",
+    "required": "15053600/193537",
+    "covers": false,
+    "loss": "21600/193537"
+  },
+  "7770-0": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "777/10",
+        "value": "777/10"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-777/10",
+        "value": "-777/10"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-400/103"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "400/103"
+      }
+    ],
+    "before": "8400/103",
+    "after": "84031/1030",
+    "buyer": "-31/1030",
+    "margin": "31/1030",
+    "required": "8000/103",
+    "covers": true,
+    "loss": "0"
+  },
+  "7770-30": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "777/10",
+        "value": "777/10"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-777/10",
+        "value": "-777/10"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-04-30",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-365000/94451"
+      },
+      {
+        "day": "2030-04-30",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "365000/94451"
+      }
+    ],
+    "before": "8400/103",
+    "after": "77038427/944510",
+    "buyer": "-10427/944510",
+    "margin": "10427/944510",
+    "required": "7337800/94451",
+    "covers": true,
+    "loss": "1800/94451"
+  },
+  "7770-90": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "777/10",
+        "value": "777/10"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-777/10",
+        "value": "-777/10"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-06-29",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-182500/47689"
+      },
+      {
+        "day": "2030-06-29",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "182500/47689"
+      }
+    ],
+    "before": "8400/103",
+    "after": "38879353/476890",
+    "buyer": "12647/476890",
+    "margin": "-12647/476890",
+    "required": "3706700/47689",
+    "covers": false,
+    "loss": "2700/47689"
+  },
+  "7770-180": {
+    "ledger": [
+      {
+        "day": "2029-09-30",
+        "kind": "seller receives",
+        "amount": "777/10",
+        "value": "777/10"
+      },
+      {
+        "day": "2029-09-30",
+        "kind": "buyer pays",
+        "amount": "-777/10",
+        "value": "-777/10"
+      },
+      {
+        "day": "2030-03-31",
+        "kind": "buyer collects",
+        "amount": 84,
+        "value": "8400/103"
+      },
+      {
+        "day": "2030-09-27",
+        "kind": "buyer remits",
+        "amount": -4,
+        "value": "-730000/193537"
+      },
+      {
+        "day": "2030-09-27",
+        "kind": "seller receives",
+        "amount": 4,
+        "value": "730000/193537"
+      }
+    ],
+    "before": "8400/103",
+    "after": "157678249/1935370",
+    "buyer": "157751/1935370",
+    "margin": "-157751/1935370",
+    "required": "15053600/193537",
+    "covers": false,
+    "loss": "21600/193537"
+  },
+  "latest": {
+    "7765": null,
+    "7768": 15,
+    "7770": 47
+  }
+}

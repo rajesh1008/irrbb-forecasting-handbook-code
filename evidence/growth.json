@@ -1,0 +1,456 @@
+{
+  "group": {
+    "mix": {
+      "base": 4080000,
+      "down": 3360000,
+      "loss": 720000,
+      "cap_margin": -70000,
+      "floor_margin": 10000,
+      "passes": false
+    },
+    "full": {
+      "base": 3950000,
+      "down": 3350000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 0,
+      "passes": true
+    },
+    "quote": {
+      "base": 3940000,
+      "down": 3340000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -10000,
+      "passes": false
+    }
+  },
+  "branch": {
+    "partial": {
+      "base": 384000,
+      "down": 321000,
+      "loss": 63000,
+      "cap_margin": -3000,
+      "floor_margin": 1000,
+      "passes": false
+    },
+    "full": {
+      "base": 360000,
+      "down": 315000,
+      "loss": 45000,
+      "cap_margin": 15000,
+      "floor_margin": -5000,
+      "passes": false
+    }
+  },
+  "quotes": {
+    "200": {
+      "base": 4000000,
+      "down": 3400000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 50000,
+      "passes": true
+    },
+    "201": {
+      "base": 3998000,
+      "down": 3398000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 48000,
+      "passes": true
+    },
+    "202": {
+      "base": 3996000,
+      "down": 3396000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 46000,
+      "passes": true
+    },
+    "203": {
+      "base": 3994000,
+      "down": 3394000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 44000,
+      "passes": true
+    },
+    "204": {
+      "base": 3992000,
+      "down": 3392000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 42000,
+      "passes": true
+    },
+    "205": {
+      "base": 3990000,
+      "down": 3390000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 40000,
+      "passes": true
+    },
+    "206": {
+      "base": 3988000,
+      "down": 3388000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 38000,
+      "passes": true
+    },
+    "207": {
+      "base": 3986000,
+      "down": 3386000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 36000,
+      "passes": true
+    },
+    "208": {
+      "base": 3984000,
+      "down": 3384000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 34000,
+      "passes": true
+    },
+    "209": {
+      "base": 3982000,
+      "down": 3382000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 32000,
+      "passes": true
+    },
+    "210": {
+      "base": 3980000,
+      "down": 3380000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 30000,
+      "passes": true
+    },
+    "211": {
+      "base": 3978000,
+      "down": 3378000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 28000,
+      "passes": true
+    },
+    "212": {
+      "base": 3976000,
+      "down": 3376000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 26000,
+      "passes": true
+    },
+    "213": {
+      "base": 3974000,
+      "down": 3374000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 24000,
+      "passes": true
+    },
+    "214": {
+      "base": 3972000,
+      "down": 3372000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 22000,
+      "passes": true
+    },
+    "215": {
+      "base": 3970000,
+      "down": 3370000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 20000,
+      "passes": true
+    },
+    "216": {
+      "base": 3968000,
+      "down": 3368000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 18000,
+      "passes": true
+    },
+    "217": {
+      "base": 3966000,
+      "down": 3366000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 16000,
+      "passes": true
+    },
+    "218": {
+      "base": 3964000,
+      "down": 3364000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 14000,
+      "passes": true
+    },
+    "219": {
+      "base": 3962000,
+      "down": 3362000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 12000,
+      "passes": true
+    },
+    "220": {
+      "base": 3960000,
+      "down": 3360000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 10000,
+      "passes": true
+    },
+    "221": {
+      "base": 3958000,
+      "down": 3358000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 8000,
+      "passes": true
+    },
+    "222": {
+      "base": 3956000,
+      "down": 3356000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 6000,
+      "passes": true
+    },
+    "223": {
+      "base": 3954000,
+      "down": 3354000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 4000,
+      "passes": true
+    },
+    "224": {
+      "base": 3952000,
+      "down": 3352000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 2000,
+      "passes": true
+    },
+    "225": {
+      "base": 3950000,
+      "down": 3350000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": 0,
+      "passes": true
+    },
+    "226": {
+      "base": 3948000,
+      "down": 3348000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -2000,
+      "passes": false
+    },
+    "227": {
+      "base": 3946000,
+      "down": 3346000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -4000,
+      "passes": false
+    },
+    "228": {
+      "base": 3944000,
+      "down": 3344000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -6000,
+      "passes": false
+    },
+    "229": {
+      "base": 3942000,
+      "down": 3342000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -8000,
+      "passes": false
+    },
+    "230": {
+      "base": 3940000,
+      "down": 3340000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -10000,
+      "passes": false
+    },
+    "231": {
+      "base": 3938000,
+      "down": 3338000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -12000,
+      "passes": false
+    },
+    "232": {
+      "base": 3936000,
+      "down": 3336000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -14000,
+      "passes": false
+    },
+    "233": {
+      "base": 3934000,
+      "down": 3334000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -16000,
+      "passes": false
+    },
+    "234": {
+      "base": 3932000,
+      "down": 3332000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -18000,
+      "passes": false
+    },
+    "235": {
+      "base": 3930000,
+      "down": 3330000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -20000,
+      "passes": false
+    },
+    "236": {
+      "base": 3928000,
+      "down": 3328000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -22000,
+      "passes": false
+    },
+    "237": {
+      "base": 3926000,
+      "down": 3326000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -24000,
+      "passes": false
+    },
+    "238": {
+      "base": 3924000,
+      "down": 3324000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -26000,
+      "passes": false
+    },
+    "239": {
+      "base": 3922000,
+      "down": 3322000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -28000,
+      "passes": false
+    },
+    "240": {
+      "base": 3920000,
+      "down": 3320000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -30000,
+      "passes": false
+    },
+    "241": {
+      "base": 3918000,
+      "down": 3318000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -32000,
+      "passes": false
+    },
+    "242": {
+      "base": 3916000,
+      "down": 3316000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -34000,
+      "passes": false
+    },
+    "243": {
+      "base": 3914000,
+      "down": 3314000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -36000,
+      "passes": false
+    },
+    "244": {
+      "base": 3912000,
+      "down": 3312000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -38000,
+      "passes": false
+    },
+    "245": {
+      "base": 3910000,
+      "down": 3310000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -40000,
+      "passes": false
+    },
+    "246": {
+      "base": 3908000,
+      "down": 3308000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -42000,
+      "passes": false
+    },
+    "247": {
+      "base": 3906000,
+      "down": 3306000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -44000,
+      "passes": false
+    },
+    "248": {
+      "base": 3904000,
+      "down": 3304000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -46000,
+      "passes": false
+    },
+    "249": {
+      "base": 3902000,
+      "down": 3302000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -48000,
+      "passes": false
+    },
+    "250": {
+      "base": 3900000,
+      "down": 3300000,
+      "loss": 600000,
+      "cap_margin": 50000,
+      "floor_margin": -50000,
+      "passes": false
+    }
+  }
+}

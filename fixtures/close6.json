@@ -1,0 +1,6 @@
+{
+ "id":"R6","origin":"2026-05-29T18:00Z","close":"2026-06-01","opening":{"A0":20,"B0":30,"C0":10,"D0":40},
+ "cash":5,"funding":[80,25],"end":{"A0":["maturity",20],"B0":["scheduled",3],"C0":["early",10]},
+ "links":[["A0","A1",16]],"starts":[["A1","renewal",16],["E1","new",12]],
+ "payments":{"A0":4,"B0":3,"C0":10,"E1":-12}
+}

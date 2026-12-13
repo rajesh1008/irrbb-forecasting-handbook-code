@@ -1,0 +1,377 @@
+{
+  "original": {
+    "packet": {
+      "rows": [
+        [
+          1,
+          "L1",
+          "loan",
+          100,
+          500,
+          "draw-701"
+        ],
+        [
+          2,
+          "D1A",
+          "deposit",
+          80,
+          200,
+          "account-900"
+        ],
+        [
+          3,
+          "F1",
+          "other",
+          20,
+          0,
+          "source-10"
+        ]
+      ],
+      "register": [
+        "draw-701",
+        "account-900",
+        "source-10"
+      ],
+      "case": "original",
+      "scope": [
+        "2026-03-31T18:00:00Z",
+        "D1",
+        "GBP",
+        "2026-03-31"
+      ]
+    },
+    "digest": "51113e429ee05afeab3772d0a94ccfa520b2e0185387ef99ab0d59a8a310c0a2",
+    "missing": [],
+    "unexpected": [],
+    "gap_m": 0,
+    "errors": [],
+    "decision": "ready for review",
+    "result": {
+      "base": 3400000,
+      "shock": 4000000,
+      "delta": 600000
+    }
+  },
+  "repeat": {
+    "packet": {
+      "rows": [
+        [
+          1,
+          "L1",
+          "loan",
+          100,
+          500,
+          "draw-701"
+        ],
+        [
+          2,
+          "D1A",
+          "deposit",
+          80,
+          200,
+          "account-900"
+        ],
+        [
+          3,
+          "F1",
+          "other",
+          20,
+          0,
+          "source-10"
+        ],
+        [
+          4,
+          "L1",
+          "loan",
+          100,
+          500,
+          "draw-701"
+        ]
+      ],
+      "register": [
+        "draw-701",
+        "account-900",
+        "source-10"
+      ],
+      "case": "repeat",
+      "scope": [
+        "2026-03-31T18:00:00Z",
+        "D1",
+        "GBP",
+        "2026-03-31"
+      ]
+    },
+    "digest": "cb035584cc9c805c74ea890ad9805330b2620a2b41910b490dae3fddae32d8e3",
+    "missing": [],
+    "unexpected": [],
+    "gap_m": 100,
+    "errors": [
+      "position L1",
+      "ticket draw-701",
+      "funding"
+    ],
+    "decision": "hold",
+    "result": null
+  },
+  "unfunded": {
+    "packet": {
+      "rows": [
+        [
+          1,
+          "L1",
+          "loan",
+          100,
+          500,
+          "draw-701"
+        ],
+        [
+          2,
+          "D1A",
+          "deposit",
+          80,
+          200,
+          "account-900"
+        ],
+        [
+          3,
+          "F1",
+          "other",
+          20,
+          0,
+          "source-10"
+        ],
+        [
+          4,
+          "L2",
+          "loan",
+          100,
+          500,
+          "draw-702"
+        ]
+      ],
+      "register": [
+        "draw-701",
+        "draw-702",
+        "account-900",
+        "source-10",
+        "note-44"
+      ],
+      "case": "unfunded",
+      "scope": [
+        "2026-03-31T18:00:00Z",
+        "D1",
+        "GBP",
+        "2026-03-31"
+      ]
+    },
+    "digest": "9e82d7282982c1c8d335979d257df703db0ea3f95df7ddd294ed5d8a6fa0c888",
+    "missing": [
+      "note-44"
+    ],
+    "unexpected": [],
+    "gap_m": 100,
+    "errors": [
+      "coverage",
+      "funding"
+    ],
+    "decision": "hold",
+    "result": null
+  },
+  "funded": {
+    "packet": {
+      "rows": [
+        [
+          1,
+          "L1",
+          "loan",
+          100,
+          500,
+          "draw-701"
+        ],
+        [
+          2,
+          "D1A",
+          "deposit",
+          80,
+          200,
+          "account-900"
+        ],
+        [
+          3,
+          "F1",
+          "other",
+          20,
+          0,
+          "source-10"
+        ],
+        [
+          4,
+          "L2",
+          "loan",
+          100,
+          500,
+          "draw-702"
+        ],
+        [
+          5,
+          "F2",
+          "fixed",
+          100,
+          300,
+          "note-44"
+        ]
+      ],
+      "register": [
+        "draw-701",
+        "draw-702",
+        "account-900",
+        "source-10",
+        "note-44"
+      ],
+      "case": "funded",
+      "scope": [
+        "2026-03-31T18:00:00Z",
+        "D1",
+        "GBP",
+        "2026-03-31"
+      ]
+    },
+    "digest": "c1dcedab3e88e1e4ae433ea6aa31153b3e3245e25ab3132860cd6308a26b6e65",
+    "missing": [],
+    "unexpected": [],
+    "gap_m": 0,
+    "errors": [],
+    "decision": "ready for review",
+    "result": {
+      "base": 5400000,
+      "shock": 7000000,
+      "delta": 1600000
+    }
+  },
+  "omitted_pair": {
+    "packet": {
+      "rows": [
+        [
+          1,
+          "L1",
+          "loan",
+          100,
+          500,
+          "draw-701"
+        ],
+        [
+          2,
+          "D1A",
+          "deposit",
+          80,
+          200,
+          "account-900"
+        ],
+        [
+          3,
+          "F1",
+          "other",
+          20,
+          0,
+          "source-10"
+        ]
+      ],
+      "register": [
+        "draw-701",
+        "draw-702",
+        "account-900",
+        "source-10",
+        "note-44"
+      ],
+      "case": "original",
+      "scope": [
+        "2026-03-31T18:00:00Z",
+        "D1",
+        "GBP",
+        "2026-03-31"
+      ]
+    },
+    "digest": "ed506bb9a98271179a8c339abcda60aece90f41db4cf28b912cf1c57ed25d416",
+    "missing": [
+      "draw-702",
+      "note-44"
+    ],
+    "unexpected": [],
+    "gap_m": 0,
+    "errors": [
+      "coverage"
+    ],
+    "decision": "hold",
+    "result": null
+  },
+  "diagnostic_only_unsafe_repeat": {
+    "base": 8400000,
+    "shock": 10000000,
+    "delta": 1600000
+  },
+  "sql_loan_totals_m": [
+    100,
+    200
+  ],
+  "history": [
+    {
+      "asof": "2026-03-31T18:00:00Z",
+      "version": "R1",
+      "result": {
+        "base": 3400000,
+        "shock": 4000000,
+        "delta": 600000
+      }
+    },
+    {
+      "asof": "2026-04-01T08:09:59Z",
+      "version": "R1",
+      "result": {
+        "base": 3400000,
+        "shock": 4000000,
+        "delta": 600000
+      }
+    },
+    {
+      "asof": "2026-04-01T08:10:00Z",
+      "version": "R2",
+      "result": {
+        "base": 3150000,
+        "shock": 3750000,
+        "delta": 600000
+      }
+    }
+  ],
+  "tier": [
+    {
+      "base": 3400000,
+      "extra_cost": 350000,
+      "delta": 650000,
+      "shock": 4050000
+    },
+    {
+      "base": 1700000,
+      "extra_cost": 100000,
+      "delta": 400000,
+      "shock": 2100000
+    },
+    {
+      "base": 3400000,
+      "extra_cost": 200000,
+      "delta": 800000,
+      "shock": 4200000
+    },
+    {
+      "base": 6800000,
+      "extra_cost": 950000,
+      "delta": 1050000,
+      "shock": 7850000
+    },
+    {
+      "base": 6800000,
+      "extra_cost": 700000,
+      "delta": 1300000,
+      "shock": 8100000
+    }
+  ]
+}
