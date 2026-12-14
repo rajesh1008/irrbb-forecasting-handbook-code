@@ -5,7 +5,7 @@ Allow 90 minutes. The candidate plays **three roles in sequence** (Analyst on pa
 ## Capstone packet
 You are advising an unfamiliar cross-border institution (**Caledonia & Mumbai Banking Group**) preparing its capstone forecast release (`CAPSTONE-B04-2026-FINAL`):
 - Opening UK book: £100m floating loans at 5.00%, £80m retail deposits at 2.00%, £20m free funding.
-- Initially staged extract `CURVE-V1` used a +100 bp shock and 50% deposit beta (`CELL-1 Base £3,400,000`; `CELL-2 Shock £4,000,000`; `CELL-3 Const ΔNII +£600,000`; `CELL-4 Q1-Runoff ΔNII -£150,000`; `CELL-5 2Y ΔEV +£972,000`).
+- Initially staged extract `CURVE-V1` used a +100 bp shock and 50% deposit beta (`CELL-1 Base £3,400,000`; `CELL-2 Shock £4,000,000`; `CELL-3 Const ΔNII +£600,000`; `CELL-4 Q1-Runoff ΔNII -£150,000`; `CELL-5 2Y ΔEV +£1,008,000`).
 - Ten minutes before committee publication, a **late curve correction** arrives revising the shock to **+125 bp** (`CURVE-V2`).
 - Separately, a challenger model `CH-LEAK` beat the champion on historical backtests (1.5 bp vs 2.5 bp MAE), but feature timestamp audit reveals `curve_1y_revised_t1` arrived at `2026-04-01T08:10:00Z` after the `2026-03-31T18:00:00Z` origin cutoff; on matched as-of folds `CH-LEAK` scores 4.0 bp MAE.
 - A director asks why replacing £20m of floating growth with £20m of 5-year fixed loans at the exact same 6.00% coupon could change conditional IRRBB risk if projected base NII stays flat at £4.40m.

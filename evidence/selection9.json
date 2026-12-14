@@ -1,5 +1,5 @@
 {
-  "runtime": "v24.24.0",
+  "runtime": "v26.5.1",
   "scope": "Node substitute elements only",
   "checks": [
     [
